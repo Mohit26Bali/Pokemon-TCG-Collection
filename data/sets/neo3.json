@@ -1,0 +1,808 @@
+{
+  "id": "neo3",
+  "name": "Neo Revelation",
+  "series": "Neo",
+  "code": "N3",
+  "total": 66,
+  "printed_total": 64,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2001/09/21",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/neo3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/neo3-symbol/symbol",
+  "cards": [
+    {
+      "id": "neo3-1",
+      "number": "1",
+      "name": "Ampharos",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-1/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-1/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-1/large"
+      }
+    },
+    {
+      "id": "neo3-2",
+      "number": "2",
+      "name": "Blissey",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-2/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-2/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-2/large"
+      }
+    },
+    {
+      "id": "neo3-3",
+      "number": "3",
+      "name": "Celebi",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-3/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-3/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-3/large"
+      }
+    },
+    {
+      "id": "neo3-4",
+      "number": "4",
+      "name": "Crobat",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-4/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-4/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-4/large"
+      }
+    },
+    {
+      "id": "neo3-5",
+      "number": "5",
+      "name": "Delibird",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-5/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-5/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-5/large"
+      }
+    },
+    {
+      "id": "neo3-6",
+      "number": "6",
+      "name": "Entei",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-6/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-6/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-6/large"
+      }
+    },
+    {
+      "id": "neo3-7",
+      "number": "7",
+      "name": "Ho-oh",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-7/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-7/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-7/large"
+      }
+    },
+    {
+      "id": "neo3-8",
+      "number": "8",
+      "name": "Houndoom",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-8/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-8/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-8/large"
+      }
+    },
+    {
+      "id": "neo3-9",
+      "number": "9",
+      "name": "Jumpluff",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-9/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-9/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-9/large"
+      }
+    },
+    {
+      "id": "neo3-10",
+      "number": "10",
+      "name": "Magneton",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-10/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-10/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-10/large"
+      }
+    },
+    {
+      "id": "neo3-11",
+      "number": "11",
+      "name": "Misdreavus",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-11/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-11/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-11/large"
+      }
+    },
+    {
+      "id": "neo3-12",
+      "number": "12",
+      "name": "Porygon2",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-12/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-12/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-12/large"
+      }
+    },
+    {
+      "id": "neo3-13",
+      "number": "13",
+      "name": "Raikou",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-13/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-13/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-13/large"
+      }
+    },
+    {
+      "id": "neo3-14",
+      "number": "14",
+      "name": "Suicune",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-14/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-14/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-14/large"
+      }
+    },
+    {
+      "id": "neo3-15",
+      "number": "15",
+      "name": "Aerodactyl",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-15/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-15/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-15/large"
+      }
+    },
+    {
+      "id": "neo3-16",
+      "number": "16",
+      "name": "Celebi",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-16/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-16/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-16/large"
+      }
+    },
+    {
+      "id": "neo3-17",
+      "number": "17",
+      "name": "Entei",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-17/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-17/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-17/large"
+      }
+    },
+    {
+      "id": "neo3-18",
+      "number": "18",
+      "name": "Ho-oh",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-18/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-18/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-18/large"
+      }
+    },
+    {
+      "id": "neo3-19",
+      "number": "19",
+      "name": "Kingdra",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-19/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-19/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-19/large"
+      }
+    },
+    {
+      "id": "neo3-20",
+      "number": "20",
+      "name": "Lugia",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-20/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-20/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-20/large"
+      }
+    },
+    {
+      "id": "neo3-21",
+      "number": "21",
+      "name": "Raichu",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-21/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-21/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-21/large"
+      }
+    },
+    {
+      "id": "neo3-22",
+      "number": "22",
+      "name": "Raikou",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-22/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-22/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-22/large"
+      }
+    },
+    {
+      "id": "neo3-23",
+      "number": "23",
+      "name": "Skarmory",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-23/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-23/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-23/large"
+      }
+    },
+    {
+      "id": "neo3-24",
+      "number": "24",
+      "name": "Sneasel",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-24/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-24/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-24/large"
+      }
+    },
+    {
+      "id": "neo3-25",
+      "number": "25",
+      "name": "Starmie",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-25/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-25/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-25/large"
+      }
+    },
+    {
+      "id": "neo3-26",
+      "number": "26",
+      "name": "Sudowoodo",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-26/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-26/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-26/large"
+      }
+    },
+    {
+      "id": "neo3-27",
+      "number": "27",
+      "name": "Suicune",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-27/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-27/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-27/large"
+      }
+    },
+    {
+      "id": "neo3-28",
+      "number": "28",
+      "name": "Flaaffy",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-28/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-28/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-28/large"
+      }
+    },
+    {
+      "id": "neo3-29",
+      "number": "29",
+      "name": "Golbat",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-29/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-29/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-29/large"
+      }
+    },
+    {
+      "id": "neo3-30",
+      "number": "30",
+      "name": "Graveler",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-30/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-30/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-30/large"
+      }
+    },
+    {
+      "id": "neo3-31",
+      "number": "31",
+      "name": "Jynx",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-31/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-31/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-31/large"
+      }
+    },
+    {
+      "id": "neo3-32",
+      "number": "32",
+      "name": "Lanturn",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-32/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-32/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-32/large"
+      }
+    },
+    {
+      "id": "neo3-33",
+      "number": "33",
+      "name": "Magcargo",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-33/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-33/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-33/large"
+      }
+    },
+    {
+      "id": "neo3-34",
+      "number": "34",
+      "name": "Octillery",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-34/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-34/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-34/large"
+      }
+    },
+    {
+      "id": "neo3-35",
+      "number": "35",
+      "name": "Parasect",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-35/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-35/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-35/large"
+      }
+    },
+    {
+      "id": "neo3-36",
+      "number": "36",
+      "name": "Piloswine",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-36/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-36/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-36/large"
+      }
+    },
+    {
+      "id": "neo3-37",
+      "number": "37",
+      "name": "Seaking",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-37/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-37/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-37/large"
+      }
+    },
+    {
+      "id": "neo3-38",
+      "number": "38",
+      "name": "Stantler",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-38/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-38/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-38/large"
+      }
+    },
+    {
+      "id": "neo3-39",
+      "number": "39",
+      "name": "Unown [B]",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-39/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-39/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-39/large"
+      }
+    },
+    {
+      "id": "neo3-40",
+      "number": "40",
+      "name": "Unown [Y]",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-40/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-40/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-40/large"
+      }
+    },
+    {
+      "id": "neo3-41",
+      "number": "41",
+      "name": "Aipom",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-41/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-41/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-41/large"
+      }
+    },
+    {
+      "id": "neo3-42",
+      "number": "42",
+      "name": "Chinchou",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-42/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-42/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-42/large"
+      }
+    },
+    {
+      "id": "neo3-43",
+      "number": "43",
+      "name": "Farfetch'd",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-43/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-43/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-43/large"
+      }
+    },
+    {
+      "id": "neo3-44",
+      "number": "44",
+      "name": "Geodude",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-44/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-44/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-44/large"
+      }
+    },
+    {
+      "id": "neo3-45",
+      "number": "45",
+      "name": "Goldeen",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-45/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-45/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-45/large"
+      }
+    },
+    {
+      "id": "neo3-46",
+      "number": "46",
+      "name": "Murkrow",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-46/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-46/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-46/large"
+      }
+    },
+    {
+      "id": "neo3-47",
+      "number": "47",
+      "name": "Paras",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-47/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-47/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-47/large"
+      }
+    },
+    {
+      "id": "neo3-48",
+      "number": "48",
+      "name": "Quagsire",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-48/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-48/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-48/large"
+      }
+    },
+    {
+      "id": "neo3-49",
+      "number": "49",
+      "name": "Qwilfish",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-49/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-49/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-49/large"
+      }
+    },
+    {
+      "id": "neo3-50",
+      "number": "50",
+      "name": "Remoraid",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-50/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-50/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-50/large"
+      }
+    },
+    {
+      "id": "neo3-51",
+      "number": "51",
+      "name": "Shuckle",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-51/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-51/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-51/large"
+      }
+    },
+    {
+      "id": "neo3-52",
+      "number": "52",
+      "name": "Skiploom",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-52/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-52/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-52/large"
+      }
+    },
+    {
+      "id": "neo3-53",
+      "number": "53",
+      "name": "Slugma",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-53/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-53/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-53/large"
+      }
+    },
+    {
+      "id": "neo3-54",
+      "number": "54",
+      "name": "Smoochum",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-54/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-54/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-54/large"
+      }
+    },
+    {
+      "id": "neo3-55",
+      "number": "55",
+      "name": "Snubbull",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-55/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-55/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-55/large"
+      }
+    },
+    {
+      "id": "neo3-56",
+      "number": "56",
+      "name": "Staryu",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-56/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-56/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-56/large"
+      }
+    },
+    {
+      "id": "neo3-57",
+      "number": "57",
+      "name": "Swinub",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-57/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-57/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-57/large"
+      }
+    },
+    {
+      "id": "neo3-58",
+      "number": "58",
+      "name": "Unown [K]",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-58/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-58/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-58/large"
+      }
+    },
+    {
+      "id": "neo3-59",
+      "number": "59",
+      "name": "Zubat",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-59/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-59/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-59/large"
+      }
+    },
+    {
+      "id": "neo3-60",
+      "number": "60",
+      "name": "Balloon Berry",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-60/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-60/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-60/large"
+      }
+    },
+    {
+      "id": "neo3-61",
+      "number": "61",
+      "name": "Healing Field",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-61/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-61/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-61/large"
+      }
+    },
+    {
+      "id": "neo3-62",
+      "number": "62",
+      "name": "Pokémon Breeder Fields",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-62/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-62/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-62/large"
+      }
+    },
+    {
+      "id": "neo3-63",
+      "number": "63",
+      "name": "Rocket's Hideout",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-63/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-63/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-63/large"
+      }
+    },
+    {
+      "id": "neo3-64",
+      "number": "64",
+      "name": "Old Rod",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-64/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-64/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-64/large"
+      }
+    },
+    {
+      "id": "neo3-65",
+      "number": "65",
+      "name": "Shining Gyarados",
+      "rarity": "Rare Shining",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-65/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-65/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-65/large"
+      }
+    },
+    {
+      "id": "neo3-66",
+      "number": "66",
+      "name": "Shining Magikarp",
+      "rarity": "Rare Shining",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/neo3-66/small",
+        "medium": "https://images.scrydex.com/pokemon/neo3-66/medium",
+        "large": "https://images.scrydex.com/pokemon/neo3-66/large"
+      }
+    }
+  ]
+}

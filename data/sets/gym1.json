@@ -1,0 +1,1600 @@
+{
+  "id": "gym1",
+  "name": "Gym Heroes",
+  "series": "Gym",
+  "code": "G1",
+  "total": 132,
+  "printed_total": 132,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2000/08/14",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/gym1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/gym1-symbol/symbol",
+  "cards": [
+    {
+      "id": "gym1-1",
+      "number": "1",
+      "name": "Blaine's Moltres",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-1/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-1/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-1/large"
+      }
+    },
+    {
+      "id": "gym1-2",
+      "number": "2",
+      "name": "Brock's Rhydon",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-2/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-2/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-2/large"
+      }
+    },
+    {
+      "id": "gym1-3",
+      "number": "3",
+      "name": "Erika's Clefable",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-3/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-3/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-3/large"
+      }
+    },
+    {
+      "id": "gym1-4",
+      "number": "4",
+      "name": "Erika's Dragonair",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-4/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-4/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-4/large"
+      }
+    },
+    {
+      "id": "gym1-5",
+      "number": "5",
+      "name": "Erika's Vileplume",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-5/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-5/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-5/large"
+      }
+    },
+    {
+      "id": "gym1-6",
+      "number": "6",
+      "name": "Lt. Surge's Electabuzz",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-6/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-6/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-6/large"
+      }
+    },
+    {
+      "id": "gym1-7",
+      "number": "7",
+      "name": "Lt. Surge's Fearow",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-7/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-7/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-7/large"
+      }
+    },
+    {
+      "id": "gym1-8",
+      "number": "8",
+      "name": "Lt. Surge's Magneton",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-8/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-8/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-8/large"
+      }
+    },
+    {
+      "id": "gym1-9",
+      "number": "9",
+      "name": "Misty's Seadra",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-9/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-9/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-9/large"
+      }
+    },
+    {
+      "id": "gym1-10",
+      "number": "10",
+      "name": "Misty's Tentacruel",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-10/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-10/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-10/large"
+      }
+    },
+    {
+      "id": "gym1-11",
+      "number": "11",
+      "name": "Rocket's Hitmonchan",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-11/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-11/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-11/large"
+      }
+    },
+    {
+      "id": "gym1-12",
+      "number": "12",
+      "name": "Rocket's Moltres",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-12/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-12/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-12/large"
+      }
+    },
+    {
+      "id": "gym1-13",
+      "number": "13",
+      "name": "Rocket's Scyther",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-13/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-13/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-13/large"
+      }
+    },
+    {
+      "id": "gym1-14",
+      "number": "14",
+      "name": "Sabrina's Gengar",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-14/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-14/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-14/large"
+      }
+    },
+    {
+      "id": "gym1-15",
+      "number": "15",
+      "name": "Brock",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-15/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-15/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-15/large"
+      }
+    },
+    {
+      "id": "gym1-16",
+      "number": "16",
+      "name": "Erika",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-16/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-16/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-16/large"
+      }
+    },
+    {
+      "id": "gym1-17",
+      "number": "17",
+      "name": "Lt. Surge",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-17/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-17/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-17/large"
+      }
+    },
+    {
+      "id": "gym1-18",
+      "number": "18",
+      "name": "Misty",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-18/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-18/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-18/large"
+      }
+    },
+    {
+      "id": "gym1-19",
+      "number": "19",
+      "name": "The Rocket's Trap",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-19/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-19/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-19/large"
+      }
+    },
+    {
+      "id": "gym1-20",
+      "number": "20",
+      "name": "Brock's Golem",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-20/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-20/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-20/large"
+      }
+    },
+    {
+      "id": "gym1-21",
+      "number": "21",
+      "name": "Brock's Onix",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-21/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-21/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-21/large"
+      }
+    },
+    {
+      "id": "gym1-22",
+      "number": "22",
+      "name": "Brock's Rhyhorn",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-22/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-22/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-22/large"
+      }
+    },
+    {
+      "id": "gym1-23",
+      "number": "23",
+      "name": "Brock's Sandslash",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-23/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-23/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-23/large"
+      }
+    },
+    {
+      "id": "gym1-24",
+      "number": "24",
+      "name": "Brock's Zubat",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-24/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-24/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-24/large"
+      }
+    },
+    {
+      "id": "gym1-25",
+      "number": "25",
+      "name": "Erika's Clefairy",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-25/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-25/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-25/large"
+      }
+    },
+    {
+      "id": "gym1-26",
+      "number": "26",
+      "name": "Erika's Victreebel",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-26/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-26/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-26/large"
+      }
+    },
+    {
+      "id": "gym1-27",
+      "number": "27",
+      "name": "Lt. Surge's Electabuzz",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-27/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-27/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-27/large"
+      }
+    },
+    {
+      "id": "gym1-28",
+      "number": "28",
+      "name": "Lt. Surge's Raichu",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-28/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-28/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-28/large"
+      }
+    },
+    {
+      "id": "gym1-29",
+      "number": "29",
+      "name": "Misty's Cloyster",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-29/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-29/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-29/large"
+      }
+    },
+    {
+      "id": "gym1-30",
+      "number": "30",
+      "name": "Misty's Goldeen",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-30/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-30/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-30/large"
+      }
+    },
+    {
+      "id": "gym1-31",
+      "number": "31",
+      "name": "Misty's Poliwrath",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-31/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-31/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-31/large"
+      }
+    },
+    {
+      "id": "gym1-32",
+      "number": "32",
+      "name": "Misty's Tentacool",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-32/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-32/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-32/large"
+      }
+    },
+    {
+      "id": "gym1-33",
+      "number": "33",
+      "name": "Rocket's Snorlax",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-33/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-33/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-33/large"
+      }
+    },
+    {
+      "id": "gym1-34",
+      "number": "34",
+      "name": "Sabrina's Venomoth",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-34/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-34/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-34/large"
+      }
+    },
+    {
+      "id": "gym1-35",
+      "number": "35",
+      "name": "Blaine's Growlithe",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-35/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-35/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-35/large"
+      }
+    },
+    {
+      "id": "gym1-36",
+      "number": "36",
+      "name": "Blaine's Kangaskhan",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-36/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-36/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-36/large"
+      }
+    },
+    {
+      "id": "gym1-37",
+      "number": "37",
+      "name": "Blaine's Magmar",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-37/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-37/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-37/large"
+      }
+    },
+    {
+      "id": "gym1-38",
+      "number": "38",
+      "name": "Brock's Geodude",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-38/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-38/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-38/large"
+      }
+    },
+    {
+      "id": "gym1-39",
+      "number": "39",
+      "name": "Brock's Golbat",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-39/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-39/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-39/large"
+      }
+    },
+    {
+      "id": "gym1-40",
+      "number": "40",
+      "name": "Brock's Graveler",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-40/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-40/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-40/large"
+      }
+    },
+    {
+      "id": "gym1-41",
+      "number": "41",
+      "name": "Brock's Lickitung",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-41/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-41/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-41/large"
+      }
+    },
+    {
+      "id": "gym1-42",
+      "number": "42",
+      "name": "Erika's Dratini",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-42/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-42/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-42/large"
+      }
+    },
+    {
+      "id": "gym1-43",
+      "number": "43",
+      "name": "Erika's Exeggcute",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-43/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-43/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-43/large"
+      }
+    },
+    {
+      "id": "gym1-44",
+      "number": "44",
+      "name": "Erika's Exeggutor",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-44/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-44/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-44/large"
+      }
+    },
+    {
+      "id": "gym1-45",
+      "number": "45",
+      "name": "Erika's Gloom",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-45/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-45/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-45/large"
+      }
+    },
+    {
+      "id": "gym1-46",
+      "number": "46",
+      "name": "Erika's Gloom",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-46/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-46/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-46/large"
+      }
+    },
+    {
+      "id": "gym1-47",
+      "number": "47",
+      "name": "Erika's Oddish",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-47/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-47/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-47/large"
+      }
+    },
+    {
+      "id": "gym1-48",
+      "number": "48",
+      "name": "Erika's Weepinbell",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-48/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-48/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-48/large"
+      }
+    },
+    {
+      "id": "gym1-49",
+      "number": "49",
+      "name": "Erika's Weepinbell",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-49/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-49/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-49/large"
+      }
+    },
+    {
+      "id": "gym1-50",
+      "number": "50",
+      "name": "Lt. Surge's Magnemite",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-50/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-50/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-50/large"
+      }
+    },
+    {
+      "id": "gym1-51",
+      "number": "51",
+      "name": "Lt. Surge's Raticate",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-51/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-51/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-51/large"
+      }
+    },
+    {
+      "id": "gym1-52",
+      "number": "52",
+      "name": "Lt. Surge's Spearow",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-52/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-52/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-52/large"
+      }
+    },
+    {
+      "id": "gym1-53",
+      "number": "53",
+      "name": "Misty's Poliwhirl",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-53/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-53/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-53/large"
+      }
+    },
+    {
+      "id": "gym1-54",
+      "number": "54",
+      "name": "Misty's Psyduck",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-54/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-54/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-54/large"
+      }
+    },
+    {
+      "id": "gym1-55",
+      "number": "55",
+      "name": "Misty's Seaking",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-55/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-55/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-55/large"
+      }
+    },
+    {
+      "id": "gym1-56",
+      "number": "56",
+      "name": "Misty's Starmie",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-56/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-56/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-56/large"
+      }
+    },
+    {
+      "id": "gym1-57",
+      "number": "57",
+      "name": "Misty's Tentacool",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-57/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-57/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-57/large"
+      }
+    },
+    {
+      "id": "gym1-58",
+      "number": "58",
+      "name": "Sabrina's Haunter",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-58/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-58/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-58/large"
+      }
+    },
+    {
+      "id": "gym1-59",
+      "number": "59",
+      "name": "Sabrina's Jynx",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-59/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-59/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-59/large"
+      }
+    },
+    {
+      "id": "gym1-60",
+      "number": "60",
+      "name": "Sabrina's Slowbro",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-60/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-60/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-60/large"
+      }
+    },
+    {
+      "id": "gym1-61",
+      "number": "61",
+      "name": "Blaine's Charmander",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-61/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-61/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-61/large"
+      }
+    },
+    {
+      "id": "gym1-62",
+      "number": "62",
+      "name": "Blaine's Growlithe",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-62/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-62/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-62/large"
+      }
+    },
+    {
+      "id": "gym1-63",
+      "number": "63",
+      "name": "Blaine's Ponyta",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-63/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-63/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-63/large"
+      }
+    },
+    {
+      "id": "gym1-64",
+      "number": "64",
+      "name": "Blaine's Tauros",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-64/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-64/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-64/large"
+      }
+    },
+    {
+      "id": "gym1-65",
+      "number": "65",
+      "name": "Blaine's Vulpix",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-65/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-65/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-65/large"
+      }
+    },
+    {
+      "id": "gym1-66",
+      "number": "66",
+      "name": "Brock's Geodude",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-66/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-66/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-66/large"
+      }
+    },
+    {
+      "id": "gym1-67",
+      "number": "67",
+      "name": "Brock's Mankey",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-67/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-67/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-67/large"
+      }
+    },
+    {
+      "id": "gym1-68",
+      "number": "68",
+      "name": "Brock's Mankey",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-68/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-68/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-68/large"
+      }
+    },
+    {
+      "id": "gym1-69",
+      "number": "69",
+      "name": "Brock's Onix",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-69/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-69/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-69/large"
+      }
+    },
+    {
+      "id": "gym1-70",
+      "number": "70",
+      "name": "Brock's Rhyhorn",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-70/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-70/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-70/large"
+      }
+    },
+    {
+      "id": "gym1-71",
+      "number": "71",
+      "name": "Brock's Sandshrew",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-71/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-71/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-71/large"
+      }
+    },
+    {
+      "id": "gym1-72",
+      "number": "72",
+      "name": "Brock's Sandshrew",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-72/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-72/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-72/large"
+      }
+    },
+    {
+      "id": "gym1-73",
+      "number": "73",
+      "name": "Brock's Vulpix",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-73/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-73/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-73/large"
+      }
+    },
+    {
+      "id": "gym1-74",
+      "number": "74",
+      "name": "Brock's Zubat",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-74/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-74/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-74/large"
+      }
+    },
+    {
+      "id": "gym1-75",
+      "number": "75",
+      "name": "Erika's Bellsprout",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-75/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-75/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-75/large"
+      }
+    },
+    {
+      "id": "gym1-76",
+      "number": "76",
+      "name": "Erika's Bellsprout",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-76/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-76/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-76/large"
+      }
+    },
+    {
+      "id": "gym1-77",
+      "number": "77",
+      "name": "Erika's Exeggcute",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-77/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-77/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-77/large"
+      }
+    },
+    {
+      "id": "gym1-78",
+      "number": "78",
+      "name": "Erika's Oddish",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-78/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-78/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-78/large"
+      }
+    },
+    {
+      "id": "gym1-79",
+      "number": "79",
+      "name": "Erika's Tangela",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-79/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-79/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-79/large"
+      }
+    },
+    {
+      "id": "gym1-80",
+      "number": "80",
+      "name": "Lt. Surge's Magnemite",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-80/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-80/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-80/large"
+      }
+    },
+    {
+      "id": "gym1-81",
+      "number": "81",
+      "name": "Lt. Surge's Pikachu",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-81/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-81/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-81/large"
+      }
+    },
+    {
+      "id": "gym1-82",
+      "number": "82",
+      "name": "Lt. Surge's Rattata",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-82/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-82/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-82/large"
+      }
+    },
+    {
+      "id": "gym1-83",
+      "number": "83",
+      "name": "Lt. Surge's Spearow",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-83/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-83/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-83/large"
+      }
+    },
+    {
+      "id": "gym1-84",
+      "number": "84",
+      "name": "Lt. Surge's Voltorb",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-84/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-84/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-84/large"
+      }
+    },
+    {
+      "id": "gym1-85",
+      "number": "85",
+      "name": "Misty's Goldeen",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-85/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-85/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-85/large"
+      }
+    },
+    {
+      "id": "gym1-86",
+      "number": "86",
+      "name": "Misty's Horsea",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-86/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-86/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-86/large"
+      }
+    },
+    {
+      "id": "gym1-87",
+      "number": "87",
+      "name": "Misty's Poliwag",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-87/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-87/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-87/large"
+      }
+    },
+    {
+      "id": "gym1-88",
+      "number": "88",
+      "name": "Misty's Seel",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-88/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-88/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-88/large"
+      }
+    },
+    {
+      "id": "gym1-89",
+      "number": "89",
+      "name": "Misty's Shellder",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-89/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-89/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-89/large"
+      }
+    },
+    {
+      "id": "gym1-90",
+      "number": "90",
+      "name": "Misty's Staryu",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-90/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-90/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-90/large"
+      }
+    },
+    {
+      "id": "gym1-91",
+      "number": "91",
+      "name": "Sabrina's Abra",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-91/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-91/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-91/large"
+      }
+    },
+    {
+      "id": "gym1-92",
+      "number": "92",
+      "name": "Sabrina's Drowzee",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-92/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-92/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-92/large"
+      }
+    },
+    {
+      "id": "gym1-93",
+      "number": "93",
+      "name": "Sabrina's Gastly",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-93/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-93/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-93/large"
+      }
+    },
+    {
+      "id": "gym1-94",
+      "number": "94",
+      "name": "Sabrina's Mr. Mime",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-94/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-94/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-94/large"
+      }
+    },
+    {
+      "id": "gym1-95",
+      "number": "95",
+      "name": "Sabrina's Slowpoke",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-95/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-95/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-95/large"
+      }
+    },
+    {
+      "id": "gym1-96",
+      "number": "96",
+      "name": "Sabrina's Venonat",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-96/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-96/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-96/large"
+      }
+    },
+    {
+      "id": "gym1-97",
+      "number": "97",
+      "name": "Blaine's Quiz #1",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-97/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-97/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-97/large"
+      }
+    },
+    {
+      "id": "gym1-98",
+      "number": "98",
+      "name": "Brock",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-98/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-98/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-98/large"
+      }
+    },
+    {
+      "id": "gym1-99",
+      "number": "99",
+      "name": "Charity",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-99/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-99/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-99/large"
+      }
+    },
+    {
+      "id": "gym1-100",
+      "number": "100",
+      "name": "Erika",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-100/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-100/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-100/large"
+      }
+    },
+    {
+      "id": "gym1-101",
+      "number": "101",
+      "name": "Lt. Surge",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-101/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-101/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-101/large"
+      }
+    },
+    {
+      "id": "gym1-102",
+      "number": "102",
+      "name": "Misty",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-102/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-102/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-102/large"
+      }
+    },
+    {
+      "id": "gym1-103",
+      "number": "103",
+      "name": "No Removal Gym",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-103/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-103/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-103/large"
+      }
+    },
+    {
+      "id": "gym1-104",
+      "number": "104",
+      "name": "The Rocket's Training Gym",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-104/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-104/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-104/large"
+      }
+    },
+    {
+      "id": "gym1-105",
+      "number": "105",
+      "name": "Blaine's Last Resort",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-105/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-105/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-105/large"
+      }
+    },
+    {
+      "id": "gym1-106",
+      "number": "106",
+      "name": "Brock's Training Method",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-106/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-106/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-106/large"
+      }
+    },
+    {
+      "id": "gym1-107",
+      "number": "107",
+      "name": "Celadon City Gym",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-107/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-107/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-107/large"
+      }
+    },
+    {
+      "id": "gym1-108",
+      "number": "108",
+      "name": "Cerulean City Gym",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-108/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-108/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-108/large"
+      }
+    },
+    {
+      "id": "gym1-109",
+      "number": "109",
+      "name": "Erika's Maids",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-109/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-109/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-109/large"
+      }
+    },
+    {
+      "id": "gym1-110",
+      "number": "110",
+      "name": "Erika's Perfume",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-110/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-110/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-110/large"
+      }
+    },
+    {
+      "id": "gym1-111",
+      "number": "111",
+      "name": "Good Manners",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-111/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-111/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-111/large"
+      }
+    },
+    {
+      "id": "gym1-112",
+      "number": "112",
+      "name": "Lt. Surge's Treaty",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-112/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-112/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-112/large"
+      }
+    },
+    {
+      "id": "gym1-113",
+      "number": "113",
+      "name": "Minion of Team Rocket",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-113/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-113/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-113/large"
+      }
+    },
+    {
+      "id": "gym1-114",
+      "number": "114",
+      "name": "Misty's Wrath",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-114/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-114/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-114/large"
+      }
+    },
+    {
+      "id": "gym1-115",
+      "number": "115",
+      "name": "Pewter City Gym",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-115/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-115/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-115/large"
+      }
+    },
+    {
+      "id": "gym1-116",
+      "number": "116",
+      "name": "Recall",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-116/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-116/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-116/large"
+      }
+    },
+    {
+      "id": "gym1-117",
+      "number": "117",
+      "name": "Sabrina's ESP",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-117/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-117/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-117/large"
+      }
+    },
+    {
+      "id": "gym1-118",
+      "number": "118",
+      "name": "Secret Mission",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-118/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-118/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-118/large"
+      }
+    },
+    {
+      "id": "gym1-119",
+      "number": "119",
+      "name": "Tickling Machine",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-119/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-119/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-119/large"
+      }
+    },
+    {
+      "id": "gym1-120",
+      "number": "120",
+      "name": "Vermilion City Gym",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-120/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-120/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-120/large"
+      }
+    },
+    {
+      "id": "gym1-121",
+      "number": "121",
+      "name": "Blaine's Gamble",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-121/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-121/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-121/large"
+      }
+    },
+    {
+      "id": "gym1-122",
+      "number": "122",
+      "name": "Energy Flow",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-122/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-122/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-122/large"
+      }
+    },
+    {
+      "id": "gym1-123",
+      "number": "123",
+      "name": "Misty's Duel",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-123/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-123/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-123/large"
+      }
+    },
+    {
+      "id": "gym1-124",
+      "number": "124",
+      "name": "Narrow Gym",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-124/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-124/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-124/large"
+      }
+    },
+    {
+      "id": "gym1-125",
+      "number": "125",
+      "name": "Sabrina's Gaze",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-125/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-125/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-125/large"
+      }
+    },
+    {
+      "id": "gym1-126",
+      "number": "126",
+      "name": "Trash Exchange",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-126/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-126/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-126/large"
+      }
+    },
+    {
+      "id": "gym1-127",
+      "number": "127",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-127/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-127/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-127/large"
+      }
+    },
+    {
+      "id": "gym1-128",
+      "number": "128",
+      "name": "Fire Energy",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-128/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-128/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-128/large"
+      }
+    },
+    {
+      "id": "gym1-129",
+      "number": "129",
+      "name": "Grass Energy",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-129/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-129/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-129/large"
+      }
+    },
+    {
+      "id": "gym1-130",
+      "number": "130",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-130/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-130/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-130/large"
+      }
+    },
+    {
+      "id": "gym1-131",
+      "number": "131",
+      "name": "Psychic Energy",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-131/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-131/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-131/large"
+      }
+    },
+    {
+      "id": "gym1-132",
+      "number": "132",
+      "name": "Water Energy",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/gym1-132/small",
+        "medium": "https://images.scrydex.com/pokemon/gym1-132/medium",
+        "large": "https://images.scrydex.com/pokemon/gym1-132/large"
+      }
+    }
+  ]
+}

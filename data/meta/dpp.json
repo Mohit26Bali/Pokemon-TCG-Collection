@@ -1,0 +1,13 @@
+{
+  "id": "dpp",
+  "name": "DP Black Star Promos",
+  "series": "Diamond & Pearl",
+  "total": 56,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2007/05/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/dpp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dpp-symbol/symbol",
+  "packable": false
+}

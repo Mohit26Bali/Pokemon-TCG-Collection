@@ -14,6 +14,7 @@ const STYLES: Record<string, RarityStyle> = {
   'Rare Holo V': { tier: 3, label: 'Rare Holo V', color: 'var(--color-r-v)' },
   'Rare Ultra': { tier: 3, label: 'Rare Ultra', color: 'var(--color-r-ultra)' },
   'Rare Prism Star': { tier: 3, label: 'Rare Prism Star', color: 'var(--color-r-prism)' },
+  'Rare Holo LV.X': { tier: 4, label: 'Rare Holo LV.X', color: 'var(--color-r-lvx)' },
   'Rare ACE': { tier: 3, label: 'Rare ACE', color: 'var(--color-r-rare-ace)' },
   'Rare BREAK': { tier: 4, label: 'Rare BREAK', color: 'var(--color-r-break)' },
   'Rare Holo GX': { tier: 4, label: 'Rare Holo GX', color: 'var(--color-r-gx)' },

@@ -1,0 +1,159 @@
+{
+  "id": "tk3a",
+  "name": "DP Trainer Kit Manaphy",
+  "series": "Diamond & Pearl",
+  "total": 12,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2007/09/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/tk3a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk3a-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "tk3a-1",
+      "number": "1",
+      "name": "Buizel",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-1/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-1/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-1/large"
+      }
+    },
+    {
+      "id": "tk3a-2",
+      "number": "2",
+      "name": "Floatzel",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-2/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-2/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-2/large"
+      }
+    },
+    {
+      "id": "tk3a-3",
+      "number": "3",
+      "name": "Goldeen",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-3/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-3/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-3/large"
+      }
+    },
+    {
+      "id": "tk3a-4",
+      "number": "4",
+      "name": "Manaphy",
+      "rarity": "Common",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-4/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-4/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-4/large"
+      }
+    },
+    {
+      "id": "tk3a-5",
+      "number": "5",
+      "name": "Piplup",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-5/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-5/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-5/large"
+      }
+    },
+    {
+      "id": "tk3a-6",
+      "number": "6",
+      "name": "Prinplup",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-6/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-6/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-6/large"
+      }
+    },
+    {
+      "id": "tk3a-7",
+      "number": "7",
+      "name": "Seaking",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-7/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-7/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-7/large"
+      }
+    },
+    {
+      "id": "tk3a-8",
+      "number": "8",
+      "name": "Totodile",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-8/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-8/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-8/large"
+      }
+    },
+    {
+      "id": "tk3a-9",
+      "number": "9",
+      "name": "Dusk Ball",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-9/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-9/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-9/large"
+      }
+    },
+    {
+      "id": "tk3a-10",
+      "number": "10",
+      "name": "Energy Search",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-10/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-10/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-10/large"
+      }
+    },
+    {
+      "id": "tk3a-11",
+      "number": "11",
+      "name": "Potion",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-11/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-11/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-11/large"
+      }
+    },
+    {
+      "id": "tk3a-12",
+      "number": "12",
+      "name": "Water Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3a-12/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3a-12/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3a-12/large"
+      }
+    }
+  ]
+}

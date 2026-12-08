@@ -1019,6 +1019,99 @@
   "packable": false
  },
  {
+  "id": "dp7",
+  "name": "Stormfront",
+  "series": "Diamond & Pearl",
+  "total": 106,
+  "release_date": "2008/11/01",
+  "logo": "https://images.scrydex.com/pokemon/dp7-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dp7-symbol/symbol"
+ },
+ {
+  "id": "dp6",
+  "name": "Legends Awakened",
+  "series": "Diamond & Pearl",
+  "total": 146,
+  "release_date": "2008/08/01",
+  "logo": "https://images.scrydex.com/pokemon/dp6-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dp6-symbol/symbol"
+ },
+ {
+  "id": "dp5",
+  "name": "Majestic Dawn",
+  "series": "Diamond & Pearl",
+  "total": 100,
+  "release_date": "2008/05/01",
+  "logo": "https://images.scrydex.com/pokemon/dp5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dp5-symbol/symbol"
+ },
+ {
+  "id": "dp4",
+  "name": "Great Encounters",
+  "series": "Diamond & Pearl",
+  "total": 106,
+  "release_date": "2008/02/01",
+  "logo": "https://images.scrydex.com/pokemon/dp4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dp4-symbol/symbol"
+ },
+ {
+  "id": "dp3",
+  "name": "Secret Wonders",
+  "series": "Diamond & Pearl",
+  "total": 132,
+  "release_date": "2007/11/01",
+  "logo": "https://images.scrydex.com/pokemon/dp3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dp3-symbol/symbol"
+ },
+ {
+  "id": "tk3a",
+  "name": "DP Trainer Kit Manaphy",
+  "series": "Diamond & Pearl",
+  "total": 12,
+  "release_date": "2007/09/01",
+  "logo": "https://images.scrydex.com/pokemon/tk3a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk3a-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "tk3b",
+  "name": "DP Trainer Kit Lucario",
+  "series": "Diamond & Pearl",
+  "total": 11,
+  "release_date": "2007/09/01",
+  "logo": "https://images.scrydex.com/pokemon/tk3b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk3b-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "dp2",
+  "name": "Mysterious Treasures",
+  "series": "Diamond & Pearl",
+  "total": 124,
+  "release_date": "2007/08/01",
+  "logo": "https://images.scrydex.com/pokemon/dp2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dp2-symbol/symbol"
+ },
+ {
+  "id": "dp1",
+  "name": "Diamond & Pearl",
+  "series": "Diamond & Pearl",
+  "total": 130,
+  "release_date": "2007/05/01",
+  "logo": "https://images.scrydex.com/pokemon/dp1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dp1-symbol/symbol"
+ },
+ {
+  "id": "dpp",
+  "name": "DP Black Star Promos",
+  "series": "Diamond & Pearl",
+  "total": 56,
+  "release_date": "2007/05/01",
+  "logo": "https://images.scrydex.com/pokemon/dpp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dpp-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "ex16",
   "name": "Power Keepers",
   "series": "EX",

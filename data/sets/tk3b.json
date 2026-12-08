@@ -1,0 +1,147 @@
+{
+  "id": "tk3b",
+  "name": "DP Trainer Kit Lucario",
+  "series": "Diamond & Pearl",
+  "total": 11,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2007/09/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/tk3b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk3b-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "tk3b-1",
+      "number": "1",
+      "name": "Geodude",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3b-1/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3b-1/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3b-1/large"
+      }
+    },
+    {
+      "id": "tk3b-2",
+      "number": "2",
+      "name": "Graveler",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3b-2/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3b-2/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3b-2/large"
+      }
+    },
+    {
+      "id": "tk3b-3",
+      "number": "3",
+      "name": "Lucario",
+      "rarity": "Common",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3b-3/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3b-3/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3b-3/large"
+      }
+    },
+    {
+      "id": "tk3b-4",
+      "number": "4",
+      "name": "Machoke",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3b-4/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3b-4/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3b-4/large"
+      }
+    },
+    {
+      "id": "tk3b-5",
+      "number": "5",
+      "name": "Machop",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3b-5/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3b-5/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3b-5/large"
+      }
+    },
+    {
+      "id": "tk3b-6",
+      "number": "6",
+      "name": "Riolu",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3b-6/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3b-6/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3b-6/large"
+      }
+    },
+    {
+      "id": "tk3b-7",
+      "number": "7",
+      "name": "Starly",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3b-7/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3b-7/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3b-7/large"
+      }
+    },
+    {
+      "id": "tk3b-8",
+      "number": "8",
+      "name": "Energy Search",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3b-8/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3b-8/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3b-8/large"
+      }
+    },
+    {
+      "id": "tk3b-9",
+      "number": "9",
+      "name": "Potion",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3b-9/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3b-9/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3b-9/large"
+      }
+    },
+    {
+      "id": "tk3b-10",
+      "number": "10",
+      "name": "Quick Ball",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3b-10/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3b-10/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3b-10/large"
+      }
+    },
+    {
+      "id": "tk3b-11",
+      "number": "11",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk3b-11/small",
+        "medium": "https://images.scrydex.com/pokemon/tk3b-11/medium",
+        "large": "https://images.scrydex.com/pokemon/tk3b-11/large"
+      }
+    }
+  ]
+}

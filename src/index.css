@@ -34,6 +34,11 @@
   --color-r-shining: #fff1a8;
   --color-r-holo-ex: #8affc1;
   --color-r-star: #ffd23f;
+  --color-r-hyper: #ffcf5a;
+  --color-r-shiny: #6ef3d6;
+  --color-r-shiny-ultra: #a8f0ff;
+  --color-r-ace: #ff7f9e;
+  --color-r-bw: #e8e8ff;
 
   --shadow-card: 0 10px 30px -12px rgb(0 0 0 / 0.7);
 }

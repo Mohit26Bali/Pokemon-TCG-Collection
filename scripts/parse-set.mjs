@@ -19,6 +19,10 @@ const imageUrls = (id) => {
   return { small: `${IMG}/${k}/small`, medium: `${IMG}/${k}/medium`, large: `${IMG}/${k}/large` }
 }
 
+// The site occasionally spells a rarity differently on one card (e.g. "Illustration rare").
+const RARITY_ALIASES = { 'illustration rare': 'Illustration Rare' }
+const canonRarity = (r) => RARITY_ALIASES[r.toLowerCase()] ?? r
+
 const decode = (s) =>
   s.replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"')
    .replace(/&lt;/g, '<').replace(/&gt;/g, '>')
@@ -31,7 +35,7 @@ function parseRows(html) {
     const parts = text.split('|').filter(Boolean)
     const rawRarity = parts[parts.indexOf('Rarity') + 1]
     // Basic Energy cards (and a few others) have no rarity on the page, shown as a dash.
-    const rarity = rawRarity === '—' ? (/ Energy$/.test(parts[0] ?? '') ? 'Energy' : 'Unrated') : rawRarity
+    const rarity = canonRarity(rawRarity === '—' ? (/ Energy$/.test(parts[0] ?? '') ? 'Energy' : 'Unrated') : rawRarity)
     // A few promos show a blank number on the page; their id still carries one (e.g. mep-1000).
     const number = parts[1]?.replace('#', '') || href?.[2].split('-').pop()
     if (!href || !number || !rarity) throw new Error(`Could not parse row: ${text.slice(0, 120)}`)
@@ -79,7 +83,7 @@ if (setPageMissing) {
     const text = decode(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, '|')).replace(/\s+/g, ' ').replace(/\|[ |]*/g, '|')
     const rawRarity = text.match(/\|Rarity\|([^|]+)\|rarity\|/)?.[1]
     if (!name || !rawRarity) throw new Error(`Could not read card page ${id}`)
-    const rarity = rawRarity === '—' ? (/ Energy$/.test(name) ? 'Energy' : 'Unrated') : rawRarity
+    const rarity = canonRarity(rawRarity === '—' ? (/ Energy$/.test(name) ? 'Energy' : 'Unrated') : rawRarity)
     const variant = html.match(/data-variant-name="([^"]*)"/)?.[1] ?? 'normal'
     cards.push({ id, number: String(n), name, rarity, variant, images: imageUrls(id) })
     await new Promise((r) => setTimeout(r, 120))

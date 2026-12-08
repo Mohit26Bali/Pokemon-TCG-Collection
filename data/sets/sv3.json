@@ -1,0 +1,2774 @@
+{
+  "id": "sv3",
+  "name": "Obsidian Flames",
+  "series": "Scarlet & Violet",
+  "total": 230,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2023/08/11",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/sv3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv3-symbol/symbol",
+  "cards": [
+    {
+      "id": "sv3-1",
+      "number": "1",
+      "name": "Oddish",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-1/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-1/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-1/large"
+      }
+    },
+    {
+      "id": "sv3-2",
+      "number": "2",
+      "name": "Gloom",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-2/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-2/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-2/large"
+      }
+    },
+    {
+      "id": "sv3-3",
+      "number": "3",
+      "name": "Bellossom",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-3/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-3/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-3/large"
+      }
+    },
+    {
+      "id": "sv3-4",
+      "number": "4",
+      "name": "Scyther",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-4/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-4/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-4/large"
+      }
+    },
+    {
+      "id": "sv3-5",
+      "number": "5",
+      "name": "Shuckle",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-5/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-5/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-5/large"
+      }
+    },
+    {
+      "id": "sv3-6",
+      "number": "6",
+      "name": "Surskit",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-6/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-6/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-6/large"
+      }
+    },
+    {
+      "id": "sv3-7",
+      "number": "7",
+      "name": "Masquerain",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-7/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-7/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-7/large"
+      }
+    },
+    {
+      "id": "sv3-8",
+      "number": "8",
+      "name": "Combee",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-8/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-8/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-8/large"
+      }
+    },
+    {
+      "id": "sv3-9",
+      "number": "9",
+      "name": "Foongus",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-9/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-9/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-9/large"
+      }
+    },
+    {
+      "id": "sv3-10",
+      "number": "10",
+      "name": "Amoonguss",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-10/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-10/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-10/large"
+      }
+    },
+    {
+      "id": "sv3-11",
+      "number": "11",
+      "name": "Phantump",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-11/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-11/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-11/large"
+      }
+    },
+    {
+      "id": "sv3-12",
+      "number": "12",
+      "name": "Trevenant",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-12/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-12/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-12/large"
+      }
+    },
+    {
+      "id": "sv3-13",
+      "number": "13",
+      "name": "Rowlet",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-13/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-13/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-13/large"
+      }
+    },
+    {
+      "id": "sv3-14",
+      "number": "14",
+      "name": "Dartrix",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-14/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-14/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-14/large"
+      }
+    },
+    {
+      "id": "sv3-15",
+      "number": "15",
+      "name": "Decidueye ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-15/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-15/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-15/large"
+      }
+    },
+    {
+      "id": "sv3-16",
+      "number": "16",
+      "name": "Bounsweet",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-16/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-16/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-16/large"
+      }
+    },
+    {
+      "id": "sv3-17",
+      "number": "17",
+      "name": "Steenee",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-17/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-17/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-17/large"
+      }
+    },
+    {
+      "id": "sv3-18",
+      "number": "18",
+      "name": "Tsareena",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-18/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-18/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-18/large"
+      }
+    },
+    {
+      "id": "sv3-19",
+      "number": "19",
+      "name": "Smoliv",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-19/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-19/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-19/large"
+      }
+    },
+    {
+      "id": "sv3-20",
+      "number": "20",
+      "name": "Dolliv",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-20/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-20/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-20/large"
+      }
+    },
+    {
+      "id": "sv3-21",
+      "number": "21",
+      "name": "Arboliva",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-21/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-21/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-21/large"
+      }
+    },
+    {
+      "id": "sv3-22",
+      "number": "22",
+      "name": "Toedscruel ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-22/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-22/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-22/large"
+      }
+    },
+    {
+      "id": "sv3-23",
+      "number": "23",
+      "name": "Capsakid",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-23/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-23/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-23/large"
+      }
+    },
+    {
+      "id": "sv3-24",
+      "number": "24",
+      "name": "Capsakid",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-24/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-24/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-24/large"
+      }
+    },
+    {
+      "id": "sv3-25",
+      "number": "25",
+      "name": "Scovillain",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-25/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-25/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-25/large"
+      }
+    },
+    {
+      "id": "sv3-26",
+      "number": "26",
+      "name": "Charmander",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-26/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-26/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-26/large"
+      }
+    },
+    {
+      "id": "sv3-27",
+      "number": "27",
+      "name": "Charmeleon",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-27/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-27/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-27/large"
+      }
+    },
+    {
+      "id": "sv3-28",
+      "number": "28",
+      "name": "Vulpix",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-28/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-28/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-28/large"
+      }
+    },
+    {
+      "id": "sv3-29",
+      "number": "29",
+      "name": "Ninetales",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-29/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-29/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-29/large"
+      }
+    },
+    {
+      "id": "sv3-30",
+      "number": "30",
+      "name": "Entei",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-30/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-30/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-30/large"
+      }
+    },
+    {
+      "id": "sv3-31",
+      "number": "31",
+      "name": "Numel",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-31/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-31/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-31/large"
+      }
+    },
+    {
+      "id": "sv3-32",
+      "number": "32",
+      "name": "Camerupt",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-32/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-32/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-32/large"
+      }
+    },
+    {
+      "id": "sv3-33",
+      "number": "33",
+      "name": "Victini ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-33/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-33/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-33/large"
+      }
+    },
+    {
+      "id": "sv3-34",
+      "number": "34",
+      "name": "Darumaka",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-34/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-34/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-34/large"
+      }
+    },
+    {
+      "id": "sv3-35",
+      "number": "35",
+      "name": "Darmanitan",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-35/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-35/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-35/large"
+      }
+    },
+    {
+      "id": "sv3-36",
+      "number": "36",
+      "name": "Litwick",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-36/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-36/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-36/large"
+      }
+    },
+    {
+      "id": "sv3-37",
+      "number": "37",
+      "name": "Lampent",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-37/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-37/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-37/large"
+      }
+    },
+    {
+      "id": "sv3-38",
+      "number": "38",
+      "name": "Chandelure",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-38/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-38/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-38/large"
+      }
+    },
+    {
+      "id": "sv3-39",
+      "number": "39",
+      "name": "Heatmor",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-39/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-39/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-39/large"
+      }
+    },
+    {
+      "id": "sv3-40",
+      "number": "40",
+      "name": "Larvesta",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-40/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-40/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-40/large"
+      }
+    },
+    {
+      "id": "sv3-41",
+      "number": "41",
+      "name": "Volcarona",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-41/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-41/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-41/large"
+      }
+    },
+    {
+      "id": "sv3-42",
+      "number": "42",
+      "name": "Eiscue ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-42/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-42/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-42/large"
+      }
+    },
+    {
+      "id": "sv3-43",
+      "number": "43",
+      "name": "Charcadet",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-43/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-43/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-43/large"
+      }
+    },
+    {
+      "id": "sv3-44",
+      "number": "44",
+      "name": "Armarouge",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-44/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-44/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-44/large"
+      }
+    },
+    {
+      "id": "sv3-45",
+      "number": "45",
+      "name": "Lapras",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-45/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-45/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-45/large"
+      }
+    },
+    {
+      "id": "sv3-46",
+      "number": "46",
+      "name": "Carvanha",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-46/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-46/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-46/large"
+      }
+    },
+    {
+      "id": "sv3-47",
+      "number": "47",
+      "name": "Sharpedo",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-47/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-47/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-47/large"
+      }
+    },
+    {
+      "id": "sv3-48",
+      "number": "48",
+      "name": "Buizel",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-48/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-48/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-48/large"
+      }
+    },
+    {
+      "id": "sv3-49",
+      "number": "49",
+      "name": "Floatzel",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-49/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-49/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-49/large"
+      }
+    },
+    {
+      "id": "sv3-50",
+      "number": "50",
+      "name": "Tympole",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-50/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-50/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-50/large"
+      }
+    },
+    {
+      "id": "sv3-51",
+      "number": "51",
+      "name": "Palpitoad",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-51/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-51/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-51/large"
+      }
+    },
+    {
+      "id": "sv3-52",
+      "number": "52",
+      "name": "Seismitoad",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-52/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-52/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-52/large"
+      }
+    },
+    {
+      "id": "sv3-53",
+      "number": "53",
+      "name": "Cubchoo",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-53/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-53/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-53/large"
+      }
+    },
+    {
+      "id": "sv3-54",
+      "number": "54",
+      "name": "Beartic",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-54/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-54/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-54/large"
+      }
+    },
+    {
+      "id": "sv3-55",
+      "number": "55",
+      "name": "Cryogonal",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-55/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-55/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-55/large"
+      }
+    },
+    {
+      "id": "sv3-56",
+      "number": "56",
+      "name": "Froakie",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-56/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-56/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-56/large"
+      }
+    },
+    {
+      "id": "sv3-57",
+      "number": "57",
+      "name": "Frogadier",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-57/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-57/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-57/large"
+      }
+    },
+    {
+      "id": "sv3-58",
+      "number": "58",
+      "name": "Wiglett",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-58/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-58/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-58/large"
+      }
+    },
+    {
+      "id": "sv3-59",
+      "number": "59",
+      "name": "Wugtrio",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-59/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-59/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-59/large"
+      }
+    },
+    {
+      "id": "sv3-60",
+      "number": "60",
+      "name": "Finizen",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-60/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-60/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-60/large"
+      }
+    },
+    {
+      "id": "sv3-61",
+      "number": "61",
+      "name": "Finizen",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-61/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-61/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-61/large"
+      }
+    },
+    {
+      "id": "sv3-62",
+      "number": "62",
+      "name": "Palafin",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-62/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-62/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-62/large"
+      }
+    },
+    {
+      "id": "sv3-63",
+      "number": "63",
+      "name": "Magnemite",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-63/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-63/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-63/large"
+      }
+    },
+    {
+      "id": "sv3-64",
+      "number": "64",
+      "name": "Magneton",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-64/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-64/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-64/large"
+      }
+    },
+    {
+      "id": "sv3-65",
+      "number": "65",
+      "name": "Magnezone",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-65/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-65/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-65/large"
+      }
+    },
+    {
+      "id": "sv3-66",
+      "number": "66",
+      "name": "Tyranitar ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-66/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-66/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-66/large"
+      }
+    },
+    {
+      "id": "sv3-67",
+      "number": "67",
+      "name": "Tynamo",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-67/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-67/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-67/large"
+      }
+    },
+    {
+      "id": "sv3-68",
+      "number": "68",
+      "name": "Eelektrik",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-68/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-68/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-68/large"
+      }
+    },
+    {
+      "id": "sv3-69",
+      "number": "69",
+      "name": "Eelektross",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-69/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-69/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-69/large"
+      }
+    },
+    {
+      "id": "sv3-70",
+      "number": "70",
+      "name": "Thundurus",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-70/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-70/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-70/large"
+      }
+    },
+    {
+      "id": "sv3-71",
+      "number": "71",
+      "name": "Toxel",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-71/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-71/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-71/large"
+      }
+    },
+    {
+      "id": "sv3-72",
+      "number": "72",
+      "name": "Toxtricity",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-72/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-72/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-72/large"
+      }
+    },
+    {
+      "id": "sv3-73",
+      "number": "73",
+      "name": "Pawmot ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-73/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-73/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-73/large"
+      }
+    },
+    {
+      "id": "sv3-74",
+      "number": "74",
+      "name": "Tadbulb",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-74/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-74/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-74/large"
+      }
+    },
+    {
+      "id": "sv3-75",
+      "number": "75",
+      "name": "Tadbulb",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-75/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-75/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-75/large"
+      }
+    },
+    {
+      "id": "sv3-76",
+      "number": "76",
+      "name": "Tadbulb",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-76/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-76/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-76/large"
+      }
+    },
+    {
+      "id": "sv3-77",
+      "number": "77",
+      "name": "Bellibolt",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-77/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-77/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-77/large"
+      }
+    },
+    {
+      "id": "sv3-78",
+      "number": "78",
+      "name": "Bellibolt",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-78/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-78/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-78/large"
+      }
+    },
+    {
+      "id": "sv3-79",
+      "number": "79",
+      "name": "Miraidon ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-79/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-79/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-79/large"
+      }
+    },
+    {
+      "id": "sv3-80",
+      "number": "80",
+      "name": "Cleffa",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-80/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-80/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-80/large"
+      }
+    },
+    {
+      "id": "sv3-81",
+      "number": "81",
+      "name": "Clefairy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-81/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-81/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-81/large"
+      }
+    },
+    {
+      "id": "sv3-82",
+      "number": "82",
+      "name": "Clefable ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-82/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-82/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-82/large"
+      }
+    },
+    {
+      "id": "sv3-83",
+      "number": "83",
+      "name": "Togepi",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-83/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-83/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-83/large"
+      }
+    },
+    {
+      "id": "sv3-84",
+      "number": "84",
+      "name": "Togetic",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-84/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-84/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-84/large"
+      }
+    },
+    {
+      "id": "sv3-85",
+      "number": "85",
+      "name": "Togekiss",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-85/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-85/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-85/large"
+      }
+    },
+    {
+      "id": "sv3-86",
+      "number": "86",
+      "name": "Espeon",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-86/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-86/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-86/large"
+      }
+    },
+    {
+      "id": "sv3-87",
+      "number": "87",
+      "name": "Snubbull",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-87/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-87/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-87/large"
+      }
+    },
+    {
+      "id": "sv3-88",
+      "number": "88",
+      "name": "Granbull",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-88/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-88/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-88/large"
+      }
+    },
+    {
+      "id": "sv3-89",
+      "number": "89",
+      "name": "Mawile",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-89/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-89/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-89/large"
+      }
+    },
+    {
+      "id": "sv3-90",
+      "number": "90",
+      "name": "Spoink",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-90/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-90/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-90/large"
+      }
+    },
+    {
+      "id": "sv3-91",
+      "number": "91",
+      "name": "Grumpig",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-91/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-91/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-91/large"
+      }
+    },
+    {
+      "id": "sv3-92",
+      "number": "92",
+      "name": "Lunatone",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-92/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-92/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-92/large"
+      }
+    },
+    {
+      "id": "sv3-93",
+      "number": "93",
+      "name": "Solrock",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-93/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-93/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-93/large"
+      }
+    },
+    {
+      "id": "sv3-94",
+      "number": "94",
+      "name": "Baltoy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-94/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-94/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-94/large"
+      }
+    },
+    {
+      "id": "sv3-95",
+      "number": "95",
+      "name": "Claydol",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-95/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-95/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-95/large"
+      }
+    },
+    {
+      "id": "sv3-96",
+      "number": "96",
+      "name": "Vespiquen ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-96/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-96/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-96/large"
+      }
+    },
+    {
+      "id": "sv3-97",
+      "number": "97",
+      "name": "Sinistea",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-97/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-97/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-97/large"
+      }
+    },
+    {
+      "id": "sv3-98",
+      "number": "98",
+      "name": "Polteageist",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-98/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-98/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-98/large"
+      }
+    },
+    {
+      "id": "sv3-99",
+      "number": "99",
+      "name": "Greavard",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-99/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-99/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-99/large"
+      }
+    },
+    {
+      "id": "sv3-100",
+      "number": "100",
+      "name": "Greavard",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-100/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-100/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-100/large"
+      }
+    },
+    {
+      "id": "sv3-101",
+      "number": "101",
+      "name": "Houndstone",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-101/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-101/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-101/large"
+      }
+    },
+    {
+      "id": "sv3-102",
+      "number": "102",
+      "name": "Houndstone ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-102/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-102/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-102/large"
+      }
+    },
+    {
+      "id": "sv3-103",
+      "number": "103",
+      "name": "Diglett",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-103/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-103/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-103/large"
+      }
+    },
+    {
+      "id": "sv3-104",
+      "number": "104",
+      "name": "Dugtrio",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-104/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-104/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-104/large"
+      }
+    },
+    {
+      "id": "sv3-105",
+      "number": "105",
+      "name": "Larvitar",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-105/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-105/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-105/large"
+      }
+    },
+    {
+      "id": "sv3-106",
+      "number": "106",
+      "name": "Pupitar",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-106/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-106/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-106/large"
+      }
+    },
+    {
+      "id": "sv3-107",
+      "number": "107",
+      "name": "Nosepass",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-107/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-107/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-107/large"
+      }
+    },
+    {
+      "id": "sv3-108",
+      "number": "108",
+      "name": "Barboach",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-108/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-108/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-108/large"
+      }
+    },
+    {
+      "id": "sv3-109",
+      "number": "109",
+      "name": "Whiscash",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-109/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-109/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-109/large"
+      }
+    },
+    {
+      "id": "sv3-110",
+      "number": "110",
+      "name": "Bonsly",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-110/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-110/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-110/large"
+      }
+    },
+    {
+      "id": "sv3-111",
+      "number": "111",
+      "name": "Drilbur",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-111/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-111/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-111/large"
+      }
+    },
+    {
+      "id": "sv3-112",
+      "number": "112",
+      "name": "Stunfisk",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-112/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-112/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-112/large"
+      }
+    },
+    {
+      "id": "sv3-113",
+      "number": "113",
+      "name": "Diggersby",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-113/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-113/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-113/large"
+      }
+    },
+    {
+      "id": "sv3-114",
+      "number": "114",
+      "name": "Crabrawler",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-114/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-114/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-114/large"
+      }
+    },
+    {
+      "id": "sv3-115",
+      "number": "115",
+      "name": "Crabominable",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-115/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-115/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-115/large"
+      }
+    },
+    {
+      "id": "sv3-116",
+      "number": "116",
+      "name": "Rockruff",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-116/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-116/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-116/large"
+      }
+    },
+    {
+      "id": "sv3-117",
+      "number": "117",
+      "name": "Lycanroc",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-117/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-117/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-117/large"
+      }
+    },
+    {
+      "id": "sv3-118",
+      "number": "118",
+      "name": "Toedscool",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-118/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-118/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-118/large"
+      }
+    },
+    {
+      "id": "sv3-119",
+      "number": "119",
+      "name": "Toedscruel",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-119/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-119/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-119/large"
+      }
+    },
+    {
+      "id": "sv3-120",
+      "number": "120",
+      "name": "Klawf ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-120/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-120/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-120/large"
+      }
+    },
+    {
+      "id": "sv3-121",
+      "number": "121",
+      "name": "Glimmet",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-121/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-121/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-121/large"
+      }
+    },
+    {
+      "id": "sv3-122",
+      "number": "122",
+      "name": "Glimmet",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-122/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-122/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-122/large"
+      }
+    },
+    {
+      "id": "sv3-123",
+      "number": "123",
+      "name": "Glimmora ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-123/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-123/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-123/large"
+      }
+    },
+    {
+      "id": "sv3-124",
+      "number": "124",
+      "name": "Koraidon ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-124/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-124/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-124/large"
+      }
+    },
+    {
+      "id": "sv3-125",
+      "number": "125",
+      "name": "Charizard ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-125/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-125/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-125/large"
+      }
+    },
+    {
+      "id": "sv3-126",
+      "number": "126",
+      "name": "Paldean Wooper",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-126/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-126/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-126/large"
+      }
+    },
+    {
+      "id": "sv3-127",
+      "number": "127",
+      "name": "Paldean Wooper",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-127/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-127/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-127/large"
+      }
+    },
+    {
+      "id": "sv3-128",
+      "number": "128",
+      "name": "Paldean Clodsire",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-128/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-128/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-128/large"
+      }
+    },
+    {
+      "id": "sv3-129",
+      "number": "129",
+      "name": "Paldean Clodsire",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-129/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-129/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-129/large"
+      }
+    },
+    {
+      "id": "sv3-130",
+      "number": "130",
+      "name": "Umbreon",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-130/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-130/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-130/large"
+      }
+    },
+    {
+      "id": "sv3-131",
+      "number": "131",
+      "name": "Houndour",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-131/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-131/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-131/large"
+      }
+    },
+    {
+      "id": "sv3-132",
+      "number": "132",
+      "name": "Houndour",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-132/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-132/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-132/large"
+      }
+    },
+    {
+      "id": "sv3-133",
+      "number": "133",
+      "name": "Houndoom",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-133/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-133/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-133/large"
+      }
+    },
+    {
+      "id": "sv3-134",
+      "number": "134",
+      "name": "Houndoom ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-134/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-134/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-134/large"
+      }
+    },
+    {
+      "id": "sv3-135",
+      "number": "135",
+      "name": "Absol ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-135/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-135/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-135/large"
+      }
+    },
+    {
+      "id": "sv3-136",
+      "number": "136",
+      "name": "Darkrai",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-136/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-136/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-136/large"
+      }
+    },
+    {
+      "id": "sv3-137",
+      "number": "137",
+      "name": "Inkay",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-137/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-137/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-137/large"
+      }
+    },
+    {
+      "id": "sv3-138",
+      "number": "138",
+      "name": "Malamar",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-138/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-138/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-138/large"
+      }
+    },
+    {
+      "id": "sv3-139",
+      "number": "139",
+      "name": "Salandit",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-139/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-139/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-139/large"
+      }
+    },
+    {
+      "id": "sv3-140",
+      "number": "140",
+      "name": "Salazzle",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-140/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-140/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-140/large"
+      }
+    },
+    {
+      "id": "sv3-141",
+      "number": "141",
+      "name": "Scizor",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-141/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-141/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-141/large"
+      }
+    },
+    {
+      "id": "sv3-142",
+      "number": "142",
+      "name": "Skarmory",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-142/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-142/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-142/large"
+      }
+    },
+    {
+      "id": "sv3-143",
+      "number": "143",
+      "name": "Mawile",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-143/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-143/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-143/large"
+      }
+    },
+    {
+      "id": "sv3-144",
+      "number": "144",
+      "name": "Bronzor",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-144/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-144/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-144/large"
+      }
+    },
+    {
+      "id": "sv3-145",
+      "number": "145",
+      "name": "Bronzong",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-145/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-145/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-145/large"
+      }
+    },
+    {
+      "id": "sv3-146",
+      "number": "146",
+      "name": "Probopass",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-146/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-146/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-146/large"
+      }
+    },
+    {
+      "id": "sv3-147",
+      "number": "147",
+      "name": "Excadrill",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-147/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-147/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-147/large"
+      }
+    },
+    {
+      "id": "sv3-148",
+      "number": "148",
+      "name": "Pawniard",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-148/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-148/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-148/large"
+      }
+    },
+    {
+      "id": "sv3-149",
+      "number": "149",
+      "name": "Bisharp",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-149/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-149/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-149/large"
+      }
+    },
+    {
+      "id": "sv3-150",
+      "number": "150",
+      "name": "Kingambit",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-150/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-150/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-150/large"
+      }
+    },
+    {
+      "id": "sv3-151",
+      "number": "151",
+      "name": "Togedemaru",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-151/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-151/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-151/large"
+      }
+    },
+    {
+      "id": "sv3-152",
+      "number": "152",
+      "name": "Meltan",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-152/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-152/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-152/large"
+      }
+    },
+    {
+      "id": "sv3-153",
+      "number": "153",
+      "name": "Melmetal ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-153/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-153/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-153/large"
+      }
+    },
+    {
+      "id": "sv3-154",
+      "number": "154",
+      "name": "Varoom",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-154/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-154/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-154/large"
+      }
+    },
+    {
+      "id": "sv3-155",
+      "number": "155",
+      "name": "Varoom",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-155/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-155/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-155/large"
+      }
+    },
+    {
+      "id": "sv3-156",
+      "number": "156",
+      "name": "Revavroom ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-156/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-156/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-156/large"
+      }
+    },
+    {
+      "id": "sv3-157",
+      "number": "157",
+      "name": "Dratini",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-157/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-157/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-157/large"
+      }
+    },
+    {
+      "id": "sv3-158",
+      "number": "158",
+      "name": "Dragonair",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-158/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-158/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-158/large"
+      }
+    },
+    {
+      "id": "sv3-159",
+      "number": "159",
+      "name": "Dragonite ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-159/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-159/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-159/large"
+      }
+    },
+    {
+      "id": "sv3-160",
+      "number": "160",
+      "name": "Altaria",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-160/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-160/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-160/large"
+      }
+    },
+    {
+      "id": "sv3-161",
+      "number": "161",
+      "name": "Drampa",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-161/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-161/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-161/large"
+      }
+    },
+    {
+      "id": "sv3-162",
+      "number": "162",
+      "name": "Pidgey",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-162/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-162/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-162/large"
+      }
+    },
+    {
+      "id": "sv3-163",
+      "number": "163",
+      "name": "Pidgeotto",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-163/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-163/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-163/large"
+      }
+    },
+    {
+      "id": "sv3-164",
+      "number": "164",
+      "name": "Pidgeot ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-164/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-164/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-164/large"
+      }
+    },
+    {
+      "id": "sv3-165",
+      "number": "165",
+      "name": "Kangaskhan",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-165/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-165/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-165/large"
+      }
+    },
+    {
+      "id": "sv3-166",
+      "number": "166",
+      "name": "Eevee",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-166/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-166/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-166/large"
+      }
+    },
+    {
+      "id": "sv3-167",
+      "number": "167",
+      "name": "Zigzagoon",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-167/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-167/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-167/large"
+      }
+    },
+    {
+      "id": "sv3-168",
+      "number": "168",
+      "name": "Linoone",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-168/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-168/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-168/large"
+      }
+    },
+    {
+      "id": "sv3-169",
+      "number": "169",
+      "name": "Swablu",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-169/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-169/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-169/large"
+      }
+    },
+    {
+      "id": "sv3-170",
+      "number": "170",
+      "name": "Lillipup",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-170/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-170/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-170/large"
+      }
+    },
+    {
+      "id": "sv3-171",
+      "number": "171",
+      "name": "Herdier",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-171/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-171/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-171/large"
+      }
+    },
+    {
+      "id": "sv3-172",
+      "number": "172",
+      "name": "Stoutland",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-172/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-172/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-172/large"
+      }
+    },
+    {
+      "id": "sv3-173",
+      "number": "173",
+      "name": "Audino",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-173/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-173/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-173/large"
+      }
+    },
+    {
+      "id": "sv3-174",
+      "number": "174",
+      "name": "Bouffalant",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-174/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-174/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-174/large"
+      }
+    },
+    {
+      "id": "sv3-175",
+      "number": "175",
+      "name": "Bunnelby",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-175/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-175/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-175/large"
+      }
+    },
+    {
+      "id": "sv3-176",
+      "number": "176",
+      "name": "Yungoos",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-176/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-176/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-176/large"
+      }
+    },
+    {
+      "id": "sv3-177",
+      "number": "177",
+      "name": "Gumshoos",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-177/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-177/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-177/large"
+      }
+    },
+    {
+      "id": "sv3-178",
+      "number": "178",
+      "name": "Skwovet",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-178/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-178/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-178/large"
+      }
+    },
+    {
+      "id": "sv3-179",
+      "number": "179",
+      "name": "Greedent ex",
+      "rarity": "Double Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-179/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-179/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-179/large"
+      }
+    },
+    {
+      "id": "sv3-180",
+      "number": "180",
+      "name": "Lechonk",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-180/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-180/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-180/large"
+      }
+    },
+    {
+      "id": "sv3-181",
+      "number": "181",
+      "name": "Lechonk",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-181/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-181/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-181/large"
+      }
+    },
+    {
+      "id": "sv3-182",
+      "number": "182",
+      "name": "Lechonk",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-182/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-182/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-182/large"
+      }
+    },
+    {
+      "id": "sv3-183",
+      "number": "183",
+      "name": "Oinkologne",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-183/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-183/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-183/large"
+      }
+    },
+    {
+      "id": "sv3-184",
+      "number": "184",
+      "name": "Oinkologne",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-184/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-184/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-184/large"
+      }
+    },
+    {
+      "id": "sv3-185",
+      "number": "185",
+      "name": "Flamigo",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-185/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-185/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-185/large"
+      }
+    },
+    {
+      "id": "sv3-186",
+      "number": "186",
+      "name": "Arven",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-186/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-186/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-186/large"
+      }
+    },
+    {
+      "id": "sv3-187",
+      "number": "187",
+      "name": "Brassius",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-187/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-187/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-187/large"
+      }
+    },
+    {
+      "id": "sv3-188",
+      "number": "188",
+      "name": "Geeta",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-188/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-188/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-188/large"
+      }
+    },
+    {
+      "id": "sv3-189",
+      "number": "189",
+      "name": "Letter of Encouragement",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-189/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-189/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-189/large"
+      }
+    },
+    {
+      "id": "sv3-190",
+      "number": "190",
+      "name": "Ortega",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-190/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-190/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-190/large"
+      }
+    },
+    {
+      "id": "sv3-191",
+      "number": "191",
+      "name": "Patrol Cap",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-191/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-191/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-191/large"
+      }
+    },
+    {
+      "id": "sv3-192",
+      "number": "192",
+      "name": "Pokémon League Headquarters",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-192/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-192/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-192/large"
+      }
+    },
+    {
+      "id": "sv3-193",
+      "number": "193",
+      "name": "Poppy",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-193/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-193/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-193/large"
+      }
+    },
+    {
+      "id": "sv3-194",
+      "number": "194",
+      "name": "Ryme",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-194/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-194/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-194/large"
+      }
+    },
+    {
+      "id": "sv3-195",
+      "number": "195",
+      "name": "Team Star Grunt",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-195/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-195/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-195/large"
+      }
+    },
+    {
+      "id": "sv3-196",
+      "number": "196",
+      "name": "Town Store",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-196/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-196/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-196/large"
+      }
+    },
+    {
+      "id": "sv3-197",
+      "number": "197",
+      "name": "Vengeful Punch",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-197/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-197/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-197/large"
+      }
+    },
+    {
+      "id": "sv3-198",
+      "number": "198",
+      "name": "Gloom",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-198/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-198/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-198/large"
+      }
+    },
+    {
+      "id": "sv3-199",
+      "number": "199",
+      "name": "Ninetales",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-199/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-199/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-199/large"
+      }
+    },
+    {
+      "id": "sv3-200",
+      "number": "200",
+      "name": "Palafin",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-200/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-200/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-200/large"
+      }
+    },
+    {
+      "id": "sv3-201",
+      "number": "201",
+      "name": "Bellibolt",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-201/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-201/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-201/large"
+      }
+    },
+    {
+      "id": "sv3-202",
+      "number": "202",
+      "name": "Cleffa",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-202/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-202/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-202/large"
+      }
+    },
+    {
+      "id": "sv3-203",
+      "number": "203",
+      "name": "Larvitar",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-203/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-203/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-203/large"
+      }
+    },
+    {
+      "id": "sv3-204",
+      "number": "204",
+      "name": "Houndour",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-204/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-204/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-204/large"
+      }
+    },
+    {
+      "id": "sv3-205",
+      "number": "205",
+      "name": "Scizor",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-205/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-205/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-205/large"
+      }
+    },
+    {
+      "id": "sv3-206",
+      "number": "206",
+      "name": "Varoom",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-206/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-206/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-206/large"
+      }
+    },
+    {
+      "id": "sv3-207",
+      "number": "207",
+      "name": "Pidgey",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-207/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-207/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-207/large"
+      }
+    },
+    {
+      "id": "sv3-208",
+      "number": "208",
+      "name": "Pidgeotto",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-208/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-208/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-208/large"
+      }
+    },
+    {
+      "id": "sv3-209",
+      "number": "209",
+      "name": "Lechonk",
+      "rarity": "Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-209/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-209/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-209/large"
+      }
+    },
+    {
+      "id": "sv3-210",
+      "number": "210",
+      "name": "Eiscue ex",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-210/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-210/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-210/large"
+      }
+    },
+    {
+      "id": "sv3-211",
+      "number": "211",
+      "name": "Tyranitar ex",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-211/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-211/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-211/large"
+      }
+    },
+    {
+      "id": "sv3-212",
+      "number": "212",
+      "name": "Vespiquen ex",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-212/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-212/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-212/large"
+      }
+    },
+    {
+      "id": "sv3-213",
+      "number": "213",
+      "name": "Glimmora ex",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-213/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-213/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-213/large"
+      }
+    },
+    {
+      "id": "sv3-214",
+      "number": "214",
+      "name": "Absol ex",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-214/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-214/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-214/large"
+      }
+    },
+    {
+      "id": "sv3-215",
+      "number": "215",
+      "name": "Charizard ex",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-215/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-215/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-215/large"
+      }
+    },
+    {
+      "id": "sv3-216",
+      "number": "216",
+      "name": "Revavroom ex",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-216/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-216/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-216/large"
+      }
+    },
+    {
+      "id": "sv3-217",
+      "number": "217",
+      "name": "Pidgeot ex",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-217/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-217/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-217/large"
+      }
+    },
+    {
+      "id": "sv3-218",
+      "number": "218",
+      "name": "Geeta",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-218/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-218/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-218/large"
+      }
+    },
+    {
+      "id": "sv3-219",
+      "number": "219",
+      "name": "Ortega",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-219/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-219/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-219/large"
+      }
+    },
+    {
+      "id": "sv3-220",
+      "number": "220",
+      "name": "Poppy",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-220/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-220/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-220/large"
+      }
+    },
+    {
+      "id": "sv3-221",
+      "number": "221",
+      "name": "Ryme",
+      "rarity": "Ultra Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-221/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-221/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-221/large"
+      }
+    },
+    {
+      "id": "sv3-222",
+      "number": "222",
+      "name": "Eiscue ex",
+      "rarity": "Special Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-222/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-222/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-222/large"
+      }
+    },
+    {
+      "id": "sv3-223",
+      "number": "223",
+      "name": "Charizard ex",
+      "rarity": "Special Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-223/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-223/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-223/large"
+      }
+    },
+    {
+      "id": "sv3-224",
+      "number": "224",
+      "name": "Revavroom ex",
+      "rarity": "Special Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-224/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-224/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-224/large"
+      }
+    },
+    {
+      "id": "sv3-225",
+      "number": "225",
+      "name": "Pidgeot ex",
+      "rarity": "Special Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-225/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-225/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-225/large"
+      }
+    },
+    {
+      "id": "sv3-226",
+      "number": "226",
+      "name": "Geeta",
+      "rarity": "Special Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-226/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-226/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-226/large"
+      }
+    },
+    {
+      "id": "sv3-227",
+      "number": "227",
+      "name": "Poppy",
+      "rarity": "Special Illustration Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-227/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-227/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-227/large"
+      }
+    },
+    {
+      "id": "sv3-228",
+      "number": "228",
+      "name": "Charizard ex",
+      "rarity": "Hyper Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-228/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-228/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-228/large"
+      }
+    },
+    {
+      "id": "sv3-229",
+      "number": "229",
+      "name": "Artazon",
+      "rarity": "Hyper Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-229/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-229/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-229/large"
+      }
+    },
+    {
+      "id": "sv3-230",
+      "number": "230",
+      "name": "Basic Fire Energy",
+      "rarity": "Hyper Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sv3-230/small",
+        "medium": "https://images.scrydex.com/pokemon/sv3-230/medium",
+        "large": "https://images.scrydex.com/pokemon/sv3-230/large"
+      }
+    }
+  ]
+}

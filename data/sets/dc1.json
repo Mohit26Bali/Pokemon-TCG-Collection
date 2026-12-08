@@ -1,0 +1,422 @@
+{
+  "id": "dc1",
+  "name": "Double Crisis",
+  "series": "XY",
+  "total": 34,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2015/03/25",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/dc1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dc1-symbol/symbol",
+  "cards": [
+    {
+      "id": "dc1-1",
+      "number": "1",
+      "name": "Team Magma's Numel",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-1/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-1/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-1/large"
+      }
+    },
+    {
+      "id": "dc1-2",
+      "number": "2",
+      "name": "Team Magma's Camerupt",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-2/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-2/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-2/large"
+      }
+    },
+    {
+      "id": "dc1-3",
+      "number": "3",
+      "name": "Team Aqua's Spheal",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-3/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-3/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-3/large"
+      }
+    },
+    {
+      "id": "dc1-4",
+      "number": "4",
+      "name": "Team Aqua's Sealeo",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-4/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-4/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-4/large"
+      }
+    },
+    {
+      "id": "dc1-5",
+      "number": "5",
+      "name": "Team Aqua's Walrein",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-5/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-5/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-5/large"
+      }
+    },
+    {
+      "id": "dc1-6",
+      "number": "6",
+      "name": "Team Aqua's Kyogre-EX",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-6/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-6/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-6/large"
+      }
+    },
+    {
+      "id": "dc1-7",
+      "number": "7",
+      "name": "Team Aqua's Grimer",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-7/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-7/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-7/large"
+      }
+    },
+    {
+      "id": "dc1-8",
+      "number": "8",
+      "name": "Team Aqua's Muk",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-8/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-8/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-8/large"
+      }
+    },
+    {
+      "id": "dc1-9",
+      "number": "9",
+      "name": "Team Aqua's Seviper",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-9/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-9/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-9/large"
+      }
+    },
+    {
+      "id": "dc1-10",
+      "number": "10",
+      "name": "Team Magma's Baltoy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-10/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-10/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-10/large"
+      }
+    },
+    {
+      "id": "dc1-11",
+      "number": "11",
+      "name": "Team Magma's Claydol",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-11/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-11/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-11/large"
+      }
+    },
+    {
+      "id": "dc1-12",
+      "number": "12",
+      "name": "Team Magma's Aron",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-12/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-12/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-12/large"
+      }
+    },
+    {
+      "id": "dc1-13",
+      "number": "13",
+      "name": "Team Magma's Lairon",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-13/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-13/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-13/large"
+      }
+    },
+    {
+      "id": "dc1-14",
+      "number": "14",
+      "name": "Team Magma's Aggron",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-14/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-14/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-14/large"
+      }
+    },
+    {
+      "id": "dc1-15",
+      "number": "15",
+      "name": "Team Magma's Groudon-EX",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-15/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-15/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-15/large"
+      }
+    },
+    {
+      "id": "dc1-16",
+      "number": "16",
+      "name": "Team Aqua's Poochyena",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-16/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-16/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-16/large"
+      }
+    },
+    {
+      "id": "dc1-17",
+      "number": "17",
+      "name": "Team Magma's Poochyena",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-17/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-17/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-17/large"
+      }
+    },
+    {
+      "id": "dc1-18",
+      "number": "18",
+      "name": "Team Aqua's Mightyena",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-18/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-18/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-18/large"
+      }
+    },
+    {
+      "id": "dc1-19",
+      "number": "19",
+      "name": "Team Magma's Mightyena",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-19/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-19/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-19/large"
+      }
+    },
+    {
+      "id": "dc1-20",
+      "number": "20",
+      "name": "Team Aqua's Carvanha",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-20/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-20/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-20/large"
+      }
+    },
+    {
+      "id": "dc1-21",
+      "number": "21",
+      "name": "Team Aqua's Sharpedo",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-21/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-21/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-21/large"
+      }
+    },
+    {
+      "id": "dc1-22",
+      "number": "22",
+      "name": "Team Magma's Zangoose",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-22/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-22/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-22/large"
+      }
+    },
+    {
+      "id": "dc1-23",
+      "number": "23",
+      "name": "Aqua Diffuser",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-23/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-23/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-23/large"
+      }
+    },
+    {
+      "id": "dc1-24",
+      "number": "24",
+      "name": "Magma Pointer",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-24/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-24/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-24/large"
+      }
+    },
+    {
+      "id": "dc1-25",
+      "number": "25",
+      "name": "Team Aqua Admin",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-25/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-25/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-25/large"
+      }
+    },
+    {
+      "id": "dc1-26",
+      "number": "26",
+      "name": "Team Aqua Grunt",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-26/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-26/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-26/large"
+      }
+    },
+    {
+      "id": "dc1-27",
+      "number": "27",
+      "name": "Team Aqua's Great Ball",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-27/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-27/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-27/large"
+      }
+    },
+    {
+      "id": "dc1-28",
+      "number": "28",
+      "name": "Team Aqua's Secret Base",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-28/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-28/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-28/large"
+      }
+    },
+    {
+      "id": "dc1-29",
+      "number": "29",
+      "name": "Team Magma Admin",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-29/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-29/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-29/large"
+      }
+    },
+    {
+      "id": "dc1-30",
+      "number": "30",
+      "name": "Team Magma Grunt",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-30/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-30/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-30/large"
+      }
+    },
+    {
+      "id": "dc1-31",
+      "number": "31",
+      "name": "Team Magma's Great Ball",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-31/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-31/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-31/large"
+      }
+    },
+    {
+      "id": "dc1-32",
+      "number": "32",
+      "name": "Team Magma's Secret Base",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-32/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-32/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-32/large"
+      }
+    },
+    {
+      "id": "dc1-33",
+      "number": "33",
+      "name": "Double Aqua Energy",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-33/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-33/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-33/large"
+      }
+    },
+    {
+      "id": "dc1-34",
+      "number": "34",
+      "name": "Double Magma Energy",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/dc1-34/small",
+        "medium": "https://images.scrydex.com/pokemon/dc1-34/medium",
+        "large": "https://images.scrydex.com/pokemon/dc1-34/large"
+      }
+    }
+  ]
+}

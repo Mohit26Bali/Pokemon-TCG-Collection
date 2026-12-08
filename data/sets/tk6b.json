@@ -1,0 +1,375 @@
+{
+  "id": "tk6b",
+  "name": "XY Trainer Kit Noivern",
+  "series": "XY",
+  "total": 30,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2014/03/12",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/tk6b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk6b-symbol/symbol",
+  "cards": [
+    {
+      "id": "tk6b-1",
+      "number": "1",
+      "name": "Spoink",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-1/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-1/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-1/large"
+      }
+    },
+    {
+      "id": "tk6b-2",
+      "number": "2",
+      "name": "Gourgeist",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-2/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-2/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-2/large"
+      }
+    },
+    {
+      "id": "tk6b-3",
+      "number": "3",
+      "name": "Arbok",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-3/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-3/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-3/large"
+      }
+    },
+    {
+      "id": "tk6b-4",
+      "number": "4",
+      "name": "Bunnelby",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-4/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-4/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-4/large"
+      }
+    },
+    {
+      "id": "tk6b-5",
+      "number": "5",
+      "name": "Psychic Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-5/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-5/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-5/large"
+      }
+    },
+    {
+      "id": "tk6b-6",
+      "number": "6",
+      "name": "Psychic Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-6/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-6/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-6/large"
+      }
+    },
+    {
+      "id": "tk6b-7",
+      "number": "7",
+      "name": "Psychic Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-7/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-7/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-7/large"
+      }
+    },
+    {
+      "id": "tk6b-8",
+      "number": "8",
+      "name": "Psychic Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-8/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-8/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-8/large"
+      }
+    },
+    {
+      "id": "tk6b-9",
+      "number": "9",
+      "name": "Psychic Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-9/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-9/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-9/large"
+      }
+    },
+    {
+      "id": "tk6b-10",
+      "number": "10",
+      "name": "Psychic Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-10/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-10/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-10/large"
+      }
+    },
+    {
+      "id": "tk6b-11",
+      "number": "11",
+      "name": "Pumpkaboo",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-11/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-11/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-11/large"
+      }
+    },
+    {
+      "id": "tk6b-12",
+      "number": "12",
+      "name": "Noibat",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-12/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-12/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-12/large"
+      }
+    },
+    {
+      "id": "tk6b-13",
+      "number": "13",
+      "name": "Noivern",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-13/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-13/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-13/large"
+      }
+    },
+    {
+      "id": "tk6b-14",
+      "number": "14",
+      "name": "Pokémon Catcher",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-14/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-14/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-14/large"
+      }
+    },
+    {
+      "id": "tk6b-15",
+      "number": "15",
+      "name": "Potion",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-15/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-15/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-15/large"
+      }
+    },
+    {
+      "id": "tk6b-16",
+      "number": "16",
+      "name": "Ekans",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-16/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-16/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-16/large"
+      }
+    },
+    {
+      "id": "tk6b-17",
+      "number": "17",
+      "name": "Psychic Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-17/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-17/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-17/large"
+      }
+    },
+    {
+      "id": "tk6b-18",
+      "number": "18",
+      "name": "Pumpkaboo",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-18/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-18/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-18/large"
+      }
+    },
+    {
+      "id": "tk6b-19",
+      "number": "19",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-19/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-19/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-19/large"
+      }
+    },
+    {
+      "id": "tk6b-20",
+      "number": "20",
+      "name": "Furfrou",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-20/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-20/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-20/large"
+      }
+    },
+    {
+      "id": "tk6b-21",
+      "number": "21",
+      "name": "Poké Ball",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-21/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-21/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-21/large"
+      }
+    },
+    {
+      "id": "tk6b-22",
+      "number": "22",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-22/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-22/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-22/large"
+      }
+    },
+    {
+      "id": "tk6b-23",
+      "number": "23",
+      "name": "Noibat",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-23/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-23/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-23/large"
+      }
+    },
+    {
+      "id": "tk6b-24",
+      "number": "24",
+      "name": "Professor's Letter",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-24/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-24/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-24/large"
+      }
+    },
+    {
+      "id": "tk6b-25",
+      "number": "25",
+      "name": "Psychic Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-25/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-25/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-25/large"
+      }
+    },
+    {
+      "id": "tk6b-26",
+      "number": "26",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-26/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-26/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-26/large"
+      }
+    },
+    {
+      "id": "tk6b-27",
+      "number": "27",
+      "name": "Potion",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-27/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-27/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-27/large"
+      }
+    },
+    {
+      "id": "tk6b-28",
+      "number": "28",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-28/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-28/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-28/large"
+      }
+    },
+    {
+      "id": "tk6b-29",
+      "number": "29",
+      "name": "Switch",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-29/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-29/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-29/large"
+      }
+    },
+    {
+      "id": "tk6b-30",
+      "number": "30",
+      "name": "Noivern",
+      "rarity": "Common",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6b-30/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6b-30/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6b-30/large"
+      }
+    }
+  ],
+  "packable": false
+}

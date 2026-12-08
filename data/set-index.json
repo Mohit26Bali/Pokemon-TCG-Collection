@@ -654,6 +654,232 @@
   "packable": false
  },
  {
+  "id": "xy12",
+  "name": "Evolutions",
+  "series": "XY",
+  "total": 113,
+  "release_date": "2016/11/02",
+  "logo": "https://images.scrydex.com/pokemon/xy12-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy12-symbol/symbol"
+ },
+ {
+  "id": "xy11",
+  "name": "Steam Siege",
+  "series": "XY",
+  "total": 116,
+  "release_date": "2016/08/03",
+  "logo": "https://images.scrydex.com/pokemon/xy11-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy11-symbol/symbol"
+ },
+ {
+  "id": "xy10",
+  "name": "Fates Collide",
+  "series": "XY",
+  "total": 129,
+  "release_date": "2016/05/02",
+  "logo": "https://images.scrydex.com/pokemon/xy10-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy10-symbol/symbol"
+ },
+ {
+  "id": "tk9a",
+  "name": "XY Trainer Kit Suicune",
+  "series": "XY",
+  "total": 30,
+  "release_date": "2016/04/27",
+  "logo": "https://images.scrydex.com/pokemon/tk9a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk9a-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "tk9b",
+  "name": "XY Trainer Kit Pikachu Libre",
+  "series": "XY",
+  "total": 30,
+  "release_date": "2016/04/27",
+  "logo": "https://images.scrydex.com/pokemon/tk9b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk9b-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "g1",
+  "name": "Generations",
+  "series": "XY",
+  "total": 117,
+  "release_date": "2016/02/22",
+  "logo": "https://images.scrydex.com/pokemon/g1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/g1-symbol/symbol"
+ },
+ {
+  "id": "xy9",
+  "name": "BREAKpoint",
+  "series": "XY",
+  "total": 126,
+  "release_date": "2016/02/03",
+  "logo": "https://images.scrydex.com/pokemon/xy9-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy9-symbol/symbol"
+ },
+ {
+  "id": "xy8",
+  "name": "BREAKthrough",
+  "series": "XY",
+  "total": 165,
+  "release_date": "2015/11/04",
+  "logo": "https://images.scrydex.com/pokemon/xy8-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy8-symbol/symbol"
+ },
+ {
+  "id": "xy7",
+  "name": "Ancient Origins",
+  "series": "XY",
+  "total": 101,
+  "release_date": "2015/08/12",
+  "logo": "https://images.scrydex.com/pokemon/xy7-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy7-symbol/symbol"
+ },
+ {
+  "id": "xy6",
+  "name": "Roaring Skies",
+  "series": "XY",
+  "total": 112,
+  "release_date": "2015/05/06",
+  "logo": "https://images.scrydex.com/pokemon/xy6-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy6-symbol/symbol"
+ },
+ {
+  "id": "tk8a",
+  "name": "XY Trainer Kit Latios",
+  "series": "XY",
+  "total": 30,
+  "release_date": "2015/04/29",
+  "logo": "https://images.scrydex.com/pokemon/tk8a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk8a-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "tk8b",
+  "name": "XY Trainer Kit Latias",
+  "series": "XY",
+  "total": 30,
+  "release_date": "2015/04/29",
+  "logo": "https://images.scrydex.com/pokemon/tk8b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk8b-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "dc1",
+  "name": "Double Crisis",
+  "series": "XY",
+  "total": 34,
+  "release_date": "2015/03/25",
+  "logo": "https://images.scrydex.com/pokemon/dc1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dc1-symbol/symbol"
+ },
+ {
+  "id": "xy5",
+  "name": "Primal Clash",
+  "series": "XY",
+  "total": 164,
+  "release_date": "2015/02/04",
+  "logo": "https://images.scrydex.com/pokemon/xy5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy5-symbol/symbol"
+ },
+ {
+  "id": "xy4",
+  "name": "Phantom Forces",
+  "series": "XY",
+  "total": 124,
+  "release_date": "2014/11/05",
+  "logo": "https://images.scrydex.com/pokemon/xy4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy4-symbol/symbol"
+ },
+ {
+  "id": "tk7a",
+  "name": "XY Trainer Kit Wigglytuff",
+  "series": "XY",
+  "total": 30,
+  "release_date": "2014/11/01",
+  "logo": "https://images.scrydex.com/pokemon/tk7a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk7a-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "tk7b",
+  "name": "XY Trainer Kit Bisharp",
+  "series": "XY",
+  "total": 30,
+  "release_date": "2014/11/01",
+  "logo": "https://images.scrydex.com/pokemon/tk7b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk7b-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "xy3",
+  "name": "Furious Fists",
+  "series": "XY",
+  "total": 114,
+  "release_date": "2014/08/13",
+  "logo": "https://images.scrydex.com/pokemon/xy3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy3-symbol/symbol"
+ },
+ {
+  "id": "xy2",
+  "name": "Flashfire",
+  "series": "XY",
+  "total": 110,
+  "release_date": "2014/05/07",
+  "logo": "https://images.scrydex.com/pokemon/xy2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy2-symbol/symbol"
+ },
+ {
+  "id": "tk6a",
+  "name": "XY Trainer Kit Sylveon",
+  "series": "XY",
+  "total": 30,
+  "release_date": "2014/03/12",
+  "logo": "https://images.scrydex.com/pokemon/tk6a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk6a-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "tk6b",
+  "name": "XY Trainer Kit Noivern",
+  "series": "XY",
+  "total": 30,
+  "release_date": "2014/03/12",
+  "logo": "https://images.scrydex.com/pokemon/tk6b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk6b-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "xy1",
+  "name": "XY",
+  "series": "XY",
+  "total": 146,
+  "release_date": "2014/02/05",
+  "logo": "https://images.scrydex.com/pokemon/xy1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy1-symbol/symbol"
+ },
+ {
+  "id": "xy0",
+  "name": "Kalos Starter Set",
+  "series": "XY",
+  "total": 39,
+  "release_date": "2013/11/08",
+  "logo": "https://images.scrydex.com/pokemon/xy0-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy0-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "xyp",
+  "name": "XY Black Star Promos",
+  "series": "XY",
+  "total": 216,
+  "release_date": "2013/10/12",
+  "logo": "https://images.scrydex.com/pokemon/xyp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xyp-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "ex16",
   "name": "Power Keepers",
   "series": "EX",

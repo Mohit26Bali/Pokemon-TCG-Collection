@@ -1,0 +1,375 @@
+{
+  "id": "tk6a",
+  "name": "XY Trainer Kit Sylveon",
+  "series": "XY",
+  "total": 30,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2014/03/12",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/tk6a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk6a-symbol/symbol",
+  "cards": [
+    {
+      "id": "tk6a-1",
+      "number": "1",
+      "name": "Fletchling",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-1/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-1/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-1/large"
+      }
+    },
+    {
+      "id": "tk6a-2",
+      "number": "2",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-2/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-2/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-2/large"
+      }
+    },
+    {
+      "id": "tk6a-3",
+      "number": "3",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-3/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-3/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-3/large"
+      }
+    },
+    {
+      "id": "tk6a-4",
+      "number": "4",
+      "name": "Switch",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-4/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-4/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-4/large"
+      }
+    },
+    {
+      "id": "tk6a-5",
+      "number": "5",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-5/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-5/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-5/large"
+      }
+    },
+    {
+      "id": "tk6a-6",
+      "number": "6",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-6/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-6/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-6/large"
+      }
+    },
+    {
+      "id": "tk6a-7",
+      "number": "7",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-7/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-7/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-7/large"
+      }
+    },
+    {
+      "id": "tk6a-8",
+      "number": "8",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-8/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-8/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-8/large"
+      }
+    },
+    {
+      "id": "tk6a-9",
+      "number": "9",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-9/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-9/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-9/large"
+      }
+    },
+    {
+      "id": "tk6a-10",
+      "number": "10",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-10/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-10/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-10/large"
+      }
+    },
+    {
+      "id": "tk6a-11",
+      "number": "11",
+      "name": "Snubbull",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-11/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-11/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-11/large"
+      }
+    },
+    {
+      "id": "tk6a-12",
+      "number": "12",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-12/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-12/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-12/large"
+      }
+    },
+    {
+      "id": "tk6a-13",
+      "number": "13",
+      "name": "Eevee",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-13/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-13/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-13/large"
+      }
+    },
+    {
+      "id": "tk6a-14",
+      "number": "14",
+      "name": "Granbull",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-14/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-14/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-14/large"
+      }
+    },
+    {
+      "id": "tk6a-15",
+      "number": "15",
+      "name": "Sylveon",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-15/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-15/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-15/large"
+      }
+    },
+    {
+      "id": "tk6a-16",
+      "number": "16",
+      "name": "Furfrou",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-16/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-16/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-16/large"
+      }
+    },
+    {
+      "id": "tk6a-17",
+      "number": "17",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-17/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-17/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-17/large"
+      }
+    },
+    {
+      "id": "tk6a-18",
+      "number": "18",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-18/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-18/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-18/large"
+      }
+    },
+    {
+      "id": "tk6a-19",
+      "number": "19",
+      "name": "Fletchling",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-19/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-19/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-19/large"
+      }
+    },
+    {
+      "id": "tk6a-20",
+      "number": "20",
+      "name": "Potion",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-20/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-20/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-20/large"
+      }
+    },
+    {
+      "id": "tk6a-21",
+      "number": "21",
+      "name": "Eevee",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-21/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-21/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-21/large"
+      }
+    },
+    {
+      "id": "tk6a-22",
+      "number": "22",
+      "name": "Furfrou",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-22/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-22/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-22/large"
+      }
+    },
+    {
+      "id": "tk6a-23",
+      "number": "23",
+      "name": "Pokémon Catcher",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-23/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-23/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-23/large"
+      }
+    },
+    {
+      "id": "tk6a-24",
+      "number": "24",
+      "name": "Potion",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-24/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-24/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-24/large"
+      }
+    },
+    {
+      "id": "tk6a-25",
+      "number": "25",
+      "name": "Fairy Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-25/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-25/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-25/large"
+      }
+    },
+    {
+      "id": "tk6a-26",
+      "number": "26",
+      "name": "Poké Ball",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-26/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-26/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-26/large"
+      }
+    },
+    {
+      "id": "tk6a-27",
+      "number": "27",
+      "name": "Snubbull",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-27/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-27/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-27/large"
+      }
+    },
+    {
+      "id": "tk6a-28",
+      "number": "28",
+      "name": "Professor's Letter",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-28/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-28/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-28/large"
+      }
+    },
+    {
+      "id": "tk6a-29",
+      "number": "29",
+      "name": "Granbull",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-29/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-29/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-29/large"
+      }
+    },
+    {
+      "id": "tk6a-30",
+      "number": "30",
+      "name": "Sylveon",
+      "rarity": "Common",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk6a-30/small",
+        "medium": "https://images.scrydex.com/pokemon/tk6a-30/medium",
+        "large": "https://images.scrydex.com/pokemon/tk6a-30/large"
+      }
+    }
+  ],
+  "packable": false
+}

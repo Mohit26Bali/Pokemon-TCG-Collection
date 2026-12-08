@@ -1,0 +1,375 @@
+{
+  "id": "tk9b",
+  "name": "XY Trainer Kit Pikachu Libre",
+  "series": "XY",
+  "total": 30,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2016/04/27",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/tk9b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk9b-symbol/symbol",
+  "cards": [
+    {
+      "id": "tk9b-1",
+      "number": "1",
+      "name": "Glameow",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-1/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-1/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-1/large"
+      }
+    },
+    {
+      "id": "tk9b-2",
+      "number": "2",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-2/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-2/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-2/large"
+      }
+    },
+    {
+      "id": "tk9b-3",
+      "number": "3",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-3/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-3/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-3/large"
+      }
+    },
+    {
+      "id": "tk9b-4",
+      "number": "4",
+      "name": "Electivire",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-4/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-4/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-4/large"
+      }
+    },
+    {
+      "id": "tk9b-5",
+      "number": "5",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-5/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-5/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-5/large"
+      }
+    },
+    {
+      "id": "tk9b-6",
+      "number": "6",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-6/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-6/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-6/large"
+      }
+    },
+    {
+      "id": "tk9b-7",
+      "number": "7",
+      "name": "Taillow",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-7/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-7/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-7/large"
+      }
+    },
+    {
+      "id": "tk9b-8",
+      "number": "8",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-8/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-8/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-8/large"
+      }
+    },
+    {
+      "id": "tk9b-9",
+      "number": "9",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-9/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-9/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-9/large"
+      }
+    },
+    {
+      "id": "tk9b-10",
+      "number": "10",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-10/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-10/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-10/large"
+      }
+    },
+    {
+      "id": "tk9b-11",
+      "number": "11",
+      "name": "Electrike",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-11/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-11/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-11/large"
+      }
+    },
+    {
+      "id": "tk9b-12",
+      "number": "12",
+      "name": "Blitzle",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-12/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-12/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-12/large"
+      }
+    },
+    {
+      "id": "tk9b-13",
+      "number": "13",
+      "name": "Manectric",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-13/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-13/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-13/large"
+      }
+    },
+    {
+      "id": "tk9b-14",
+      "number": "14",
+      "name": "Pikachu Libre",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-14/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-14/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-14/large"
+      }
+    },
+    {
+      "id": "tk9b-15",
+      "number": "15",
+      "name": "Electabuzz",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-15/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-15/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-15/large"
+      }
+    },
+    {
+      "id": "tk9b-16",
+      "number": "16",
+      "name": "Fletchling",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-16/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-16/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-16/large"
+      }
+    },
+    {
+      "id": "tk9b-17",
+      "number": "17",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-17/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-17/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-17/large"
+      }
+    },
+    {
+      "id": "tk9b-18",
+      "number": "18",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-18/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-18/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-18/large"
+      }
+    },
+    {
+      "id": "tk9b-19",
+      "number": "19",
+      "name": "Purugly",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-19/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-19/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-19/large"
+      }
+    },
+    {
+      "id": "tk9b-20",
+      "number": "20",
+      "name": "Tierno",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-20/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-20/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-20/large"
+      }
+    },
+    {
+      "id": "tk9b-21",
+      "number": "21",
+      "name": "Potion",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-21/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-21/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-21/large"
+      }
+    },
+    {
+      "id": "tk9b-22",
+      "number": "22",
+      "name": "Manectric",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-22/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-22/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-22/large"
+      }
+    },
+    {
+      "id": "tk9b-23",
+      "number": "23",
+      "name": "Electabuzz",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-23/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-23/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-23/large"
+      }
+    },
+    {
+      "id": "tk9b-24",
+      "number": "24",
+      "name": "Purugly",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-24/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-24/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-24/large"
+      }
+    },
+    {
+      "id": "tk9b-25",
+      "number": "25",
+      "name": "Electivire",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-25/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-25/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-25/large"
+      }
+    },
+    {
+      "id": "tk9b-26",
+      "number": "26",
+      "name": "Blitzle",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-26/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-26/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-26/large"
+      }
+    },
+    {
+      "id": "tk9b-27",
+      "number": "27",
+      "name": "Glameow",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-27/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-27/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-27/large"
+      }
+    },
+    {
+      "id": "tk9b-28",
+      "number": "28",
+      "name": "Electrike",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-28/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-28/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-28/large"
+      }
+    },
+    {
+      "id": "tk9b-29",
+      "number": "29",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-29/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-29/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-29/large"
+      }
+    },
+    {
+      "id": "tk9b-30",
+      "number": "30",
+      "name": "Pikachu Libre",
+      "rarity": "Common",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk9b-30/small",
+        "medium": "https://images.scrydex.com/pokemon/tk9b-30/medium",
+        "large": "https://images.scrydex.com/pokemon/tk9b-30/large"
+      }
+    }
+  ],
+  "packable": false
+}

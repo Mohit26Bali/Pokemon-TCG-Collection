@@ -1,0 +1,483 @@
+{
+  "id": "xy0",
+  "name": "Kalos Starter Set",
+  "series": "XY",
+  "total": 39,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2013/11/08",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/xy0-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/xy0-symbol/symbol",
+  "cards": [
+    {
+      "id": "xy0-1",
+      "number": "1",
+      "name": "Weedle",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-1/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-1/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-1/large"
+      }
+    },
+    {
+      "id": "xy0-2",
+      "number": "2",
+      "name": "Pansage",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-2/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-2/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-2/large"
+      }
+    },
+    {
+      "id": "xy0-3",
+      "number": "3",
+      "name": "Chespin",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-3/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-3/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-3/large"
+      }
+    },
+    {
+      "id": "xy0-4",
+      "number": "4",
+      "name": "Quilladin",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-4/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-4/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-4/large"
+      }
+    },
+    {
+      "id": "xy0-5",
+      "number": "5",
+      "name": "Chesnaught",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-5/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-5/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-5/large"
+      }
+    },
+    {
+      "id": "xy0-6",
+      "number": "6",
+      "name": "Slugma",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-6/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-6/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-6/large"
+      }
+    },
+    {
+      "id": "xy0-7",
+      "number": "7",
+      "name": "Pansear",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-7/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-7/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-7/large"
+      }
+    },
+    {
+      "id": "xy0-8",
+      "number": "8",
+      "name": "Fennekin",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-8/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-8/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-8/large"
+      }
+    },
+    {
+      "id": "xy0-9",
+      "number": "9",
+      "name": "Braixen",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-9/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-9/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-9/large"
+      }
+    },
+    {
+      "id": "xy0-10",
+      "number": "10",
+      "name": "Delphox",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-10/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-10/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-10/large"
+      }
+    },
+    {
+      "id": "xy0-11",
+      "number": "11",
+      "name": "Panpour",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-11/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-11/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-11/large"
+      }
+    },
+    {
+      "id": "xy0-12",
+      "number": "12",
+      "name": "Froakie",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-12/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-12/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-12/large"
+      }
+    },
+    {
+      "id": "xy0-13",
+      "number": "13",
+      "name": "Frogadier",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-13/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-13/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-13/large"
+      }
+    },
+    {
+      "id": "xy0-14",
+      "number": "14",
+      "name": "Greninja",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-14/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-14/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-14/large"
+      }
+    },
+    {
+      "id": "xy0-15",
+      "number": "15",
+      "name": "Clauncher",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-15/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-15/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-15/large"
+      }
+    },
+    {
+      "id": "xy0-16",
+      "number": "16",
+      "name": "Poochyena",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-16/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-16/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-16/large"
+      }
+    },
+    {
+      "id": "xy0-17",
+      "number": "17",
+      "name": "Mightyena",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-17/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-17/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-17/large"
+      }
+    },
+    {
+      "id": "xy0-18",
+      "number": "18",
+      "name": "Inkay",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-18/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-18/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-18/large"
+      }
+    },
+    {
+      "id": "xy0-19",
+      "number": "19",
+      "name": "Pawniard",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-19/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-19/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-19/large"
+      }
+    },
+    {
+      "id": "xy0-20",
+      "number": "20",
+      "name": "Bisharp",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-20/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-20/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-20/large"
+      }
+    },
+    {
+      "id": "xy0-21",
+      "number": "21",
+      "name": "Honedge",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-21/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-21/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-21/large"
+      }
+    },
+    {
+      "id": "xy0-22",
+      "number": "22",
+      "name": "Snubbull",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-22/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-22/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-22/large"
+      }
+    },
+    {
+      "id": "xy0-23",
+      "number": "23",
+      "name": "Granbull",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-23/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-23/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-23/large"
+      }
+    },
+    {
+      "id": "xy0-24",
+      "number": "24",
+      "name": "Swirlix",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-24/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-24/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-24/large"
+      }
+    },
+    {
+      "id": "xy0-25",
+      "number": "25",
+      "name": "Farfetch'd",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-25/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-25/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-25/large"
+      }
+    },
+    {
+      "id": "xy0-26",
+      "number": "26",
+      "name": "Snorlax",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-26/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-26/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-26/large"
+      }
+    },
+    {
+      "id": "xy0-27",
+      "number": "27",
+      "name": "Miltank",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-27/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-27/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-27/large"
+      }
+    },
+    {
+      "id": "xy0-28",
+      "number": "28",
+      "name": "Skitty",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-28/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-28/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-28/large"
+      }
+    },
+    {
+      "id": "xy0-29",
+      "number": "29",
+      "name": "Bidoof",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-29/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-29/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-29/large"
+      }
+    },
+    {
+      "id": "xy0-30",
+      "number": "30",
+      "name": "Bunnelby",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-30/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-30/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-30/large"
+      }
+    },
+    {
+      "id": "xy0-31",
+      "number": "31",
+      "name": "Fletchling",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-31/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-31/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-31/large"
+      }
+    },
+    {
+      "id": "xy0-32",
+      "number": "32",
+      "name": "Furfrou",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-32/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-32/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-32/large"
+      }
+    },
+    {
+      "id": "xy0-33",
+      "number": "33",
+      "name": "Furfrou",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-33/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-33/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-33/large"
+      }
+    },
+    {
+      "id": "xy0-34",
+      "number": "34",
+      "name": "Crushing Hammer",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-34/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-34/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-34/large"
+      }
+    },
+    {
+      "id": "xy0-35",
+      "number": "35",
+      "name": "Poké Ball",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-35/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-35/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-35/large"
+      }
+    },
+    {
+      "id": "xy0-36",
+      "number": "36",
+      "name": "Pokémon Catcher",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-36/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-36/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-36/large"
+      }
+    },
+    {
+      "id": "xy0-37",
+      "number": "37",
+      "name": "Potion",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-37/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-37/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-37/large"
+      }
+    },
+    {
+      "id": "xy0-38",
+      "number": "38",
+      "name": "Switch",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-38/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-38/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-38/large"
+      }
+    },
+    {
+      "id": "xy0-39",
+      "number": "39",
+      "name": "Tierno",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/xy0-39/small",
+        "medium": "https://images.scrydex.com/pokemon/xy0-39/medium",
+        "large": "https://images.scrydex.com/pokemon/xy0-39/large"
+      }
+    }
+  ],
+  "packable": false
+}

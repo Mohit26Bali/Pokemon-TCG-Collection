@@ -1,0 +1,1143 @@
+{
+  "id": "sma",
+  "name": "Hidden Fates Shiny Vault",
+  "series": "Sun & Moon",
+  "total": 94,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2019/08/23",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/sma-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sma-symbol/symbol",
+  "cards": [
+    {
+      "id": "sma-SV1",
+      "number": "SV1",
+      "name": "Scyther",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV1/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV1/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV1/large"
+      }
+    },
+    {
+      "id": "sma-SV2",
+      "number": "SV2",
+      "name": "Rowlet",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV2/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV2/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV2/large"
+      }
+    },
+    {
+      "id": "sma-SV3",
+      "number": "SV3",
+      "name": "Dartrix",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV3/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV3/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV3/large"
+      }
+    },
+    {
+      "id": "sma-SV4",
+      "number": "SV4",
+      "name": "Wimpod",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV4/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV4/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV4/large"
+      }
+    },
+    {
+      "id": "sma-SV5",
+      "number": "SV5",
+      "name": "Pheromosa",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV5/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV5/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV5/large"
+      }
+    },
+    {
+      "id": "sma-SV6",
+      "number": "SV6",
+      "name": "Charmander",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV6/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV6/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV6/large"
+      }
+    },
+    {
+      "id": "sma-SV7",
+      "number": "SV7",
+      "name": "Charmeleon",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV7/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV7/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV7/large"
+      }
+    },
+    {
+      "id": "sma-SV8",
+      "number": "SV8",
+      "name": "Alolan Vulpix",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV8/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV8/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV8/large"
+      }
+    },
+    {
+      "id": "sma-SV9",
+      "number": "SV9",
+      "name": "Wooper",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV9/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV9/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV9/large"
+      }
+    },
+    {
+      "id": "sma-SV10",
+      "number": "SV10",
+      "name": "Quagsire",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV10/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV10/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV10/large"
+      }
+    },
+    {
+      "id": "sma-SV11",
+      "number": "SV11",
+      "name": "Froakie",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV11/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV11/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV11/large"
+      }
+    },
+    {
+      "id": "sma-SV12",
+      "number": "SV12",
+      "name": "Frogadier",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV12/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV12/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV12/large"
+      }
+    },
+    {
+      "id": "sma-SV13",
+      "number": "SV13",
+      "name": "Voltorb",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV13/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV13/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV13/large"
+      }
+    },
+    {
+      "id": "sma-SV14",
+      "number": "SV14",
+      "name": "Xurkitree",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV14/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV14/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV14/large"
+      }
+    },
+    {
+      "id": "sma-SV15",
+      "number": "SV15",
+      "name": "Seviper",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV15/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV15/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV15/large"
+      }
+    },
+    {
+      "id": "sma-SV16",
+      "number": "SV16",
+      "name": "Shuppet",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV16/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV16/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV16/large"
+      }
+    },
+    {
+      "id": "sma-SV17",
+      "number": "SV17",
+      "name": "Inkay",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV17/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV17/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV17/large"
+      }
+    },
+    {
+      "id": "sma-SV18",
+      "number": "SV18",
+      "name": "Malamar",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV18/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV18/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV18/large"
+      }
+    },
+    {
+      "id": "sma-SV19",
+      "number": "SV19",
+      "name": "Poipole",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV19/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV19/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV19/large"
+      }
+    },
+    {
+      "id": "sma-SV20",
+      "number": "SV20",
+      "name": "Sudowoodo",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV20/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV20/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV20/large"
+      }
+    },
+    {
+      "id": "sma-SV21",
+      "number": "SV21",
+      "name": "Riolu",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV21/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV21/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV21/large"
+      }
+    },
+    {
+      "id": "sma-SV22",
+      "number": "SV22",
+      "name": "Lucario",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV22/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV22/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV22/large"
+      }
+    },
+    {
+      "id": "sma-SV23",
+      "number": "SV23",
+      "name": "Rockruff",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV23/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV23/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV23/large"
+      }
+    },
+    {
+      "id": "sma-SV24",
+      "number": "SV24",
+      "name": "Buzzwole",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV24/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV24/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV24/large"
+      }
+    },
+    {
+      "id": "sma-SV25",
+      "number": "SV25",
+      "name": "Zorua",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV25/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV25/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV25/large"
+      }
+    },
+    {
+      "id": "sma-SV26",
+      "number": "SV26",
+      "name": "Guzzlord",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV26/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV26/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV26/large"
+      }
+    },
+    {
+      "id": "sma-SV27",
+      "number": "SV27",
+      "name": "Magnemite",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV27/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV27/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV27/large"
+      }
+    },
+    {
+      "id": "sma-SV28",
+      "number": "SV28",
+      "name": "Magneton",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV28/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV28/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV28/large"
+      }
+    },
+    {
+      "id": "sma-SV29",
+      "number": "SV29",
+      "name": "Magnezone",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV29/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV29/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV29/large"
+      }
+    },
+    {
+      "id": "sma-SV30",
+      "number": "SV30",
+      "name": "Beldum",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV30/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV30/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV30/large"
+      }
+    },
+    {
+      "id": "sma-SV31",
+      "number": "SV31",
+      "name": "Metang",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV31/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV31/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV31/large"
+      }
+    },
+    {
+      "id": "sma-SV32",
+      "number": "SV32",
+      "name": "Celesteela",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV32/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV32/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV32/large"
+      }
+    },
+    {
+      "id": "sma-SV33",
+      "number": "SV33",
+      "name": "Kartana",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV33/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV33/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV33/large"
+      }
+    },
+    {
+      "id": "sma-SV34",
+      "number": "SV34",
+      "name": "Ralts",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV34/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV34/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV34/large"
+      }
+    },
+    {
+      "id": "sma-SV35",
+      "number": "SV35",
+      "name": "Kirlia",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV35/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV35/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV35/large"
+      }
+    },
+    {
+      "id": "sma-SV36",
+      "number": "SV36",
+      "name": "Diancie",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV36/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV36/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV36/large"
+      }
+    },
+    {
+      "id": "sma-SV37",
+      "number": "SV37",
+      "name": "Altaria",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV37/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV37/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV37/large"
+      }
+    },
+    {
+      "id": "sma-SV38",
+      "number": "SV38",
+      "name": "Gible",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV38/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV38/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV38/large"
+      }
+    },
+    {
+      "id": "sma-SV39",
+      "number": "SV39",
+      "name": "Gabite",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV39/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV39/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV39/large"
+      }
+    },
+    {
+      "id": "sma-SV40",
+      "number": "SV40",
+      "name": "Garchomp",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV40/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV40/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV40/large"
+      }
+    },
+    {
+      "id": "sma-SV41",
+      "number": "SV41",
+      "name": "Eevee",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV41/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV41/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV41/large"
+      }
+    },
+    {
+      "id": "sma-SV42",
+      "number": "SV42",
+      "name": "Swablu",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV42/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV42/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV42/large"
+      }
+    },
+    {
+      "id": "sma-SV43",
+      "number": "SV43",
+      "name": "Noibat",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV43/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV43/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV43/large"
+      }
+    },
+    {
+      "id": "sma-SV44",
+      "number": "SV44",
+      "name": "Oranguru",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV44/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV44/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV44/large"
+      }
+    },
+    {
+      "id": "sma-SV45",
+      "number": "SV45",
+      "name": "Type: Null",
+      "rarity": "Rare Shiny",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV45/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV45/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV45/large"
+      }
+    },
+    {
+      "id": "sma-SV46",
+      "number": "SV46",
+      "name": "Leafeon-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV46/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV46/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV46/large"
+      }
+    },
+    {
+      "id": "sma-SV47",
+      "number": "SV47",
+      "name": "Decidueye-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV47/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV47/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV47/large"
+      }
+    },
+    {
+      "id": "sma-SV48",
+      "number": "SV48",
+      "name": "Golisopod-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV48/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV48/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV48/large"
+      }
+    },
+    {
+      "id": "sma-SV49",
+      "number": "SV49",
+      "name": "Charizard-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV49/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV49/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV49/large"
+      }
+    },
+    {
+      "id": "sma-SV50",
+      "number": "SV50",
+      "name": "Ho-Oh-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV50/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV50/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV50/large"
+      }
+    },
+    {
+      "id": "sma-SV51",
+      "number": "SV51",
+      "name": "Reshiram-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV51/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV51/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV51/large"
+      }
+    },
+    {
+      "id": "sma-SV52",
+      "number": "SV52",
+      "name": "Turtonator-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV52/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV52/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV52/large"
+      }
+    },
+    {
+      "id": "sma-SV53",
+      "number": "SV53",
+      "name": "Alolan Ninetales-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV53/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV53/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV53/large"
+      }
+    },
+    {
+      "id": "sma-SV54",
+      "number": "SV54",
+      "name": "Articuno-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV54/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV54/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV54/large"
+      }
+    },
+    {
+      "id": "sma-SV55",
+      "number": "SV55",
+      "name": "Glaceon-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV55/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV55/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV55/large"
+      }
+    },
+    {
+      "id": "sma-SV56",
+      "number": "SV56",
+      "name": "Greninja-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV56/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV56/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV56/large"
+      }
+    },
+    {
+      "id": "sma-SV57",
+      "number": "SV57",
+      "name": "Electrode-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV57/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV57/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV57/large"
+      }
+    },
+    {
+      "id": "sma-SV58",
+      "number": "SV58",
+      "name": "Xurkitree-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV58/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV58/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV58/large"
+      }
+    },
+    {
+      "id": "sma-SV59",
+      "number": "SV59",
+      "name": "Mewtwo-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV59/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV59/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV59/large"
+      }
+    },
+    {
+      "id": "sma-SV60",
+      "number": "SV60",
+      "name": "Espeon-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV60/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV60/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV60/large"
+      }
+    },
+    {
+      "id": "sma-SV61",
+      "number": "SV61",
+      "name": "Banette-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV61/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV61/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV61/large"
+      }
+    },
+    {
+      "id": "sma-SV62",
+      "number": "SV62",
+      "name": "Nihilego-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV62/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV62/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV62/large"
+      }
+    },
+    {
+      "id": "sma-SV63",
+      "number": "SV63",
+      "name": "Naganadel-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV63/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV63/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV63/large"
+      }
+    },
+    {
+      "id": "sma-SV64",
+      "number": "SV64",
+      "name": "Lucario-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV64/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV64/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV64/large"
+      }
+    },
+    {
+      "id": "sma-SV65",
+      "number": "SV65",
+      "name": "Zygarde-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV65/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV65/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV65/large"
+      }
+    },
+    {
+      "id": "sma-SV66",
+      "number": "SV66",
+      "name": "Lycanroc-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV66/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV66/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV66/large"
+      }
+    },
+    {
+      "id": "sma-SV67",
+      "number": "SV67",
+      "name": "Lycanroc-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV67/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV67/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV67/large"
+      }
+    },
+    {
+      "id": "sma-SV68",
+      "number": "SV68",
+      "name": "Buzzwole-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV68/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV68/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV68/large"
+      }
+    },
+    {
+      "id": "sma-SV69",
+      "number": "SV69",
+      "name": "Umbreon-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV69/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV69/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV69/large"
+      }
+    },
+    {
+      "id": "sma-SV70",
+      "number": "SV70",
+      "name": "Darkrai-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV70/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV70/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV70/large"
+      }
+    },
+    {
+      "id": "sma-SV71",
+      "number": "SV71",
+      "name": "Guzzlord-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV71/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV71/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV71/large"
+      }
+    },
+    {
+      "id": "sma-SV72",
+      "number": "SV72",
+      "name": "Scizor-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV72/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV72/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV72/large"
+      }
+    },
+    {
+      "id": "sma-SV73",
+      "number": "SV73",
+      "name": "Kartana-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV73/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV73/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV73/large"
+      }
+    },
+    {
+      "id": "sma-SV74",
+      "number": "SV74",
+      "name": "Stakataka-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV74/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV74/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV74/large"
+      }
+    },
+    {
+      "id": "sma-SV75",
+      "number": "SV75",
+      "name": "Gardevoir-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV75/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV75/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV75/large"
+      }
+    },
+    {
+      "id": "sma-SV76",
+      "number": "SV76",
+      "name": "Sylveon-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV76/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV76/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV76/large"
+      }
+    },
+    {
+      "id": "sma-SV77",
+      "number": "SV77",
+      "name": "Altaria-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV77/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV77/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV77/large"
+      }
+    },
+    {
+      "id": "sma-SV78",
+      "number": "SV78",
+      "name": "Noivern-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV78/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV78/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV78/large"
+      }
+    },
+    {
+      "id": "sma-SV79",
+      "number": "SV79",
+      "name": "Silvally-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV79/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV79/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV79/large"
+      }
+    },
+    {
+      "id": "sma-SV80",
+      "number": "SV80",
+      "name": "Drampa-GX",
+      "rarity": "Rare Shiny GX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV80/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV80/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV80/large"
+      }
+    },
+    {
+      "id": "sma-SV81",
+      "number": "SV81",
+      "name": "Aether Foundation Employee",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV81/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV81/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV81/large"
+      }
+    },
+    {
+      "id": "sma-SV82",
+      "number": "SV82",
+      "name": "Cynthia",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV82/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV82/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV82/large"
+      }
+    },
+    {
+      "id": "sma-SV83",
+      "number": "SV83",
+      "name": "Fisherman",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV83/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV83/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV83/large"
+      }
+    },
+    {
+      "id": "sma-SV84",
+      "number": "SV84",
+      "name": "Guzma",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV84/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV84/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV84/large"
+      }
+    },
+    {
+      "id": "sma-SV85",
+      "number": "SV85",
+      "name": "Hiker",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV85/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV85/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV85/large"
+      }
+    },
+    {
+      "id": "sma-SV86",
+      "number": "SV86",
+      "name": "Lady",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV86/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV86/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV86/large"
+      }
+    },
+    {
+      "id": "sma-SV87",
+      "number": "SV87",
+      "name": "Aether Paradise Conservation Area",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV87/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV87/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV87/large"
+      }
+    },
+    {
+      "id": "sma-SV88",
+      "number": "SV88",
+      "name": "Brooklet Hill",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV88/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV88/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV88/large"
+      }
+    },
+    {
+      "id": "sma-SV89",
+      "number": "SV89",
+      "name": "Mt. Coronet",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV89/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV89/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV89/large"
+      }
+    },
+    {
+      "id": "sma-SV90",
+      "number": "SV90",
+      "name": "Shrine of Punishment",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV90/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV90/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV90/large"
+      }
+    },
+    {
+      "id": "sma-SV91",
+      "number": "SV91",
+      "name": "Tapu Bulu-GX",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV91/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV91/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV91/large"
+      }
+    },
+    {
+      "id": "sma-SV92",
+      "number": "SV92",
+      "name": "Tapu Fini-GX",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV92/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV92/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV92/large"
+      }
+    },
+    {
+      "id": "sma-SV93",
+      "number": "SV93",
+      "name": "Tapu Koko-GX",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV93/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV93/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV93/large"
+      }
+    },
+    {
+      "id": "sma-SV94",
+      "number": "SV94",
+      "name": "Tapu Lele-GX",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/sma-SV94/small",
+        "medium": "https://images.scrydex.com/pokemon/sma-SV94/medium",
+        "large": "https://images.scrydex.com/pokemon/sma-SV94/large"
+      }
+    }
+  ],
+  "packable": false
+}

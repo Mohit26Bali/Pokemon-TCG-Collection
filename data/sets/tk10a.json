@@ -1,0 +1,375 @@
+{
+  "id": "tk10a",
+  "name": "SM Trainer Kit Lycanroc",
+  "series": "Sun & Moon",
+  "total": 30,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2017/04/21",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/tk10a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk10a-symbol/symbol",
+  "cards": [
+    {
+      "id": "tk10a-1",
+      "number": "1",
+      "name": "Caterpie",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-1/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-1/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-1/large"
+      }
+    },
+    {
+      "id": "tk10a-2",
+      "number": "2",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-2/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-2/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-2/large"
+      }
+    },
+    {
+      "id": "tk10a-3",
+      "number": "3",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-3/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-3/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-3/large"
+      }
+    },
+    {
+      "id": "tk10a-4",
+      "number": "4",
+      "name": "Trumbeak",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-4/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-4/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-4/large"
+      }
+    },
+    {
+      "id": "tk10a-5",
+      "number": "5",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-5/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-5/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-5/large"
+      }
+    },
+    {
+      "id": "tk10a-6",
+      "number": "6",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-6/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-6/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-6/large"
+      }
+    },
+    {
+      "id": "tk10a-7",
+      "number": "7",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-7/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-7/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-7/large"
+      }
+    },
+    {
+      "id": "tk10a-8",
+      "number": "8",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-8/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-8/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-8/large"
+      }
+    },
+    {
+      "id": "tk10a-9",
+      "number": "9",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-9/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-9/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-9/large"
+      }
+    },
+    {
+      "id": "tk10a-10",
+      "number": "10",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-10/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-10/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-10/large"
+      }
+    },
+    {
+      "id": "tk10a-11",
+      "number": "11",
+      "name": "Fletchling",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-11/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-11/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-11/large"
+      }
+    },
+    {
+      "id": "tk10a-12",
+      "number": "12",
+      "name": "Yungoos",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-12/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-12/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-12/large"
+      }
+    },
+    {
+      "id": "tk10a-13",
+      "number": "13",
+      "name": "Fletchinder",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-13/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-13/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-13/large"
+      }
+    },
+    {
+      "id": "tk10a-14",
+      "number": "14",
+      "name": "Rockruff",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-14/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-14/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-14/large"
+      }
+    },
+    {
+      "id": "tk10a-15",
+      "number": "15",
+      "name": "Pikipek",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-15/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-15/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-15/large"
+      }
+    },
+    {
+      "id": "tk10a-16",
+      "number": "16",
+      "name": "Lycanroc",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-16/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-16/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-16/large"
+      }
+    },
+    {
+      "id": "tk10a-17",
+      "number": "17",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-17/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-17/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-17/large"
+      }
+    },
+    {
+      "id": "tk10a-18",
+      "number": "18",
+      "name": "Makuhita",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-18/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-18/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-18/large"
+      }
+    },
+    {
+      "id": "tk10a-19",
+      "number": "19",
+      "name": "Hau",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-19/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-19/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-19/large"
+      }
+    },
+    {
+      "id": "tk10a-20",
+      "number": "20",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-20/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-20/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-20/large"
+      }
+    },
+    {
+      "id": "tk10a-21",
+      "number": "21",
+      "name": "Great Ball",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-21/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-21/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-21/large"
+      }
+    },
+    {
+      "id": "tk10a-22",
+      "number": "22",
+      "name": "Toucannon",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-22/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-22/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-22/large"
+      }
+    },
+    {
+      "id": "tk10a-23",
+      "number": "23",
+      "name": "Hau",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-23/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-23/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-23/large"
+      }
+    },
+    {
+      "id": "tk10a-24",
+      "number": "24",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-24/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-24/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-24/large"
+      }
+    },
+    {
+      "id": "tk10a-25",
+      "number": "25",
+      "name": "Great Ball",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-25/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-25/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-25/large"
+      }
+    },
+    {
+      "id": "tk10a-26",
+      "number": "26",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-26/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-26/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-26/large"
+      }
+    },
+    {
+      "id": "tk10a-27",
+      "number": "27",
+      "name": "Big Malasada",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-27/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-27/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-27/large"
+      }
+    },
+    {
+      "id": "tk10a-28",
+      "number": "28",
+      "name": "Fighting Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-28/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-28/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-28/large"
+      }
+    },
+    {
+      "id": "tk10a-29",
+      "number": "29",
+      "name": "Rockruff",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-29/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-29/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-29/large"
+      }
+    },
+    {
+      "id": "tk10a-30",
+      "number": "30",
+      "name": "Lycanroc",
+      "rarity": "Common",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk10a-30/small",
+        "medium": "https://images.scrydex.com/pokemon/tk10a-30/medium",
+        "large": "https://images.scrydex.com/pokemon/tk10a-30/large"
+      }
+    }
+  ],
+  "packable": false
+}

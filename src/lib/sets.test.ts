@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { allSets, sets } from './sets'
 import { isKnownRarity } from './rarity'
 import { createRng } from './rng'
-import { generatePack, PACK_SLOTS } from './packs'
+import { generatePack, slotsFor } from './packs'
 
 describe.each(allSets.map((s) => [s.id, s] as const))('set data %s', (_id, set) => {
   it('has as many unique cards as its stated total', () => {
@@ -25,7 +25,7 @@ describe.each(sets.map((s) => [s.id, s] as const))('packs from %s', (_id, set) =
   it('always generates a full, duplicate-free pack', () => {
     for (let seed = 1; seed <= 200; seed++) {
       const pack = generatePack(set, createRng(seed))
-      expect(pack).toHaveLength(PACK_SLOTS.length)
+      expect(pack).toHaveLength(slotsFor(set).length)
       expect(new Set(pack.map((c) => c.id)).size).toBe(pack.length)
     }
   })

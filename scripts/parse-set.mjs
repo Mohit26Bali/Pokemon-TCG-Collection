@@ -23,7 +23,9 @@ function parseRows(html) {
     const href = row.match(/href="\/pokemon\/cards\/([^/]+)\/([^"?]+)\?variant=([A-Za-z0-9_-]+)"/)
     const text = decode(row.replace(/<[^>]+>/g, '|')).replace(/\s+/g, ' ').replace(/\|[ |]*/g, '|')
     const parts = text.split('|').filter(Boolean)
-    const rarity = parts[parts.indexOf('Rarity') + 1]
+    const rawRarity = parts[parts.indexOf('Rarity') + 1]
+    // Basic Energy cards (and a few others) have no rarity on the page, shown as a dash.
+    const rarity = rawRarity === '—' ? (/ Energy$/.test(parts[0] ?? '') ? 'Energy' : 'Unrated') : rawRarity
     // A few promos show a blank number on the page; their id still carries one (e.g. mep-1000).
     const number = parts[1]?.replace('#', '') || href?.[2].split('-').pop()
     if (!href || !number || !rarity) throw new Error(`Could not parse row: ${text.slice(0, 120)}`)

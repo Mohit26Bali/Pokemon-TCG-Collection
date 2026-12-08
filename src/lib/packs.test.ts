@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import me6 from '../../data/sets/me6.json'
 import { createRng } from './rng'
 import { generatePack, PACK_SLOTS } from './packs'
+import base1 from '../../data/sets/base1.json'
 import type { CardSet } from './sets'
 
 const set = me6 as unknown as CardSet
@@ -58,5 +59,30 @@ describe('generatePack', () => {
     const pack = generatePack(tiny, createRng(3))
     expect(pack).toHaveLength(5)
     expect(new Set(pack.map((c) => c.id)).size).toBe(5)
+  })
+})
+
+describe('vintage sets', () => {
+  const base = base1 as unknown as CardSet
+
+  it('can pull Rare Holo cards at roughly one pack in four, and often has no rare at all', () => {
+    const n = 4000
+    let holo = 0
+    let noRare = 0
+    for (let seed = 1; seed <= n; seed++) {
+      const pack = generatePack(base, createRng(seed))
+      if (pack.some((c) => c.rarity === 'Rare Holo')) holo++
+      if (pack.every((c) => !['Rare', 'Rare Holo'].includes(c.rarity))) noRare++
+    }
+    expect(holo / n).toBeGreaterThan(0.2)
+    expect(holo / n).toBeLessThan(0.4)
+    expect(noRare / n).toBeGreaterThan(0.12)
+    expect(noRare / n).toBeLessThan(0.3)
+  })
+
+  it('can include a basic Energy card', () => {
+    const seen = new Set<string>()
+    for (let seed = 1; seed <= 500; seed++) for (const c of generatePack(base, createRng(seed))) seen.add(c.rarity)
+    expect(seen.has('Energy')).toBe(true)
   })
 })

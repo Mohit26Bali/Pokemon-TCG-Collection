@@ -32,7 +32,24 @@ export const PACK_SLOTS: readonly Slot[] = [
   },
 ]
 
-export function generatePack(set: Pick<CardSet, 'cards'>, rng: Rng, slots: readonly Slot[] = PACK_SLOTS): Card[] {
+/**
+ * Older sets (Base, Jungle, ...) use Rare / Rare Holo and print basic Energy. They get their own
+ * layout so a Rare Holo can actually be pulled; a holo is roughly one rare slot in three.
+ */
+export const VINTAGE_PACK_SLOTS: readonly Slot[] = [
+  { Common: 1 },
+  { Common: 1 },
+  { Uncommon: 60, Common: 40 },
+  { Common: 30, Uncommon: 30, Energy: 25, Rare: 15 },
+  { Common: 10, Uncommon: 15, Rare: 45, 'Rare Holo': 30 },
+]
+
+/** Picks the slot layout that fits a set's rarities. */
+export function slotsFor(set: Pick<CardSet, 'cards'>): readonly Slot[] {
+  return set.cards.some((c) => c.rarity === 'Rare Holo') ? VINTAGE_PACK_SLOTS : PACK_SLOTS
+}
+
+export function generatePack(set: Pick<CardSet, 'cards'>, rng: Rng, slots: readonly Slot[] = slotsFor(set)): Card[] {
   const byRarity = new Map<string, Card[]>()
   for (const c of set.cards) byRarity.set(c.rarity, [...(byRarity.get(c.rarity) ?? []), c])
   if (byRarity.size === 0) throw new Error('Set has no cards')

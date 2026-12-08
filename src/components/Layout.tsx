@@ -1,13 +1,23 @@
+import type { IconType } from 'react-icons'
 import { NavLink, Outlet } from 'react-router-dom'
-import { PiCardsFill, PiBooksFill, PiChartBarFill, PiGearFill, PiPackageFill } from 'react-icons/pi'
+import { PiBooksFill, PiCardsFill, PiChartBarFill, PiGearFill, PiHouseFill, PiPackageFill } from 'react-icons/pi'
 
-const NAV = [
-  { to: '/', label: 'Packs', icon: PiPackageFill, end: true },
+interface NavItem {
+  to: string
+  label: string
+  icon: IconType
+  end?: boolean
+}
+
+const NAV: NavItem[] = [
+  { to: '/packs', label: 'Packs', icon: PiPackageFill },
   { to: '/collection', label: 'Collection', icon: PiCardsFill },
   { to: '/binders', label: 'Binders', icon: PiBooksFill },
   { to: '/stats', label: 'Stats', icon: PiChartBarFill },
   { to: '/settings', label: 'Settings', icon: PiGearFill },
 ]
+
+const HOME: NavItem = { to: '/', label: 'Home', icon: PiHouseFill, end: true }
 
 const link = ({ isActive }: { isActive: boolean }) =>
   `inline-flex min-h-11 items-center gap-2 rounded-xl px-4 text-sm font-medium transition-colors ${
@@ -33,7 +43,7 @@ export function Layout() {
             Pack Vault
           </NavLink>
           <nav aria-label="Main" className="hidden gap-1 md:flex">
-            {NAV.map((n) => (
+            {[HOME, ...NAV].map((n) => (
               <NavLink key={n.to} to={n.to} end={n.end} className={link}>
                 <n.icon aria-hidden /> {n.label}
               </NavLink>

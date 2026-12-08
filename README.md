@@ -8,7 +8,7 @@ No backend, no account, no API key. Your data stays in your browser (IndexedDB).
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173
+npm run dev        # http://localhost:5173 (home page), /packs lists the sets
 npm test           # unit tests (Vitest)
 npm run e2e        # browser tests (Playwright in Microsoft Edge, includes axe accessibility scan)
 npm run build      # type-check and production build

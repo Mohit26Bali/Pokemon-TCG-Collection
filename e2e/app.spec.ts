@@ -8,8 +8,51 @@ test.beforeEach(async ({ page }) => {
   await page.evaluate(() => localStorage.clear())
 })
 
-test('lists sets grouped by series, newest series first', async ({ page }) => {
+test('home page: headline, live numbers and the way into the packs', async ({ page }) => {
+  const fetched: string[] = []
+  page.on('request', (r) => {
+    const m = r.url().match(/\/data\/sets\/([^/?.]+)\.json/)
+    if (m) fetched.push(m[1])
+  })
   await page.goto('/')
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Rip open packs.')
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Chase the rares.')
+  expect(await page.evaluate(() => getComputedStyle(document.body).fontFamily)).toContain('Fredoka')
+
+  // The numbers count up to the real totals, which match the pack list.
+  await page.locator('[data-stat=sets]').scrollIntoViewIfNeeded()
+  await expect(page.locator('[data-stat=sets] [data-shown]')).toHaveText('129')
+  await expect(page.locator('[data-stat=cards] [data-shown]')).toHaveText('18,647')
+  await expect(page.locator('[data-stat=sets]')).toContainText('129 booster sets')
+
+  await page.getByRole('link', { name: 'Open a pack' }).first().click()
+  await expect(page).toHaveURL(/\/packs$/)
+  await expect(page.getByRole('link', { name: /Delta Reign/ })).toBeVisible()
+  expect(await page.locator('main section a').count()).toBe(129)
+  expect(fetched).toEqual([])
+})
+
+test('home page: reduced motion shows everything without animating', async ({ browser }) => {
+  const context = await browser.newContext({ reducedMotion: 'reduce', viewport: { width: 1280, height: 900 } })
+  const page = await context.newPage()
+  await page.goto('/')
+  // Scroll-reveal content is visible at once, and the numbers show their final value immediately.
+  await expect(page.getByRole('heading', { name: 'How it works' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'How it works' })).toHaveCSS('opacity', '1')
+  await expect(page.locator('[data-stat=sets] [data-shown]')).toHaveText('129')
+  expect(await page.locator('.hero-word').first().evaluate((e) => getComputedStyle(e).animationName)).toBe('none')
+  await context.close()
+})
+
+test('the Home link is in the menu and the logo returns home', async ({ page }) => {
+  await page.goto('/packs')
+  await page.getByRole('link', { name: 'Pack Vault' }).click()
+  await expect(page).toHaveURL(/\/$/)
+  await expect(page.getByRole('link', { name: 'Home' }).first()).toBeVisible()
+})
+
+test('lists sets grouped by series, in the order the series started', async ({ page }) => {
+  await page.goto('/packs')
   const series = await page.getByRole('heading', { level: 2 }).allInnerTexts()
   const names = series.map((s) => s.toLowerCase())
   expect(names[0]).toBe('mega evolution')
@@ -97,7 +140,7 @@ test('loads the cards of a set only when that set is needed', async ({ page }) =
     const m = r.url().match(/\/data\/sets\/([^/?.]+)\.json/)
     if (m) fetched.push(m[1])
   })
-  await page.goto('/')
+  await page.goto('/packs')
   await expect(page.getByRole('link', { name: /Delta Reign/ })).toBeVisible()
   expect(fetched).toEqual([])
 
@@ -140,7 +183,7 @@ for (const [name, size] of [['phone', { width: 390, height: 844 }], ['desktop', 
       await page.getByLabel('Name').fill('A11y')
       await page.getByRole('button', { name: 'Create binder' }).click()
       const binderUrl = page.url()
-      for (const path of ['/', '/open/me6', '/collection', '/binders', binderUrl, '/stats', '/settings']) {
+      for (const path of ['/', '/packs', '/open/me6', '/collection', '/binders', binderUrl, '/stats', '/settings']) {
         await page.goto(path)
         await page.waitForTimeout(500)
         await noSidewaysScroll(page)
@@ -150,7 +193,7 @@ for (const [name, size] of [['phone', { width: 390, height: 844 }], ['desktop', 
     })
 
     test('every button and link is at least 44px tall', async ({ page }) => {
-      for (const path of ['/', '/collection', '/binders', '/settings']) {
+      for (const path of ['/', '/packs', '/collection', '/binders', '/settings']) {
         await page.goto(path)
         const small = await page.evaluate(() =>
           [...document.querySelectorAll('button, a, select, input:not([type=checkbox])')]

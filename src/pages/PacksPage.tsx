@@ -2,11 +2,12 @@ import { Link } from 'react-router-dom'
 import { PageHeader } from '../components/PageHeader'
 import { sets, type SetInfo } from '../lib/sets'
 
-/** Groups sets by series, newest series first, and newest set first inside each. */
+/** Groups sets by series, the most recently started series first, and newest set first inside each. */
 function bySeries(list: SetInfo[]): [string, SetInfo[]][] {
   const groups = new Map<string, SetInfo[]>()
   for (const s of list) groups.set(s.series, [...(groups.get(s.series) ?? []), s])
-  return [...groups.entries()]
+  const started = (sets: SetInfo[]) => sets.reduce((min, s) => (s.release_date < min ? s.release_date : min), '9999')
+  return [...groups.entries()].sort((a, b) => started(b[1]).localeCompare(started(a[1])))
 }
 
 export function PacksPage() {

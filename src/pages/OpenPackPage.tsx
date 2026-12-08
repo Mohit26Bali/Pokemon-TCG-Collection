@@ -34,7 +34,7 @@ export function OpenPackPage() {
     return (
       <div className="panel p-8 text-center">
         <p className="mb-4">That set isn't available.</p>
-        <Link to="/" className="btn-primary">Back to packs</Link>
+        <Link to="/packs" className="btn-primary">Back to packs</Link>
       </div>
     )
   }
@@ -76,7 +76,7 @@ export function OpenPackPage() {
 
   return (
     <>
-      <Link to="/" className="mb-6 inline-flex min-h-11 items-center gap-2 text-sm text-muted hover:text-text">
+      <Link to="/packs" className="mb-6 inline-flex min-h-11 items-center gap-2 text-sm text-muted hover:text-text">
         <PiArrowLeft aria-hidden /> All packs
       </Link>
 

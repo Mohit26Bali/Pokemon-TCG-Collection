@@ -1,10 +1,11 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/ibm-plex-sans';
+@import '@fontsource-variable/fredoka';
 
 /* Dark-only: pack reveals and card art look best on a deep, neutral stage. */
 @theme {
-  --font-display: 'IBM Plex Sans Variable', system-ui, sans-serif;
-  --font-sans: 'IBM Plex Sans Variable', system-ui, sans-serif;
+  /* Fredoka: rounded and playful, used for everything. */
+  --font-display: 'Fredoka Variable', system-ui, sans-serif;
+  --font-sans: 'Fredoka Variable', system-ui, sans-serif;
 
   /* Black stage with a magenta accent, after Scrydex's look. */
   --color-bg: #000000;
@@ -59,6 +60,8 @@
 }
 
 html { color-scheme: dark; }
+/* Decorative glows may extend past the page column; never let them cause sideways scrolling. */
+html, body { overflow-x: clip; }
 body {
   background: var(--color-bg);
   color: var(--color-text);
@@ -157,4 +160,60 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
     opacity: 1;
     background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgb(255 255 255 / 0.32), transparent 58%);
   }
+}
+
+
+/* ---------- Home page animation ---------- */
+@keyframes rise { from { opacity: 0; transform: translateY(28px) scale(0.96); } to { opacity: 1; transform: none; } }
+@keyframes pop-in { from { opacity: 0; transform: translateY(60px) rotate(var(--r0, 0deg)) scale(0.7); } to { opacity: 1; transform: none; } }
+@keyframes bob { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-14px) rotate(1.5deg); } }
+@keyframes drift { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(40px, -30px) scale(1.15); } }
+@keyframes twinkle { 0%, 100% { opacity: 0.15; transform: scale(0.6) rotate(0deg); } 50% { opacity: 1; transform: scale(1.1) rotate(45deg); } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes wiggle { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+@keyframes shine { to { background-position: 200% center; } }
+@keyframes chip-pulse { 0%, 100% { box-shadow: 0 0 0 0 transparent; transform: translateY(0); } 50% { box-shadow: 0 0 22px 2px var(--c); transform: translateY(-4px); } }
+
+.hero-word { display: inline-block; animation: rise 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; animation-delay: calc(var(--i) * 110ms + 150ms); }
+.hero-fade { animation: rise 0.8s ease-out both; animation-delay: var(--d, 0.6s); }
+.gradient-text {
+  background: linear-gradient(90deg, #ff7ad9, #ffd166, #6ef3d6, #8fb4ff, #ff7ad9);
+  background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: shine 6s linear infinite;
+}
+
+.orb { position: absolute; border-radius: 9999px; filter: blur(70px); opacity: 0.5; pointer-events: none; animation: drift 14s ease-in-out infinite; }
+
+.sparkle { position: absolute; width: 14px; height: 14px; pointer-events: none; animation: twinkle 3.2s ease-in-out infinite; animation-delay: var(--d); }
+.sparkle::before, .sparkle::after { content: ''; position: absolute; inset: 0; background: #fff; border-radius: 9999px; }
+.sparkle::before { transform: scaleY(0.2); }
+.sparkle::after { transform: scaleX(0.2); }
+
+.fan-card { position: absolute; left: 50%; top: 50%; width: var(--w, 11.5rem); aspect-ratio: 63 / 88; will-change: transform;
+  transform: translate(calc(-50% + var(--x) + var(--px, 0) * var(--depth) * 1px), calc(-50% + var(--y, 0px) + var(--py, 0) * var(--depth) * 1px)) rotate(var(--r));
+  transition: transform 0.25s ease-out; z-index: var(--z); }
+.fan-card > div { width: 100%; height: 100%; border-radius: 0.9rem; overflow: hidden; box-shadow: 0 24px 40px -14px rgb(0 0 0 / 0.9), 0 0 0 2px var(--c);
+  animation: pop-in 0.9s cubic-bezier(0.2, 0.9, 0.3, 1.1) both, bob 5.5s ease-in-out infinite;
+  animation-delay: var(--delay), calc(var(--delay) + 0.9s); }
+.fan-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.marquee { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.marquee-track { display: flex; width: max-content; gap: 3rem; animation: marquee 50s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+[data-reveal] { opacity: 0; transform: translateY(32px); transition: opacity 0.7s ease-out, transform 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.1); transition-delay: var(--d, 0s); }
+[data-reveal][data-visible='true'] { opacity: 1; transform: none; }
+
+.step-icon { animation: wiggle 3s ease-in-out infinite; animation-delay: var(--d, 0s); }
+.rarity-chip { animation: chip-pulse 4.2s ease-in-out infinite; animation-delay: var(--d); }
+
+.cta-glow { position: relative; }
+.cta-glow::after { content: ''; position: absolute; inset: -6px; border-radius: inherit; background: var(--color-accent); filter: blur(18px); opacity: 0.45; z-index: -1; animation: chip-pulse 2.6s ease-in-out infinite; --c: transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-word, .hero-fade, .fan-card > div, .orb, .sparkle, .step-icon, .rarity-chip, .gradient-text, .cta-glow::after { animation: none !important; }
+  .sparkle { opacity: 0.6; }
+  .marquee-track { animation: none; flex-wrap: wrap; justify-content: center; width: auto; }
+  [data-reveal] { opacity: 1; transform: none; transition: none; }
+  .fan-card { transition: none; }
 }

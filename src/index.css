@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/outfit';
+@import '@fontsource-variable/inter';
+
+/* Dark-only: pack reveals and card art look best on a deep, neutral stage. */
+@theme {
+  --font-display: 'Outfit Variable', system-ui, sans-serif;
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+
+  --color-bg: #0b0d17;
+  --color-surface: #141828;
+  --color-raised: #1c2136;
+  --color-line: #2a3050;
+  --color-text: #eceff8;
+  --color-muted: #9aa3c2;
+  --color-accent: #f5b83d;
+  --color-accent-ink: #1a1304;
+  --color-focus: #8fb4ff;
+
+  /* Rarity tiers, used by badges now and reveal effects later. */
+  --color-r-common: #9aa3c2;
+  --color-r-rare: #5fa8ff;
+  --color-r-double: #4fd1a5;
+  --color-r-ultra: #b58cff;
+  --color-r-illustration: #ff8fc7;
+  --color-r-special: #ffb347;
+  --color-r-mega: #ff5d73;
+
+  --shadow-card: 0 10px 30px -12px rgb(0 0 0 / 0.7);
+}
+
+html { color-scheme: dark; }
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
+
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-accent text-accent-ink hover:brightness-110;
+}
+@utility btn-quiet {
+  @apply btn border border-line bg-surface text-text hover:bg-raised;
+}
+@utility panel {
+  @apply rounded-2xl border border-line bg-surface;
+}
+@utility field {
+  @apply min-h-11 rounded-xl border border-line bg-surface px-3 text-sm text-text placeholder:text-muted;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

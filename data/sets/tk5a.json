@@ -1,0 +1,375 @@
+{
+  "id": "tk5a",
+  "name": "BW Trainer Kit Zoroark",
+  "series": "Black & White",
+  "total": 30,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2011/09/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/tk5a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk5a-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "tk5a-1",
+      "number": "1",
+      "name": "Purrloin",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-1/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-1/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-1/large"
+      }
+    },
+    {
+      "id": "tk5a-2",
+      "number": "2",
+      "name": "Watchog",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-2/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-2/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-2/large"
+      }
+    },
+    {
+      "id": "tk5a-3",
+      "number": "3",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-3/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-3/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-3/large"
+      }
+    },
+    {
+      "id": "tk5a-4",
+      "number": "4",
+      "name": "Minccino",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-4/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-4/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-4/large"
+      }
+    },
+    {
+      "id": "tk5a-5",
+      "number": "5",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-5/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-5/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-5/large"
+      }
+    },
+    {
+      "id": "tk5a-6",
+      "number": "6",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-6/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-6/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-6/large"
+      }
+    },
+    {
+      "id": "tk5a-7",
+      "number": "7",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-7/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-7/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-7/large"
+      }
+    },
+    {
+      "id": "tk5a-8",
+      "number": "8",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-8/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-8/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-8/large"
+      }
+    },
+    {
+      "id": "tk5a-9",
+      "number": "9",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-9/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-9/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-9/large"
+      }
+    },
+    {
+      "id": "tk5a-10",
+      "number": "10",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-10/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-10/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-10/large"
+      }
+    },
+    {
+      "id": "tk5a-11",
+      "number": "11",
+      "name": "PlusPower",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-11/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-11/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-11/large"
+      }
+    },
+    {
+      "id": "tk5a-12",
+      "number": "12",
+      "name": "Patrat",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-12/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-12/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-12/large"
+      }
+    },
+    {
+      "id": "tk5a-13",
+      "number": "13",
+      "name": "Zorua",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-13/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-13/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-13/large"
+      }
+    },
+    {
+      "id": "tk5a-14",
+      "number": "14",
+      "name": "Pidove",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-14/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-14/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-14/large"
+      }
+    },
+    {
+      "id": "tk5a-15",
+      "number": "15",
+      "name": "Tranquill",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-15/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-15/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-15/large"
+      }
+    },
+    {
+      "id": "tk5a-16",
+      "number": "16",
+      "name": "Energy Retrieval",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-16/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-16/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-16/large"
+      }
+    },
+    {
+      "id": "tk5a-17",
+      "number": "17",
+      "name": "Zoroark",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-17/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-17/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-17/large"
+      }
+    },
+    {
+      "id": "tk5a-18",
+      "number": "18",
+      "name": "Pokémon Communication",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-18/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-18/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-18/large"
+      }
+    },
+    {
+      "id": "tk5a-19",
+      "number": "19",
+      "name": "Minccino",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-19/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-19/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-19/large"
+      }
+    },
+    {
+      "id": "tk5a-20",
+      "number": "20",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-20/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-20/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-20/large"
+      }
+    },
+    {
+      "id": "tk5a-21",
+      "number": "21",
+      "name": "Pidove",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-21/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-21/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-21/large"
+      }
+    },
+    {
+      "id": "tk5a-22",
+      "number": "22",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-22/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-22/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-22/large"
+      }
+    },
+    {
+      "id": "tk5a-23",
+      "number": "23",
+      "name": "Zorua",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-23/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-23/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-23/large"
+      }
+    },
+    {
+      "id": "tk5a-24",
+      "number": "24",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-24/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-24/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-24/large"
+      }
+    },
+    {
+      "id": "tk5a-25",
+      "number": "25",
+      "name": "Purrloin",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-25/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-25/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-25/large"
+      }
+    },
+    {
+      "id": "tk5a-26",
+      "number": "26",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-26/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-26/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-26/large"
+      }
+    },
+    {
+      "id": "tk5a-27",
+      "number": "27",
+      "name": "Energy Search",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-27/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-27/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-27/large"
+      }
+    },
+    {
+      "id": "tk5a-28",
+      "number": "28",
+      "name": "Darkness Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-28/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-28/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-28/large"
+      }
+    },
+    {
+      "id": "tk5a-29",
+      "number": "29",
+      "name": "Patrat",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-29/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-29/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-29/large"
+      }
+    },
+    {
+      "id": "tk5a-30",
+      "number": "30",
+      "name": "Zoroark",
+      "rarity": "Common",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk5a-30/small",
+        "medium": "https://images.scrydex.com/pokemon/tk5a-30/medium",
+        "large": "https://images.scrydex.com/pokemon/tk5a-30/large"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1227 @@
+{
+  "id": "bwp",
+  "name": "BW Black Star Promos",
+  "series": "Black & White",
+  "total": 101,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2011/03/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/bwp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/bwp-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "bwp-BW01",
+      "number": "BW01",
+      "name": "Snivy",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW01/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW01/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW01/large"
+      }
+    },
+    {
+      "id": "bwp-BW02",
+      "number": "BW02",
+      "name": "Tepig",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW02/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW02/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW02/large"
+      }
+    },
+    {
+      "id": "bwp-BW03",
+      "number": "BW03",
+      "name": "Oshawott",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW03/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW03/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW03/large"
+      }
+    },
+    {
+      "id": "bwp-BW004",
+      "number": "BW004",
+      "name": "Reshiram",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW004/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW004/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW004/large"
+      }
+    },
+    {
+      "id": "bwp-BW005",
+      "number": "BW005",
+      "name": "Zekrom",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW005/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW005/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW005/large"
+      }
+    },
+    {
+      "id": "bwp-BW06",
+      "number": "BW06",
+      "name": "Snivy",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW06/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW06/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW06/large"
+      }
+    },
+    {
+      "id": "bwp-BW07",
+      "number": "BW07",
+      "name": "Tepig",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW07/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW07/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW07/large"
+      }
+    },
+    {
+      "id": "bwp-BW08",
+      "number": "BW08",
+      "name": "Oshawott",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW08/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW08/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW08/large"
+      }
+    },
+    {
+      "id": "bwp-BW09",
+      "number": "BW09",
+      "name": "Zoroark",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW09/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW09/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW09/large"
+      }
+    },
+    {
+      "id": "bwp-BW10",
+      "number": "BW10",
+      "name": "Axew",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW10/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW10/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW10/large"
+      }
+    },
+    {
+      "id": "bwp-BW11",
+      "number": "BW11",
+      "name": "Pansage",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW11/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW11/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW11/large"
+      }
+    },
+    {
+      "id": "bwp-BW12",
+      "number": "BW12",
+      "name": "Zorua",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW12/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW12/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW12/large"
+      }
+    },
+    {
+      "id": "bwp-BW13",
+      "number": "BW13",
+      "name": "Minccino",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW13/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW13/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW13/large"
+      }
+    },
+    {
+      "id": "bwp-BW14",
+      "number": "BW14",
+      "name": "Pansage",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW14/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW14/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW14/large"
+      }
+    },
+    {
+      "id": "bwp-BW15",
+      "number": "BW15",
+      "name": "Pidove",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW15/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW15/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW15/large"
+      }
+    },
+    {
+      "id": "bwp-BW16",
+      "number": "BW16",
+      "name": "Axew",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW16/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW16/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW16/large"
+      }
+    },
+    {
+      "id": "bwp-BW17",
+      "number": "BW17",
+      "name": "Ducklett",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW17/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW17/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW17/large"
+      }
+    },
+    {
+      "id": "bwp-BW18",
+      "number": "BW18",
+      "name": "Darumaka",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW18/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW18/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW18/large"
+      }
+    },
+    {
+      "id": "bwp-BW19",
+      "number": "BW19",
+      "name": "Zoroark",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW19/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW19/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW19/large"
+      }
+    },
+    {
+      "id": "bwp-BW20",
+      "number": "BW20",
+      "name": "Serperior",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW20/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW20/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW20/large"
+      }
+    },
+    {
+      "id": "bwp-BW21",
+      "number": "BW21",
+      "name": "Emboar",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW21/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW21/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW21/large"
+      }
+    },
+    {
+      "id": "bwp-BW22",
+      "number": "BW22",
+      "name": "Samurott",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW22/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW22/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW22/large"
+      }
+    },
+    {
+      "id": "bwp-BW23",
+      "number": "BW23",
+      "name": "Reshiram",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW23/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW23/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW23/large"
+      }
+    },
+    {
+      "id": "bwp-BW24",
+      "number": "BW24",
+      "name": "Zekrom",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW24/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW24/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW24/large"
+      }
+    },
+    {
+      "id": "bwp-BW25",
+      "number": "BW25",
+      "name": "Scraggy",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW25/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW25/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW25/large"
+      }
+    },
+    {
+      "id": "bwp-BW26",
+      "number": "BW26",
+      "name": "Axew",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW26/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW26/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW26/large"
+      }
+    },
+    {
+      "id": "bwp-BW27",
+      "number": "BW27",
+      "name": "Litwick",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW27/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW27/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW27/large"
+      }
+    },
+    {
+      "id": "bwp-BW28",
+      "number": "BW28",
+      "name": "Tropical Beach",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW28/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW28/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW28/large"
+      }
+    },
+    {
+      "id": "bwp-BW29",
+      "number": "BW29",
+      "name": "Victory Cup",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW29/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW29/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW29/large"
+      }
+    },
+    {
+      "id": "bwp-BW30",
+      "number": "BW30",
+      "name": "Victory Cup",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW30/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW30/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW30/large"
+      }
+    },
+    {
+      "id": "bwp-BW31",
+      "number": "BW31",
+      "name": "Victory Cup",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW31/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW31/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW31/large"
+      }
+    },
+    {
+      "id": "bwp-BW32",
+      "number": "BW32",
+      "name": "Victini",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW32/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW32/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW32/large"
+      }
+    },
+    {
+      "id": "bwp-BW33",
+      "number": "BW33",
+      "name": "Riolu",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW33/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW33/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW33/large"
+      }
+    },
+    {
+      "id": "bwp-BW34",
+      "number": "BW34",
+      "name": "Luxio",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW34/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW34/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW34/large"
+      }
+    },
+    {
+      "id": "bwp-BW35",
+      "number": "BW35",
+      "name": "Meowth",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW35/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW35/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW35/large"
+      }
+    },
+    {
+      "id": "bwp-BW36",
+      "number": "BW36",
+      "name": "Reshiram-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW36/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW36/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW36/large"
+      }
+    },
+    {
+      "id": "bwp-BW37",
+      "number": "BW37",
+      "name": "Kyurem-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW37/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW37/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW37/large"
+      }
+    },
+    {
+      "id": "bwp-BW38",
+      "number": "BW38",
+      "name": "Zekrom-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW38/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW38/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW38/large"
+      }
+    },
+    {
+      "id": "bwp-BW39",
+      "number": "BW39",
+      "name": "Battle City",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW39/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW39/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW39/large"
+      }
+    },
+    {
+      "id": "bwp-BW40",
+      "number": "BW40",
+      "name": "Volcarona",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW40/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW40/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW40/large"
+      }
+    },
+    {
+      "id": "bwp-BW41",
+      "number": "BW41",
+      "name": "Thundurus",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW41/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW41/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW41/large"
+      }
+    },
+    {
+      "id": "bwp-BW42",
+      "number": "BW42",
+      "name": "Tornadus",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW42/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW42/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW42/large"
+      }
+    },
+    {
+      "id": "bwp-BW43",
+      "number": "BW43",
+      "name": "Landorus",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW43/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW43/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW43/large"
+      }
+    },
+    {
+      "id": "bwp-BW44",
+      "number": "BW44",
+      "name": "Kyurem",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW44/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW44/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW44/large"
+      }
+    },
+    {
+      "id": "bwp-BW45",
+      "number": "BW45",
+      "name": "Mewtwo-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW45/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW45/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW45/large"
+      }
+    },
+    {
+      "id": "bwp-BW46",
+      "number": "BW46",
+      "name": "Darkrai-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW46/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW46/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW46/large"
+      }
+    },
+    {
+      "id": "bwp-BW47",
+      "number": "BW47",
+      "name": "Rayquaza-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW47/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW47/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW47/large"
+      }
+    },
+    {
+      "id": "bwp-BW48",
+      "number": "BW48",
+      "name": "Altaria",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW48/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW48/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW48/large"
+      }
+    },
+    {
+      "id": "bwp-BW49",
+      "number": "BW49",
+      "name": "Lilligant",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW49/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW49/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW49/large"
+      }
+    },
+    {
+      "id": "bwp-BW50",
+      "number": "BW50",
+      "name": "Tropical Beach",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW50/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW50/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW50/large"
+      }
+    },
+    {
+      "id": "bwp-BW51",
+      "number": "BW51",
+      "name": "Crobat",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW51/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW51/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW51/large"
+      }
+    },
+    {
+      "id": "bwp-BW52",
+      "number": "BW52",
+      "name": "Lillipup",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW52/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW52/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW52/large"
+      }
+    },
+    {
+      "id": "bwp-BW53",
+      "number": "BW53",
+      "name": "Flygon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW53/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW53/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW53/large"
+      }
+    },
+    {
+      "id": "bwp-BW54",
+      "number": "BW54",
+      "name": "Pikachu",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW54/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW54/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW54/large"
+      }
+    },
+    {
+      "id": "bwp-BW55",
+      "number": "BW55",
+      "name": "Elgyem",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW55/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW55/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW55/large"
+      }
+    },
+    {
+      "id": "bwp-BW56",
+      "number": "BW56",
+      "name": "Empoleon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW56/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW56/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW56/large"
+      }
+    },
+    {
+      "id": "bwp-BW57",
+      "number": "BW57",
+      "name": "Haxorus",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW57/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW57/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW57/large"
+      }
+    },
+    {
+      "id": "bwp-BW58",
+      "number": "BW58",
+      "name": "Black Kyurem",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW58/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW58/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW58/large"
+      }
+    },
+    {
+      "id": "bwp-BW59",
+      "number": "BW59",
+      "name": "White Kyurem",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW59/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW59/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW59/large"
+      }
+    },
+    {
+      "id": "bwp-BW60",
+      "number": "BW60",
+      "name": "Keldeo",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW60/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW60/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW60/large"
+      }
+    },
+    {
+      "id": "bwp-BW61",
+      "number": "BW61",
+      "name": "Keldeo-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW61/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW61/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW61/large"
+      }
+    },
+    {
+      "id": "bwp-BW62",
+      "number": "BW62",
+      "name": "Black Kyurem-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW62/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW62/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW62/large"
+      }
+    },
+    {
+      "id": "bwp-BW63",
+      "number": "BW63",
+      "name": "White Kyurem-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW63/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW63/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW63/large"
+      }
+    },
+    {
+      "id": "bwp-BW64",
+      "number": "BW64",
+      "name": "Drifblim",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW64/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW64/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW64/large"
+      }
+    },
+    {
+      "id": "bwp-BW65",
+      "number": "BW65",
+      "name": "Jigglypuff",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW65/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW65/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW65/large"
+      }
+    },
+    {
+      "id": "bwp-BW66",
+      "number": "BW66",
+      "name": "Ninetales",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW66/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW66/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW66/large"
+      }
+    },
+    {
+      "id": "bwp-BW67",
+      "number": "BW67",
+      "name": "Ampharos",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW67/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW67/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW67/large"
+      }
+    },
+    {
+      "id": "bwp-BW68",
+      "number": "BW68",
+      "name": "Meloetta",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW68/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW68/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW68/large"
+      }
+    },
+    {
+      "id": "bwp-BW69",
+      "number": "BW69",
+      "name": "Meloetta",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW69/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW69/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW69/large"
+      }
+    },
+    {
+      "id": "bwp-BW70",
+      "number": "BW70",
+      "name": "Virizion",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW70/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW70/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW70/large"
+      }
+    },
+    {
+      "id": "bwp-BW71",
+      "number": "BW71",
+      "name": "Terrakion",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW71/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW71/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW71/large"
+      }
+    },
+    {
+      "id": "bwp-BW72",
+      "number": "BW72",
+      "name": "Cobalion",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW72/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW72/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW72/large"
+      }
+    },
+    {
+      "id": "bwp-BW73",
+      "number": "BW73",
+      "name": "Darkrai",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW73/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW73/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW73/large"
+      }
+    },
+    {
+      "id": "bwp-BW74",
+      "number": "BW74",
+      "name": "Giratina",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW74/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW74/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW74/large"
+      }
+    },
+    {
+      "id": "bwp-BW75",
+      "number": "BW75",
+      "name": "Metagross",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW75/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW75/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW75/large"
+      }
+    },
+    {
+      "id": "bwp-BW76",
+      "number": "BW76",
+      "name": "Electrode",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW76/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW76/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW76/large"
+      }
+    },
+    {
+      "id": "bwp-BW77",
+      "number": "BW77",
+      "name": "Pikachu",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW77/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW77/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW77/large"
+      }
+    },
+    {
+      "id": "bwp-BW78",
+      "number": "BW78",
+      "name": "Raichu",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW78/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW78/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW78/large"
+      }
+    },
+    {
+      "id": "bwp-BW79",
+      "number": "BW79",
+      "name": "Landorus",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW79/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW79/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW79/large"
+      }
+    },
+    {
+      "id": "bwp-BW80",
+      "number": "BW80",
+      "name": "Druddigon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW80/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW80/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW80/large"
+      }
+    },
+    {
+      "id": "bwp-BW81",
+      "number": "BW81",
+      "name": "Thundurus-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW81/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW81/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW81/large"
+      }
+    },
+    {
+      "id": "bwp-BW82",
+      "number": "BW82",
+      "name": "Deoxys-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW82/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW82/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW82/large"
+      }
+    },
+    {
+      "id": "bwp-BW83",
+      "number": "BW83",
+      "name": "Lugia-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW83/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW83/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW83/large"
+      }
+    },
+    {
+      "id": "bwp-BW84",
+      "number": "BW84",
+      "name": "Porygon-Z",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW84/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW84/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW84/large"
+      }
+    },
+    {
+      "id": "bwp-BW85",
+      "number": "BW85",
+      "name": "Lucario",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW85/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW85/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW85/large"
+      }
+    },
+    {
+      "id": "bwp-BW86",
+      "number": "BW86",
+      "name": "Genesect",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW86/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW86/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW86/large"
+      }
+    },
+    {
+      "id": "bwp-BW87",
+      "number": "BW87",
+      "name": "Leafeon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW87/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW87/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW87/large"
+      }
+    },
+    {
+      "id": "bwp-BW88",
+      "number": "BW88",
+      "name": "Flareon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW88/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW88/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW88/large"
+      }
+    },
+    {
+      "id": "bwp-BW89",
+      "number": "BW89",
+      "name": "Vaporeon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW89/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW89/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW89/large"
+      }
+    },
+    {
+      "id": "bwp-BW90",
+      "number": "BW90",
+      "name": "Glaceon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW90/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW90/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW90/large"
+      }
+    },
+    {
+      "id": "bwp-BW91",
+      "number": "BW91",
+      "name": "Jolteon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW91/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW91/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW91/large"
+      }
+    },
+    {
+      "id": "bwp-BW92",
+      "number": "BW92",
+      "name": "Espeon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW92/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW92/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW92/large"
+      }
+    },
+    {
+      "id": "bwp-BW93",
+      "number": "BW93",
+      "name": "Umbreon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW93/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW93/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW93/large"
+      }
+    },
+    {
+      "id": "bwp-BW94",
+      "number": "BW94",
+      "name": "Eevee",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW94/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW94/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW94/large"
+      }
+    },
+    {
+      "id": "bwp-BW95",
+      "number": "BW95",
+      "name": "Champions Festival",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW95/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW95/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW95/large"
+      }
+    },
+    {
+      "id": "bwp-BW96",
+      "number": "BW96",
+      "name": "Tornadus-EX",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW96/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW96/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW96/large"
+      }
+    },
+    {
+      "id": "bwp-BW97",
+      "number": "BW97",
+      "name": "Eevee",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW97/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW97/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW97/large"
+      }
+    },
+    {
+      "id": "bwp-BW98",
+      "number": "BW98",
+      "name": "Mew",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW98/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW98/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW98/large"
+      }
+    },
+    {
+      "id": "bwp-BW99",
+      "number": "BW99",
+      "name": "Genesect",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW99/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW99/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW99/large"
+      }
+    },
+    {
+      "id": "bwp-BW100",
+      "number": "BW100",
+      "name": "N",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW100/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW100/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW100/large"
+      }
+    },
+    {
+      "id": "bwp-BW101",
+      "number": "BW101",
+      "name": "Genesect",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bwp-BW101/small",
+        "medium": "https://images.scrydex.com/pokemon/bwp-BW101/medium",
+        "large": "https://images.scrydex.com/pokemon/bwp-BW101/large"
+      }
+    }
+  ]
+}

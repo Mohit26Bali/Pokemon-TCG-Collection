@@ -1,0 +1,13 @@
+{
+  "id": "dv1",
+  "name": "Dragon Vault",
+  "series": "Black & White",
+  "total": 21,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2012/10/05",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/dv1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/dv1-symbol/symbol",
+  "packable": false
+}

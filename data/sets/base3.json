@@ -1,0 +1,760 @@
+{
+  "id": "base3",
+  "name": "Fossil",
+  "series": "Base",
+  "code": "FO",
+  "total": 62,
+  "printed_total": 62,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "1999/10/10",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/base3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/base3-symbol/symbol",
+  "cards": [
+    {
+      "id": "base3-1",
+      "number": "1",
+      "name": "Aerodactyl",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-1/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-1/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-1/large"
+      }
+    },
+    {
+      "id": "base3-2",
+      "number": "2",
+      "name": "Articuno",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-2/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-2/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-2/large"
+      }
+    },
+    {
+      "id": "base3-3",
+      "number": "3",
+      "name": "Ditto",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-3/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-3/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-3/large"
+      }
+    },
+    {
+      "id": "base3-4",
+      "number": "4",
+      "name": "Dragonite",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-4/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-4/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-4/large"
+      }
+    },
+    {
+      "id": "base3-5",
+      "number": "5",
+      "name": "Gengar",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-5/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-5/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-5/large"
+      }
+    },
+    {
+      "id": "base3-6",
+      "number": "6",
+      "name": "Haunter",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-6/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-6/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-6/large"
+      }
+    },
+    {
+      "id": "base3-7",
+      "number": "7",
+      "name": "Hitmonlee",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-7/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-7/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-7/large"
+      }
+    },
+    {
+      "id": "base3-8",
+      "number": "8",
+      "name": "Hypno",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-8/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-8/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-8/large"
+      }
+    },
+    {
+      "id": "base3-9",
+      "number": "9",
+      "name": "Kabutops",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-9/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-9/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-9/large"
+      }
+    },
+    {
+      "id": "base3-10",
+      "number": "10",
+      "name": "Lapras",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-10/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-10/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-10/large"
+      }
+    },
+    {
+      "id": "base3-11",
+      "number": "11",
+      "name": "Magneton",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-11/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-11/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-11/large"
+      }
+    },
+    {
+      "id": "base3-12",
+      "number": "12",
+      "name": "Moltres",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-12/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-12/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-12/large"
+      }
+    },
+    {
+      "id": "base3-13",
+      "number": "13",
+      "name": "Muk",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-13/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-13/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-13/large"
+      }
+    },
+    {
+      "id": "base3-14",
+      "number": "14",
+      "name": "Raichu",
+      "rarity": "Rare Holo",
+      "variant": "firstEditionHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-14/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-14/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-14/large"
+      }
+    },
+    {
+      "id": "base3-15",
+      "number": "15",
+      "name": "Zapdos",
+      "rarity": "Rare Holo",
+      "variant": "cosmosHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-15/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-15/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-15/large"
+      }
+    },
+    {
+      "id": "base3-16",
+      "number": "16",
+      "name": "Aerodactyl",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-16/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-16/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-16/large"
+      }
+    },
+    {
+      "id": "base3-17",
+      "number": "17",
+      "name": "Articuno",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-17/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-17/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-17/large"
+      }
+    },
+    {
+      "id": "base3-18",
+      "number": "18",
+      "name": "Ditto",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-18/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-18/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-18/large"
+      }
+    },
+    {
+      "id": "base3-19",
+      "number": "19",
+      "name": "Dragonite",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-19/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-19/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-19/large"
+      }
+    },
+    {
+      "id": "base3-20",
+      "number": "20",
+      "name": "Gengar",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-20/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-20/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-20/large"
+      }
+    },
+    {
+      "id": "base3-21",
+      "number": "21",
+      "name": "Haunter",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-21/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-21/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-21/large"
+      }
+    },
+    {
+      "id": "base3-22",
+      "number": "22",
+      "name": "Hitmonlee",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-22/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-22/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-22/large"
+      }
+    },
+    {
+      "id": "base3-23",
+      "number": "23",
+      "name": "Hypno",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-23/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-23/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-23/large"
+      }
+    },
+    {
+      "id": "base3-24",
+      "number": "24",
+      "name": "Kabutops",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-24/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-24/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-24/large"
+      }
+    },
+    {
+      "id": "base3-25",
+      "number": "25",
+      "name": "Lapras",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-25/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-25/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-25/large"
+      }
+    },
+    {
+      "id": "base3-26",
+      "number": "26",
+      "name": "Magneton",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-26/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-26/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-26/large"
+      }
+    },
+    {
+      "id": "base3-27",
+      "number": "27",
+      "name": "Moltres",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-27/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-27/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-27/large"
+      }
+    },
+    {
+      "id": "base3-28",
+      "number": "28",
+      "name": "Muk",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-28/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-28/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-28/large"
+      }
+    },
+    {
+      "id": "base3-29",
+      "number": "29",
+      "name": "Raichu",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-29/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-29/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-29/large"
+      }
+    },
+    {
+      "id": "base3-30",
+      "number": "30",
+      "name": "Zapdos",
+      "rarity": "Rare",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-30/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-30/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-30/large"
+      }
+    },
+    {
+      "id": "base3-31",
+      "number": "31",
+      "name": "Arbok",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-31/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-31/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-31/large"
+      }
+    },
+    {
+      "id": "base3-32",
+      "number": "32",
+      "name": "Cloyster",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-32/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-32/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-32/large"
+      }
+    },
+    {
+      "id": "base3-33",
+      "number": "33",
+      "name": "Gastly",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-33/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-33/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-33/large"
+      }
+    },
+    {
+      "id": "base3-34",
+      "number": "34",
+      "name": "Golbat",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-34/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-34/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-34/large"
+      }
+    },
+    {
+      "id": "base3-35",
+      "number": "35",
+      "name": "Golduck",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-35/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-35/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-35/large"
+      }
+    },
+    {
+      "id": "base3-36",
+      "number": "36",
+      "name": "Golem",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-36/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-36/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-36/large"
+      }
+    },
+    {
+      "id": "base3-37",
+      "number": "37",
+      "name": "Graveler",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-37/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-37/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-37/large"
+      }
+    },
+    {
+      "id": "base3-38",
+      "number": "38",
+      "name": "Kingler",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-38/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-38/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-38/large"
+      }
+    },
+    {
+      "id": "base3-39",
+      "number": "39",
+      "name": "Magmar",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-39/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-39/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-39/large"
+      }
+    },
+    {
+      "id": "base3-40",
+      "number": "40",
+      "name": "Omastar",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-40/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-40/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-40/large"
+      }
+    },
+    {
+      "id": "base3-41",
+      "number": "41",
+      "name": "Sandslash",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-41/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-41/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-41/large"
+      }
+    },
+    {
+      "id": "base3-42",
+      "number": "42",
+      "name": "Seadra",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-42/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-42/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-42/large"
+      }
+    },
+    {
+      "id": "base3-43",
+      "number": "43",
+      "name": "Slowbro",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-43/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-43/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-43/large"
+      }
+    },
+    {
+      "id": "base3-44",
+      "number": "44",
+      "name": "Tentacruel",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-44/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-44/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-44/large"
+      }
+    },
+    {
+      "id": "base3-45",
+      "number": "45",
+      "name": "Weezing",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-45/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-45/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-45/large"
+      }
+    },
+    {
+      "id": "base3-46",
+      "number": "46",
+      "name": "Ekans",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-46/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-46/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-46/large"
+      }
+    },
+    {
+      "id": "base3-47",
+      "number": "47",
+      "name": "Geodude",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-47/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-47/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-47/large"
+      }
+    },
+    {
+      "id": "base3-48",
+      "number": "48",
+      "name": "Grimer",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-48/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-48/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-48/large"
+      }
+    },
+    {
+      "id": "base3-49",
+      "number": "49",
+      "name": "Horsea",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-49/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-49/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-49/large"
+      }
+    },
+    {
+      "id": "base3-50",
+      "number": "50",
+      "name": "Kabuto",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-50/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-50/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-50/large"
+      }
+    },
+    {
+      "id": "base3-51",
+      "number": "51",
+      "name": "Krabby",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-51/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-51/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-51/large"
+      }
+    },
+    {
+      "id": "base3-52",
+      "number": "52",
+      "name": "Omanyte",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-52/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-52/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-52/large"
+      }
+    },
+    {
+      "id": "base3-53",
+      "number": "53",
+      "name": "Psyduck",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-53/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-53/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-53/large"
+      }
+    },
+    {
+      "id": "base3-54",
+      "number": "54",
+      "name": "Shellder",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-54/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-54/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-54/large"
+      }
+    },
+    {
+      "id": "base3-55",
+      "number": "55",
+      "name": "Slowpoke",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-55/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-55/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-55/large"
+      }
+    },
+    {
+      "id": "base3-56",
+      "number": "56",
+      "name": "Tentacool",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-56/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-56/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-56/large"
+      }
+    },
+    {
+      "id": "base3-57",
+      "number": "57",
+      "name": "Zubat",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-57/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-57/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-57/large"
+      }
+    },
+    {
+      "id": "base3-58",
+      "number": "58",
+      "name": "Mr. Fuji",
+      "rarity": "Uncommon",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-58/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-58/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-58/large"
+      }
+    },
+    {
+      "id": "base3-59",
+      "number": "59",
+      "name": "Energy Search",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-59/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-59/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-59/large"
+      }
+    },
+    {
+      "id": "base3-60",
+      "number": "60",
+      "name": "Gambler",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-60/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-60/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-60/large"
+      }
+    },
+    {
+      "id": "base3-61",
+      "number": "61",
+      "name": "Recycle",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-61/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-61/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-61/large"
+      }
+    },
+    {
+      "id": "base3-62",
+      "number": "62",
+      "name": "Mysterious Fossil",
+      "rarity": "Common",
+      "variant": "firstEdition",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/base3-62/small",
+        "medium": "https://images.scrydex.com/pokemon/base3-62/medium",
+        "large": "https://images.scrydex.com/pokemon/base3-62/large"
+      }
+    }
+  ]
+}

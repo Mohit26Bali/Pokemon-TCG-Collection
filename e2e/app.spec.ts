@@ -172,6 +172,51 @@ test('a binder can hold cards from different sets', async ({ page }) => {
   await expect(page.getByRole('button', { name: 'Remove Blastoise from slot 2' })).toBeVisible()
 })
 
+test('theme picker: yellow by default, switches live, and is remembered', async ({ page }) => {
+  await page.goto('/')
+  const accent = () => page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--color-accent').trim())
+  expect(await accent()).toBe('#ffcb05')
+
+  await page.goto('/settings')
+  await expect(page.getByLabel('Electric Yellow')).toBeChecked()
+  await page.getByText('Poké Ball Red').click()
+  await expect(page.getByLabel('Poké Ball Red')).toBeChecked()
+  expect(await accent()).toBe('#ff4545')
+  expect(await page.evaluate(() => document.documentElement.dataset.theme)).toBe('red')
+
+  await page.reload()
+  expect(await accent()).toBe('#ff4545')
+  await expect(page.getByLabel('Poké Ball Red')).toBeChecked()
+
+  await page.getByText('Ocean Blue').click()
+  expect(await accent()).toBe('#4d8dff')
+  await page.getByText('Magenta', { exact: true }).click()
+  expect(await accent()).toBe('#e040e0')
+  await page.getByText('Electric Yellow').click()
+  expect(await accent()).toBe('#ffcb05')
+})
+
+test('the theme can be changed from the keyboard', async ({ page }) => {
+  await page.goto('/settings')
+  await page.getByLabel('Electric Yellow').focus()
+  await page.keyboard.press('ArrowDown')
+  await expect(page.getByLabel('Poké Ball Red')).toBeChecked()
+  expect(await page.evaluate(() => document.documentElement.dataset.theme)).toBe('red')
+})
+
+test('every theme passes the contrast and accessibility scan', async ({ page }) => {
+  for (const theme of ['yellow', 'red', 'blue', 'magenta']) {
+    await page.goto('/')
+    await page.evaluate((t) => localStorage.setItem('pack-vault:theme', t), theme)
+    for (const path of ['/', '/packs', '/settings']) {
+      await page.goto(path)
+      await page.waitForTimeout(400)
+      const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
+      expect(result.violations.map((v) => `${v.id} @ ${path} (${theme})`)).toEqual([])
+    }
+  }
+})
+
 for (const [name, size] of [['phone', { width: 390, height: 844 }], ['desktop', { width: 1440, height: 900 }]] as const) {
   test.describe(name, () => {
     test.use({ viewport: size })

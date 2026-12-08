@@ -7,16 +7,20 @@
   --font-display: 'Fredoka Variable', system-ui, sans-serif;
   --font-sans: 'Fredoka Variable', system-ui, sans-serif;
 
-  /* Black stage with a magenta accent, after Scrydex's look. */
+  /* Black stage with one switchable accent colour (see the themes below). */
   --color-bg: #000000;
   --color-surface: #0c0c11;
   --color-raised: #16161e;
   --color-line: #2b2b38;
   --color-text: #ffffff;
   --color-muted: #a8a8ba;
-  --color-accent: #e040e0;
+  /* Electric yellow is the default theme; the others override these in [data-theme] blocks below. */
+  --color-accent: #ffcb05;
   --color-accent-ink: #000000;
-  --color-tile: #1d0a23;
+  --color-tile: #211b06;
+  --color-glow-a: #ffcb05;
+  --color-glow-b: #2f4fd8;
+  --color-glow-c: #ff7a1a;
   --color-focus: #8fb4ff;
 
   /* Rarity tiers, used by badges now and reveal effects later. */
@@ -57,6 +61,29 @@
   --color-r-shiny-gx: #7ff7e0;
 
   --shadow-card: 0 10px 30px -12px rgb(0 0 0 / 0.7);
+}
+
+/* Colour themes. The accent must read as text on the dark panels (4.5:1) and carry its ink colour on buttons. */
+:root[data-theme='red'] {
+  --color-accent: #ff4545;
+  --color-tile: #2a0b0b;
+  --color-glow-a: #ff4545;
+  --color-glow-b: #ff8a3d;
+  --color-glow-c: #ffcb05;
+}
+:root[data-theme='blue'] {
+  --color-accent: #4d8dff;
+  --color-tile: #0b1a36;
+  --color-glow-a: #4d8dff;
+  --color-glow-b: #8f5bff;
+  --color-glow-c: #19c8e6;
+}
+:root[data-theme='magenta'] {
+  --color-accent: #e040e0;
+  --color-tile: #1d0a23;
+  --color-glow-a: #e040e0;
+  --color-glow-b: #4f6bff;
+  --color-glow-c: #ffb02e;
 }
 
 html { color-scheme: dark; }

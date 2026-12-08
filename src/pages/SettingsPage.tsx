@@ -2,9 +2,11 @@ import { useState } from 'react'
 import { PageHeader } from '../components/PageHeader'
 import { resetCollection } from '../db'
 import { setEffects, useEffectsSetting } from '../hooks/useEffectsSetting'
+import { setTheme, THEMES, useTheme } from '../hooks/useTheme'
 
 export function SettingsPage() {
   const effects = useEffectsSetting()
+  const theme = useTheme()
   const [confirming, setConfirming] = useState(false)
   const [done, setDone] = useState(false)
 
@@ -12,6 +14,24 @@ export function SettingsPage() {
     <>
       <PageHeader title="Settings" />
       <div className="flex max-w-2xl flex-col gap-4">
+        <section className="panel p-5">
+          <fieldset>
+            <legend className="mb-1 font-semibold">Colour theme</legend>
+            <p className="mb-3 text-sm text-muted">Pick the accent colour. It changes straight away and is remembered.</p>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {THEMES.map((t) => (
+                <label
+                  key={t.id}
+                  className="flex min-h-12 cursor-pointer items-center gap-3 rounded-xl border-2 border-line px-4 transition-colors hover:bg-raised has-[:checked]:border-accent has-[:checked]:bg-raised has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-focus"
+                >
+                  <input type="radio" name="theme" value={t.id} className="sr-only" checked={theme === t.id} onChange={() => setTheme(t.id)} />
+                  <span className="size-6 shrink-0 rounded-full border-2 border-white/30" style={{ background: t.swatch }} aria-hidden />
+                  <span className="text-sm font-medium">{t.label}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        </section>
         <section className="panel p-5">
           <h2 className="mb-1 font-semibold">Reveal effects</h2>
           <p className="mb-3 text-sm text-muted">Glows, shimmers and bursts for rare cards. They stay off if your system asks for reduced motion.</p>

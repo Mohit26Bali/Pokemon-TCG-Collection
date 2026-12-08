@@ -68,9 +68,9 @@ export function HomePage() {
         onPointerLeave={() => setTilt({ x: 0, y: 0 })}
       >
         <div aria-hidden>
-          <span className="orb -left-24 top-10 size-80 bg-accent" />
-          <span className="orb right-0 top-40 size-96 bg-[#4f6bff]" style={{ animationDelay: '-5s' }} />
-          <span className="orb bottom-0 left-1/3 size-72 bg-[#ffb02e]" style={{ animationDelay: '-9s', opacity: 0.3 }} />
+          <span className="orb -left-24 top-10 size-80 bg-glow-a" />
+          <span className="orb right-0 top-40 size-96 bg-glow-b" style={{ animationDelay: '-5s' }} />
+          <span className="orb bottom-0 left-1/3 size-72 bg-glow-c" style={{ animationDelay: '-9s', opacity: 0.3 }} />
           {SPARKLES.map(([x, y, d], i) => (
             <span key={i} className="sparkle" style={{ left: x, top: y, ['--d' as string]: `${d}s` } as CSSProperties} />
           ))}
@@ -194,7 +194,7 @@ export function HomePage() {
 
       {/* Final call to action */}
       <section aria-labelledby="cta-title" className="panel relative overflow-hidden px-6 py-16 text-center" data-reveal>
-        <div aria-hidden className="orb -right-10 -top-10 size-64 bg-accent" style={{ opacity: 0.25 }} />
+        <div aria-hidden className="orb -right-10 -top-10 size-64 bg-glow-a" style={{ opacity: 0.25 }} />
         <h2 id="cta-title" className="relative text-3xl font-bold sm:text-4xl">Ready to rip?</h2>
         <p className="relative mx-auto mt-3 max-w-md text-muted">Your first pack is one click away.</p>
         <Link to="/packs" className="btn-primary cta-glow relative mt-8 min-h-12 px-8 text-lg">Open a pack</Link>

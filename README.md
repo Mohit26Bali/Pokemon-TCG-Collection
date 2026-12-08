@@ -73,3 +73,10 @@ In development only, `/open/<setId>?seed=<number>` reproduces the same pack, whi
 
 - The card back (`public/images/card-back.webp`) is artwork by AtomicmonkeyTCG (deviantart.com), used here
   as a personal-project placeholder. Get the artist's permission, or replace it, before publishing.
+
+## Colour themes
+
+The accent colour is one set of variables in `src/index.css`. Yellow is the default; red, blue and magenta are
+`[data-theme]` blocks below it, and Settings has a picker (the choice is saved in the browser and applied before
+first paint). To add a theme, add a block with the same five variables, add it to `THEMES` in
+`src/hooks/useTheme.ts`, and run `npm test`: a test checks every theme is complete and readable.

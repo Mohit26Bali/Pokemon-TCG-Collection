@@ -1,0 +1,314 @@
+{
+  "id": "cel25",
+  "name": "Celebrations",
+  "series": "Sword & Shield",
+  "total": 25,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2021/10/08",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/cel25-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/cel25-symbol/symbol",
+  "cards": [
+    {
+      "id": "cel25-1",
+      "number": "1",
+      "name": "Ho-Oh",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-1/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-1/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-1/large"
+      }
+    },
+    {
+      "id": "cel25-2",
+      "number": "2",
+      "name": "Reshiram",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-2/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-2/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-2/large"
+      }
+    },
+    {
+      "id": "cel25-3",
+      "number": "3",
+      "name": "Kyogre",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-3/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-3/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-3/large"
+      }
+    },
+    {
+      "id": "cel25-4",
+      "number": "4",
+      "name": "Palkia",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-4/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-4/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-4/large"
+      }
+    },
+    {
+      "id": "cel25-5",
+      "number": "5",
+      "name": "Pikachu",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-5/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-5/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-5/large"
+      }
+    },
+    {
+      "id": "cel25-6",
+      "number": "6",
+      "name": "Flying Pikachu V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-6/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-6/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-6/large"
+      }
+    },
+    {
+      "id": "cel25-7",
+      "number": "7",
+      "name": "Flying Pikachu VMAX",
+      "rarity": "Rare Holo VMAX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-7/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-7/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-7/large"
+      }
+    },
+    {
+      "id": "cel25-8",
+      "number": "8",
+      "name": "Surfing Pikachu V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-8/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-8/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-8/large"
+      }
+    },
+    {
+      "id": "cel25-9",
+      "number": "9",
+      "name": "Surfing Pikachu VMAX",
+      "rarity": "Rare Holo VMAX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-9/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-9/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-9/large"
+      }
+    },
+    {
+      "id": "cel25-10",
+      "number": "10",
+      "name": "Zekrom",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-10/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-10/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-10/large"
+      }
+    },
+    {
+      "id": "cel25-11",
+      "number": "11",
+      "name": "Mew",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-11/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-11/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-11/large"
+      }
+    },
+    {
+      "id": "cel25-12",
+      "number": "12",
+      "name": "Xerneas",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-12/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-12/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-12/large"
+      }
+    },
+    {
+      "id": "cel25-13",
+      "number": "13",
+      "name": "Cosmog",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-13/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-13/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-13/large"
+      }
+    },
+    {
+      "id": "cel25-14",
+      "number": "14",
+      "name": "Cosmoem",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-14/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-14/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-14/large"
+      }
+    },
+    {
+      "id": "cel25-15",
+      "number": "15",
+      "name": "Lunala",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-15/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-15/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-15/large"
+      }
+    },
+    {
+      "id": "cel25-16",
+      "number": "16",
+      "name": "Zacian V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-16/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-16/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-16/large"
+      }
+    },
+    {
+      "id": "cel25-17",
+      "number": "17",
+      "name": "Groudon",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-17/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-17/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-17/large"
+      }
+    },
+    {
+      "id": "cel25-18",
+      "number": "18",
+      "name": "Zamazenta V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-18/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-18/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-18/large"
+      }
+    },
+    {
+      "id": "cel25-19",
+      "number": "19",
+      "name": "Yveltal",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-19/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-19/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-19/large"
+      }
+    },
+    {
+      "id": "cel25-20",
+      "number": "20",
+      "name": "Dialga",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-20/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-20/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-20/large"
+      }
+    },
+    {
+      "id": "cel25-21",
+      "number": "21",
+      "name": "Solgaleo",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-21/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-21/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-21/large"
+      }
+    },
+    {
+      "id": "cel25-22",
+      "number": "22",
+      "name": "Lugia",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-22/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-22/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-22/large"
+      }
+    },
+    {
+      "id": "cel25-23",
+      "number": "23",
+      "name": "Professor's Research (Professor Oak)",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-23/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-23/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-23/large"
+      }
+    },
+    {
+      "id": "cel25-24",
+      "number": "24",
+      "name": "Professor's Research (Professor Oak)",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-24/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-24/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-24/large"
+      }
+    },
+    {
+      "id": "cel25-25",
+      "number": "25",
+      "name": "Mew",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25-25/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25-25/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25-25/large"
+      }
+    }
+  ]
+}

@@ -12,9 +12,24 @@ export type Slot = Readonly<Record<string, number>>
 export const PACK_SLOTS: readonly Slot[] = [
   { Common: 1 },
   { Common: 1 },
-  { Uncommon: 60, Common: 40 },
+  // Slot 3: an Uncommon or Common, with the odd basic Energy in sets that print them.
+  { Uncommon: 55, Common: 38, Energy: 7 },
   // Slot 4: usually an Uncommon, sometimes a Rare, rarely better.
-  { Common: 20, Uncommon: 55, Rare: 20, 'Double Rare': 4, 'Ultra Rare': 1, 'Pikachu Rare': 3, 'Mega Attack Rare': 1, 'ACE SPEC Rare': 1, 'Shiny Rare': 2 },
+  {
+    Common: 20,
+    Uncommon: 55,
+    Rare: 20,
+    'Rare Holo': 8,
+    'Double Rare': 4,
+    'Ultra Rare': 1,
+    'Rare Ultra': 1,
+    'Rare Holo V': 2,
+    'Pikachu Rare': 3,
+    'Mega Attack Rare': 1,
+    'ACE SPEC Rare': 1,
+    'Shiny Rare': 2,
+    'Rare Shiny': 2,
+  },
   // Slot 5: the best chance of a hit, but still often a plain card.
   {
     Common: 15,
@@ -34,6 +49,18 @@ export const PACK_SLOTS: readonly Slot[] = [
     'Black White Rare': 0.3,
     'Futuristic Rare': 1.2,
     'RGB Rare': 0.3,
+    // Sword & Shield era
+    'Rare Holo': 14,
+    'Rare Holo V': 7,
+    'Rare Holo VMAX': 2.5,
+    'Rare Holo VSTAR': 1.5,
+    'Rare Ultra': 5,
+    'Rare Rainbow': 2,
+    'Rare Secret': 1.5,
+    'Rare Shiny': 3,
+    'Radiant Rare': 2,
+    'Amazing Rare': 1.5,
+    'Trainer Gallery Rare Holo': 3,
   },
 ]
 
@@ -58,9 +85,26 @@ export const VINTAGE_PACK_SLOTS: readonly Slot[] = [
   },
 ]
 
-/** Picks the slot layout that fits a set's rarities. */
+/** Rarities that only appear in the older sets, which use the vintage layout. */
+const VINTAGE_RARITIES = new Set([
+  'Common',
+  'Uncommon',
+  'Rare',
+  'Rare Holo',
+  'Rare Holo EX',
+  'Rare Holo Star',
+  'Rare Secret',
+  'Rare Shining',
+  'Energy',
+])
+
+/**
+ * Picks the slot layout that fits a set's rarities: the vintage layout only for sets made entirely of
+ * vintage rarities (Base to EX). A modern set also has "Rare Holo", so that alone is not enough.
+ */
 export function slotsFor(set: Pick<CardSet, 'cards'>): readonly Slot[] {
-  return set.cards.some((c) => c.rarity === 'Rare Holo') ? VINTAGE_PACK_SLOTS : PACK_SLOTS
+  const isVintage = set.cards.some((c) => c.rarity === 'Rare Holo') && set.cards.every((c) => VINTAGE_RARITIES.has(c.rarity))
+  return isVintage ? VINTAGE_PACK_SLOTS : PACK_SLOTS
 }
 
 export function generatePack(set: Pick<CardSet, 'cards'>, rng: Rng, slots: readonly Slot[] = slotsFor(set)): Card[] {

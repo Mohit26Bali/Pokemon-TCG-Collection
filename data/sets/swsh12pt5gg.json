@@ -1,0 +1,855 @@
+{
+  "id": "swsh12pt5gg",
+  "name": "Crown Zenith Galarian Gallery",
+  "series": "Sword & Shield",
+  "total": 70,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2023/01/20",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/swsh12pt5gg-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh12pt5gg-symbol/symbol",
+  "cards": [
+    {
+      "id": "swsh12pt5gg-GG01",
+      "number": "GG01",
+      "name": "Hisuian Voltorb",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG01/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG01/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG01/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG02",
+      "number": "GG02",
+      "name": "Kricketune",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG02/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG02/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG02/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG03",
+      "number": "GG03",
+      "name": "Magmortar",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG03/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG03/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG03/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG04",
+      "number": "GG04",
+      "name": "Oricorio",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG04/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG04/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG04/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG05",
+      "number": "GG05",
+      "name": "Lapras",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG05/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG05/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG05/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG06",
+      "number": "GG06",
+      "name": "Manaphy",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG06/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG06/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG06/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG07",
+      "number": "GG07",
+      "name": "Keldeo",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG07/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG07/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG07/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG08",
+      "number": "GG08",
+      "name": "Electivire",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG08/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG08/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG08/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG09",
+      "number": "GG09",
+      "name": "Toxtricity",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG09/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG09/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG09/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG10",
+      "number": "GG10",
+      "name": "Mew",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG10/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG10/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG10/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG11",
+      "number": "GG11",
+      "name": "Lunatone",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG11/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG11/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG11/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG12",
+      "number": "GG12",
+      "name": "Deoxys",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG12/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG12/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG12/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG13",
+      "number": "GG13",
+      "name": "Diancie",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG13/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG13/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG13/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG14",
+      "number": "GG14",
+      "name": "Comfey",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG14/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG14/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG14/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG15",
+      "number": "GG15",
+      "name": "Solrock",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG15/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG15/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG15/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG16",
+      "number": "GG16",
+      "name": "Absol",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG16/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG16/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG16/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG17",
+      "number": "GG17",
+      "name": "Thievul",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG17/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG17/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG17/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG18",
+      "number": "GG18",
+      "name": "Magnezone",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG18/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG18/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG18/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG19",
+      "number": "GG19",
+      "name": "Altaria",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG19/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG19/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG19/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG20",
+      "number": "GG20",
+      "name": "Latias",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG20/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG20/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG20/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG21",
+      "number": "GG21",
+      "name": "Hisuian Goodra",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG21/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG21/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG21/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG22",
+      "number": "GG22",
+      "name": "Ditto",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG22/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG22/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG22/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG23",
+      "number": "GG23",
+      "name": "Dunsparce",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG23/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG23/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG23/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG24",
+      "number": "GG24",
+      "name": "Miltank",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG24/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG24/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG24/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG25",
+      "number": "GG25",
+      "name": "Bibarel",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG25/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG25/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG25/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG26",
+      "number": "GG26",
+      "name": "Riolu",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG26/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG26/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG26/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG27",
+      "number": "GG27",
+      "name": "Swablu",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG27/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG27/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG27/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG28",
+      "number": "GG28",
+      "name": "Duskull",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG28/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG28/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG28/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG29",
+      "number": "GG29",
+      "name": "Bidoof",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG29/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG29/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG29/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG30",
+      "number": "GG30",
+      "name": "Pikachu",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG30/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG30/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG30/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG31",
+      "number": "GG31",
+      "name": "Turtwig",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG31/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG31/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG31/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG32",
+      "number": "GG32",
+      "name": "Paras",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG32/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG32/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG32/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG33",
+      "number": "GG33",
+      "name": "Poochyena",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG33/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG33/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG33/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG34",
+      "number": "GG34",
+      "name": "Mareep",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG34/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG34/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG34/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG35",
+      "number": "GG35",
+      "name": "Leafeon VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG35/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG35/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG35/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG36",
+      "number": "GG36",
+      "name": "Entei V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG36/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG36/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG36/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG37",
+      "number": "GG37",
+      "name": "Simisear VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG37/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG37/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG37/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG38",
+      "number": "GG38",
+      "name": "Suicune V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG38/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG38/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG38/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG39",
+      "number": "GG39",
+      "name": "Lumineon V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG39/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG39/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG39/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG40",
+      "number": "GG40",
+      "name": "Glaceon VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG40/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG40/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG40/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG41",
+      "number": "GG41",
+      "name": "Raikou V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG41/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG41/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG41/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG42",
+      "number": "GG42",
+      "name": "Zeraora VMAX",
+      "rarity": "Rare Holo VMAX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG42/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG42/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG42/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG43",
+      "number": "GG43",
+      "name": "Zeraora VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG43/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG43/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG43/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG44",
+      "number": "GG44",
+      "name": "Mewtwo VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG44/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG44/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG44/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG45",
+      "number": "GG45",
+      "name": "Deoxys VMAX",
+      "rarity": "Rare Holo VMAX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG45/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG45/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG45/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG46",
+      "number": "GG46",
+      "name": "Deoxys VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG46/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG46/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG46/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG47",
+      "number": "GG47",
+      "name": "Hatterene VMAX",
+      "rarity": "Rare Holo VMAX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG47/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG47/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG47/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG48",
+      "number": "GG48",
+      "name": "Zacian V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG48/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG48/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG48/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG49",
+      "number": "GG49",
+      "name": "Drapion V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG49/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG49/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG49/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG50",
+      "number": "GG50",
+      "name": "Darkrai VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG50/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG50/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG50/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG51",
+      "number": "GG51",
+      "name": "Hisuian Samurott V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG51/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG51/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG51/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG52",
+      "number": "GG52",
+      "name": "Hisuian Samurott VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG52/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG52/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG52/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG53",
+      "number": "GG53",
+      "name": "Hoopa V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG53/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG53/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG53/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG54",
+      "number": "GG54",
+      "name": "Zamazenta V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG54/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG54/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG54/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG55",
+      "number": "GG55",
+      "name": "Regigigas VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG55/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG55/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG55/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG56",
+      "number": "GG56",
+      "name": "Hisuian Zoroark VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG56/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG56/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG56/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG57",
+      "number": "GG57",
+      "name": "Adaman",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG57/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG57/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG57/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG58",
+      "number": "GG58",
+      "name": "Cheren's Care",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG58/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG58/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG58/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG59",
+      "number": "GG59",
+      "name": "Colress's Experiment",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG59/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG59/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG59/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG60",
+      "number": "GG60",
+      "name": "Cynthia's Ambition",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG60/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG60/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG60/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG61",
+      "number": "GG61",
+      "name": "Gardenia's Vigor",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG61/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG61/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG61/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG62",
+      "number": "GG62",
+      "name": "Grant",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG62/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG62/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG62/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG63",
+      "number": "GG63",
+      "name": "Irida",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG63/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG63/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG63/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG64",
+      "number": "GG64",
+      "name": "Melony",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG64/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG64/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG64/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG65",
+      "number": "GG65",
+      "name": "Raihan",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG65/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG65/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG65/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG66",
+      "number": "GG66",
+      "name": "Roxanne",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG66/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG66/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG66/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG67",
+      "number": "GG67",
+      "name": "Origin Forme Palkia VSTAR",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG67/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG67/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG67/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG68",
+      "number": "GG68",
+      "name": "Origin Forme Dialga VSTAR",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG68/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG68/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG68/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG69",
+      "number": "GG69",
+      "name": "Giratina VSTAR",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG69/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG69/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG69/large"
+      }
+    },
+    {
+      "id": "swsh12pt5gg-GG70",
+      "number": "GG70",
+      "name": "Arceus VSTAR",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG70/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG70/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh12pt5gg-GG70/large"
+      }
+    }
+  ],
+  "packable": false
+}

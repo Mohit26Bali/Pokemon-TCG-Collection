@@ -1,0 +1,315 @@
+{
+  "id": "cel25c",
+  "name": "Celebrations: Classic Collection",
+  "series": "Sword & Shield",
+  "total": 25,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2021/10/08",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/cel25c-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/cel25c-symbol/symbol",
+  "cards": [
+    {
+      "id": "cel25c-2_A",
+      "number": "2",
+      "name": "Blastoise",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-2_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-2_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-2_A/large"
+      }
+    },
+    {
+      "id": "cel25c-4_A",
+      "number": "4",
+      "name": "Charizard",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-4_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-4_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-4_A/large"
+      }
+    },
+    {
+      "id": "cel25c-8_A",
+      "number": "8",
+      "name": "Dark Gyarados",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-8_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-8_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-8_A/large"
+      }
+    },
+    {
+      "id": "cel25c-9_A",
+      "number": "9",
+      "name": "Team Magma's Groudon",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-9_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-9_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-9_A/large"
+      }
+    },
+    {
+      "id": "cel25c-15_A1",
+      "number": "15",
+      "name": "Venusaur",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-15_A1/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-15_A1/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-15_A1/large"
+      }
+    },
+    {
+      "id": "cel25c-15_A2",
+      "number": "15",
+      "name": "Here Comes Team Rocket!",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-15_A2/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-15_A2/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-15_A2/large"
+      }
+    },
+    {
+      "id": "cel25c-15_A3",
+      "number": "15",
+      "name": "Rocket's Zapdos",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-15_A3/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-15_A3/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-15_A3/large"
+      }
+    },
+    {
+      "id": "cel25c-15_A4",
+      "number": "15",
+      "name": "Claydol",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-15_A4/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-15_A4/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-15_A4/large"
+      }
+    },
+    {
+      "id": "cel25c-17_A",
+      "number": "17",
+      "name": "Umbreon ☆",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-17_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-17_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-17_A/large"
+      }
+    },
+    {
+      "id": "cel25c-20_A",
+      "number": "20",
+      "name": "Cleffa",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-20_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-20_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-20_A/large"
+      }
+    },
+    {
+      "id": "cel25c-24_A",
+      "number": "24",
+      "name": "_____'s Pikachu",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-24_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-24_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-24_A/large"
+      }
+    },
+    {
+      "id": "cel25c-54_A",
+      "number": "54",
+      "name": "Mewtwo-EX",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-54_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-54_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-54_A/large"
+      }
+    },
+    {
+      "id": "cel25c-60_A",
+      "number": "60",
+      "name": "Tapu Lele-GX",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-60_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-60_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-60_A/large"
+      }
+    },
+    {
+      "id": "cel25c-66_A",
+      "number": "66",
+      "name": "Shining Magikarp",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-66_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-66_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-66_A/large"
+      }
+    },
+    {
+      "id": "cel25c-73_A",
+      "number": "73",
+      "name": "Imposter Professor Oak",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-73_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-73_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-73_A/large"
+      }
+    },
+    {
+      "id": "cel25c-76_A",
+      "number": "76",
+      "name": "M Rayquaza-EX",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-76_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-76_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-76_A/large"
+      }
+    },
+    {
+      "id": "cel25c-86_A",
+      "number": "86",
+      "name": "Rocket's Admin.",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-86_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-86_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-86_A/large"
+      }
+    },
+    {
+      "id": "cel25c-88_A",
+      "number": "88",
+      "name": "Mew ex",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-88_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-88_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-88_A/large"
+      }
+    },
+    {
+      "id": "cel25c-93_A",
+      "number": "93",
+      "name": "Gardevoir ex δ",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-93_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-93_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-93_A/large"
+      }
+    },
+    {
+      "id": "cel25c-97_A",
+      "number": "97",
+      "name": "Xerneas-EX",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-97_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-97_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-97_A/large"
+      }
+    },
+    {
+      "id": "cel25c-107_A",
+      "number": "107",
+      "name": "Donphan",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-107_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-107_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-107_A/large"
+      }
+    },
+    {
+      "id": "cel25c-109_A",
+      "number": "109",
+      "name": "Luxray GL LV.X",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-109_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-109_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-109_A/large"
+      }
+    },
+    {
+      "id": "cel25c-113_A",
+      "number": "113",
+      "name": "Reshiram",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-113_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-113_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-113_A/large"
+      }
+    },
+    {
+      "id": "cel25c-114_A",
+      "number": "114",
+      "name": "Zekrom",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-114_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-114_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-114_A/large"
+      }
+    },
+    {
+      "id": "cel25c-145_A",
+      "number": "145",
+      "name": "Garchomp C LV.X",
+      "rarity": "Classic Collection",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/cel25c-145_A/small",
+        "medium": "https://images.scrydex.com/pokemon/cel25c-145_A/medium",
+        "large": "https://images.scrydex.com/pokemon/cel25c-145_A/large"
+      }
+    }
+  ],
+  "packable": false
+}

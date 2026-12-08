@@ -39,6 +39,13 @@
   --color-r-shiny-ultra: #a8f0ff;
   --color-r-ace: #ff7f9e;
   --color-r-bw: #e8e8ff;
+  --color-r-v: #6fb1ff;
+  --color-r-vmax: #ff5fa2;
+  --color-r-vstar: #ffd166;
+  --color-r-rainbow: #ff9cf0;
+  --color-r-radiant: #ffb86b;
+  --color-r-amazing: #6bffb0;
+  --color-r-tg: #9ad1ff;
 
   --shadow-card: 0 10px 30px -12px rgb(0 0 0 / 0.7);
 }

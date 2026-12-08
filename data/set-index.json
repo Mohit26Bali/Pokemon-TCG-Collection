@@ -227,6 +227,25 @@
   "packable": false
  },
  {
+  "id": "swsh12pt5",
+  "name": "Crown Zenith",
+  "series": "Sword & Shield",
+  "total": 160,
+  "release_date": "2023/01/20",
+  "logo": "https://images.scrydex.com/pokemon/swsh12pt5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh12pt5-symbol/symbol"
+ },
+ {
+  "id": "swsh12pt5gg",
+  "name": "Crown Zenith Galarian Gallery",
+  "series": "Sword & Shield",
+  "total": 70,
+  "release_date": "2023/01/20",
+  "logo": "https://images.scrydex.com/pokemon/swsh12pt5gg-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh12pt5gg-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "svp",
   "name": "Scarlet & Violet Black Star Promos",
   "series": "Scarlet & Violet",
@@ -234,6 +253,220 @@
   "release_date": "2023/01/01",
   "logo": "https://images.scrydex.com/pokemon/svp-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/svp-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "swsh12",
+  "name": "Silver Tempest",
+  "series": "Sword & Shield",
+  "total": 215,
+  "release_date": "2022/11/11",
+  "logo": "https://images.scrydex.com/pokemon/swsh12-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh12-symbol/symbol"
+ },
+ {
+  "id": "swsh12tg",
+  "name": "Silver Tempest Trainer Gallery",
+  "series": "Sword & Shield",
+  "total": 30,
+  "release_date": "2022/11/11",
+  "logo": "https://images.scrydex.com/pokemon/swsh12tg-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh12tg-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "swsh11",
+  "name": "Lost Origin",
+  "series": "Sword & Shield",
+  "total": 217,
+  "release_date": "2022/09/09",
+  "logo": "https://images.scrydex.com/pokemon/swsh11-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh11-symbol/symbol"
+ },
+ {
+  "id": "swsh11tg",
+  "name": "Lost Origin Trainer Gallery",
+  "series": "Sword & Shield",
+  "total": 30,
+  "release_date": "2022/09/09",
+  "logo": "https://images.scrydex.com/pokemon/swsh11tg-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh11tg-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "pgo",
+  "name": "Pokémon GO",
+  "series": "Sword & Shield",
+  "total": 88,
+  "release_date": "2022/07/01",
+  "logo": "https://images.scrydex.com/pokemon/pgo-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pgo-symbol/symbol"
+ },
+ {
+  "id": "swsh10",
+  "name": "Astral Radiance",
+  "series": "Sword & Shield",
+  "total": 216,
+  "release_date": "2022/05/27",
+  "logo": "https://images.scrydex.com/pokemon/swsh10-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh10-symbol/symbol"
+ },
+ {
+  "id": "swsh10tg",
+  "name": "Astral Radiance Trainer Gallery",
+  "series": "Sword & Shield",
+  "total": 30,
+  "release_date": "2022/05/27",
+  "logo": "https://images.scrydex.com/pokemon/swsh10tg-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh10tg-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "swsh9",
+  "name": "Brilliant Stars",
+  "series": "Sword & Shield",
+  "total": 186,
+  "release_date": "2022/02/25",
+  "logo": "https://images.scrydex.com/pokemon/swsh9-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh9-symbol/symbol"
+ },
+ {
+  "id": "swsh9tg",
+  "name": "Brilliant Stars Trainer Gallery",
+  "series": "Sword & Shield",
+  "total": 30,
+  "release_date": "2022/02/25",
+  "logo": "https://images.scrydex.com/pokemon/swsh9tg-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh9tg-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "swsh8",
+  "name": "Fusion Strike",
+  "series": "Sword & Shield",
+  "total": 284,
+  "release_date": "2021/11/12",
+  "logo": "https://images.scrydex.com/pokemon/swsh8-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh8-symbol/symbol"
+ },
+ {
+  "id": "cel25",
+  "name": "Celebrations",
+  "series": "Sword & Shield",
+  "total": 25,
+  "release_date": "2021/10/08",
+  "logo": "https://images.scrydex.com/pokemon/cel25-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/cel25-symbol/symbol"
+ },
+ {
+  "id": "cel25c",
+  "name": "Celebrations: Classic Collection",
+  "series": "Sword & Shield",
+  "total": 25,
+  "release_date": "2021/10/08",
+  "logo": "https://images.scrydex.com/pokemon/cel25c-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/cel25c-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "swsh7",
+  "name": "Evolving Skies",
+  "series": "Sword & Shield",
+  "total": 237,
+  "release_date": "2021/08/27",
+  "logo": "https://images.scrydex.com/pokemon/swsh7-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh7-symbol/symbol"
+ },
+ {
+  "id": "swsh6",
+  "name": "Chilling Reign",
+  "series": "Sword & Shield",
+  "total": 233,
+  "release_date": "2021/06/18",
+  "logo": "https://images.scrydex.com/pokemon/swsh6-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh6-symbol/symbol"
+ },
+ {
+  "id": "swsh5",
+  "name": "Battle Styles",
+  "series": "Sword & Shield",
+  "total": 183,
+  "release_date": "2021/03/19",
+  "logo": "https://images.scrydex.com/pokemon/swsh5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh5-symbol/symbol"
+ },
+ {
+  "id": "swsh45",
+  "name": "Shining Fates",
+  "series": "Sword & Shield",
+  "total": 73,
+  "release_date": "2021/02/19",
+  "logo": "https://images.scrydex.com/pokemon/swsh45-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh45-symbol/symbol"
+ },
+ {
+  "id": "swsh45sv",
+  "name": "Shining Fates Shiny Vault",
+  "series": "Sword & Shield",
+  "total": 122,
+  "release_date": "2021/02/19",
+  "logo": "https://images.scrydex.com/pokemon/swsh45sv-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh45sv-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "swsh4",
+  "name": "Vivid Voltage",
+  "series": "Sword & Shield",
+  "total": 203,
+  "release_date": "2020/11/13",
+  "logo": "https://images.scrydex.com/pokemon/swsh4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh4-symbol/symbol"
+ },
+ {
+  "id": "swsh35",
+  "name": "Champion's Path",
+  "series": "Sword & Shield",
+  "total": 80,
+  "release_date": "2020/09/25",
+  "logo": "https://images.scrydex.com/pokemon/swsh35-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh35-symbol/symbol"
+ },
+ {
+  "id": "swsh3",
+  "name": "Darkness Ablaze",
+  "series": "Sword & Shield",
+  "total": 201,
+  "release_date": "2020/08/14",
+  "logo": "https://images.scrydex.com/pokemon/swsh3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh3-symbol/symbol"
+ },
+ {
+  "id": "swsh2",
+  "name": "Rebel Clash",
+  "series": "Sword & Shield",
+  "total": 209,
+  "release_date": "2020/05/01",
+  "logo": "https://images.scrydex.com/pokemon/swsh2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh2-symbol/symbol"
+ },
+ {
+  "id": "swsh1",
+  "name": "Sword & Shield",
+  "series": "Sword & Shield",
+  "total": 216,
+  "release_date": "2020/02/07",
+  "logo": "https://images.scrydex.com/pokemon/swsh1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh1-symbol/symbol"
+ },
+ {
+  "id": "swshp",
+  "name": "SWSH Black Star Promos",
+  "series": "Sword & Shield",
+  "total": 307,
+  "release_date": "2019/11/15",
+  "logo": "https://images.scrydex.com/pokemon/swshp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swshp-symbol/symbol",
   "packable": false
  },
  {

@@ -1,0 +1,1070 @@
+{
+  "id": "pgo",
+  "name": "Pokémon GO",
+  "series": "Sword & Shield",
+  "total": 88,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2022/07/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/pgo-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pgo-symbol/symbol",
+  "cards": [
+    {
+      "id": "pgo-1",
+      "number": "1",
+      "name": "Bulbasaur",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-1/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-1/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-1/large"
+      }
+    },
+    {
+      "id": "pgo-2",
+      "number": "2",
+      "name": "Ivysaur",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-2/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-2/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-2/large"
+      }
+    },
+    {
+      "id": "pgo-3",
+      "number": "3",
+      "name": "Venusaur",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-3/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-3/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-3/large"
+      }
+    },
+    {
+      "id": "pgo-4",
+      "number": "4",
+      "name": "Radiant Venusaur",
+      "rarity": "Radiant Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-4/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-4/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-4/large"
+      }
+    },
+    {
+      "id": "pgo-5",
+      "number": "5",
+      "name": "Alolan Exeggutor V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-5/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-5/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-5/large"
+      }
+    },
+    {
+      "id": "pgo-6",
+      "number": "6",
+      "name": "Spinarak",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-6/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-6/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-6/large"
+      }
+    },
+    {
+      "id": "pgo-7",
+      "number": "7",
+      "name": "Ariados",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-7/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-7/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-7/large"
+      }
+    },
+    {
+      "id": "pgo-8",
+      "number": "8",
+      "name": "Charmander",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-8/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-8/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-8/large"
+      }
+    },
+    {
+      "id": "pgo-9",
+      "number": "9",
+      "name": "Charmeleon",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-9/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-9/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-9/large"
+      }
+    },
+    {
+      "id": "pgo-10",
+      "number": "10",
+      "name": "Charizard",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-10/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-10/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-10/large"
+      }
+    },
+    {
+      "id": "pgo-11",
+      "number": "11",
+      "name": "Radiant Charizard",
+      "rarity": "Radiant Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-11/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-11/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-11/large"
+      }
+    },
+    {
+      "id": "pgo-12",
+      "number": "12",
+      "name": "Moltres",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-12/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-12/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-12/large"
+      }
+    },
+    {
+      "id": "pgo-13",
+      "number": "13",
+      "name": "Numel",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-13/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-13/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-13/large"
+      }
+    },
+    {
+      "id": "pgo-14",
+      "number": "14",
+      "name": "Camerupt",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-14/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-14/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-14/large"
+      }
+    },
+    {
+      "id": "pgo-15",
+      "number": "15",
+      "name": "Squirtle",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-15/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-15/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-15/large"
+      }
+    },
+    {
+      "id": "pgo-16",
+      "number": "16",
+      "name": "Wartortle",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-16/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-16/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-16/large"
+      }
+    },
+    {
+      "id": "pgo-17",
+      "number": "17",
+      "name": "Blastoise",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-17/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-17/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-17/large"
+      }
+    },
+    {
+      "id": "pgo-18",
+      "number": "18",
+      "name": "Radiant Blastoise",
+      "rarity": "Radiant Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-18/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-18/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-18/large"
+      }
+    },
+    {
+      "id": "pgo-19",
+      "number": "19",
+      "name": "Slowpoke",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-19/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-19/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-19/large"
+      }
+    },
+    {
+      "id": "pgo-20",
+      "number": "20",
+      "name": "Slowbro",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-20/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-20/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-20/large"
+      }
+    },
+    {
+      "id": "pgo-21",
+      "number": "21",
+      "name": "Magikarp",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-21/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-21/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-21/large"
+      }
+    },
+    {
+      "id": "pgo-22",
+      "number": "22",
+      "name": "Gyarados",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-22/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-22/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-22/large"
+      }
+    },
+    {
+      "id": "pgo-23",
+      "number": "23",
+      "name": "Lapras",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-23/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-23/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-23/large"
+      }
+    },
+    {
+      "id": "pgo-24",
+      "number": "24",
+      "name": "Articuno",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-24/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-24/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-24/large"
+      }
+    },
+    {
+      "id": "pgo-25",
+      "number": "25",
+      "name": "Wimpod",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-25/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-25/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-25/large"
+      }
+    },
+    {
+      "id": "pgo-26",
+      "number": "26",
+      "name": "Golisopod",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-26/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-26/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-26/large"
+      }
+    },
+    {
+      "id": "pgo-27",
+      "number": "27",
+      "name": "Pikachu",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-27/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-27/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-27/large"
+      }
+    },
+    {
+      "id": "pgo-28",
+      "number": "28",
+      "name": "Pikachu",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-28/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-28/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-28/large"
+      }
+    },
+    {
+      "id": "pgo-29",
+      "number": "29",
+      "name": "Zapdos",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-29/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-29/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-29/large"
+      }
+    },
+    {
+      "id": "pgo-30",
+      "number": "30",
+      "name": "Mewtwo V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-30/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-30/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-30/large"
+      }
+    },
+    {
+      "id": "pgo-31",
+      "number": "31",
+      "name": "Mewtwo VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-31/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-31/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-31/large"
+      }
+    },
+    {
+      "id": "pgo-32",
+      "number": "32",
+      "name": "Natu",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-32/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-32/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-32/large"
+      }
+    },
+    {
+      "id": "pgo-33",
+      "number": "33",
+      "name": "Xatu",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-33/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-33/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-33/large"
+      }
+    },
+    {
+      "id": "pgo-34",
+      "number": "34",
+      "name": "Lunatone",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-34/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-34/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-34/large"
+      }
+    },
+    {
+      "id": "pgo-35",
+      "number": "35",
+      "name": "Sylveon",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-35/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-35/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-35/large"
+      }
+    },
+    {
+      "id": "pgo-36",
+      "number": "36",
+      "name": "Onix",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-36/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-36/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-36/large"
+      }
+    },
+    {
+      "id": "pgo-37",
+      "number": "37",
+      "name": "Larvitar",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-37/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-37/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-37/large"
+      }
+    },
+    {
+      "id": "pgo-38",
+      "number": "38",
+      "name": "Pupitar",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-38/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-38/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-38/large"
+      }
+    },
+    {
+      "id": "pgo-39",
+      "number": "39",
+      "name": "Solrock",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-39/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-39/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-39/large"
+      }
+    },
+    {
+      "id": "pgo-40",
+      "number": "40",
+      "name": "Conkeldurr V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-40/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-40/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-40/large"
+      }
+    },
+    {
+      "id": "pgo-41",
+      "number": "41",
+      "name": "Alolan Rattata",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-41/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-41/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-41/large"
+      }
+    },
+    {
+      "id": "pgo-42",
+      "number": "42",
+      "name": "Alolan Raticate",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-42/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-42/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-42/large"
+      }
+    },
+    {
+      "id": "pgo-43",
+      "number": "43",
+      "name": "Tyranitar",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-43/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-43/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-43/large"
+      }
+    },
+    {
+      "id": "pgo-44",
+      "number": "44",
+      "name": "Steelix",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-44/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-44/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-44/large"
+      }
+    },
+    {
+      "id": "pgo-45",
+      "number": "45",
+      "name": "Meltan",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-45/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-45/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-45/large"
+      }
+    },
+    {
+      "id": "pgo-46",
+      "number": "46",
+      "name": "Melmetal",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-46/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-46/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-46/large"
+      }
+    },
+    {
+      "id": "pgo-47",
+      "number": "47",
+      "name": "Melmetal V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-47/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-47/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-47/large"
+      }
+    },
+    {
+      "id": "pgo-48",
+      "number": "48",
+      "name": "Melmetal VMAX",
+      "rarity": "Rare Holo VMAX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-48/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-48/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-48/large"
+      }
+    },
+    {
+      "id": "pgo-49",
+      "number": "49",
+      "name": "Dragonite V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-49/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-49/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-49/large"
+      }
+    },
+    {
+      "id": "pgo-50",
+      "number": "50",
+      "name": "Dragonite VSTAR",
+      "rarity": "Rare Holo VSTAR",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-50/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-50/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-50/large"
+      }
+    },
+    {
+      "id": "pgo-51",
+      "number": "51",
+      "name": "Chansey",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-51/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-51/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-51/large"
+      }
+    },
+    {
+      "id": "pgo-52",
+      "number": "52",
+      "name": "Blissey",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-52/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-52/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-52/large"
+      }
+    },
+    {
+      "id": "pgo-53",
+      "number": "53",
+      "name": "Ditto",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-53/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-53/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-53/large"
+      }
+    },
+    {
+      "id": "pgo-54",
+      "number": "54",
+      "name": "Eevee",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-54/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-54/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-54/large"
+      }
+    },
+    {
+      "id": "pgo-55",
+      "number": "55",
+      "name": "Snorlax",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-55/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-55/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-55/large"
+      }
+    },
+    {
+      "id": "pgo-56",
+      "number": "56",
+      "name": "Aipom",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-56/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-56/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-56/large"
+      }
+    },
+    {
+      "id": "pgo-57",
+      "number": "57",
+      "name": "Ambipom",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-57/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-57/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-57/large"
+      }
+    },
+    {
+      "id": "pgo-58",
+      "number": "58",
+      "name": "Slaking V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-58/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-58/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-58/large"
+      }
+    },
+    {
+      "id": "pgo-59",
+      "number": "59",
+      "name": "Bidoof",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-59/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-59/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-59/large"
+      }
+    },
+    {
+      "id": "pgo-60",
+      "number": "60",
+      "name": "Bibarel",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-60/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-60/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-60/large"
+      }
+    },
+    {
+      "id": "pgo-61",
+      "number": "61",
+      "name": "Pidove",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-61/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-61/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-61/large"
+      }
+    },
+    {
+      "id": "pgo-62",
+      "number": "62",
+      "name": "Tranquill",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-62/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-62/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-62/large"
+      }
+    },
+    {
+      "id": "pgo-63",
+      "number": "63",
+      "name": "Unfezant",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-63/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-63/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-63/large"
+      }
+    },
+    {
+      "id": "pgo-64",
+      "number": "64",
+      "name": "Blanche",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-64/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-64/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-64/large"
+      }
+    },
+    {
+      "id": "pgo-65",
+      "number": "65",
+      "name": "Candela",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-65/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-65/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-65/large"
+      }
+    },
+    {
+      "id": "pgo-66",
+      "number": "66",
+      "name": "Egg Incubator",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-66/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-66/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-66/large"
+      }
+    },
+    {
+      "id": "pgo-67",
+      "number": "67",
+      "name": "Lure Module",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-67/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-67/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-67/large"
+      }
+    },
+    {
+      "id": "pgo-68",
+      "number": "68",
+      "name": "PokéStop",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-68/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-68/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-68/large"
+      }
+    },
+    {
+      "id": "pgo-69",
+      "number": "69",
+      "name": "Rare Candy",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-69/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-69/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-69/large"
+      }
+    },
+    {
+      "id": "pgo-70",
+      "number": "70",
+      "name": "Spark",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-70/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-70/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-70/large"
+      }
+    },
+    {
+      "id": "pgo-71",
+      "number": "71",
+      "name": "Alolan Exeggutor V",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-71/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-71/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-71/large"
+      }
+    },
+    {
+      "id": "pgo-72",
+      "number": "72",
+      "name": "Mewtwo V",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-72/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-72/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-72/large"
+      }
+    },
+    {
+      "id": "pgo-73",
+      "number": "73",
+      "name": "Conkeldurr V",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-73/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-73/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-73/large"
+      }
+    },
+    {
+      "id": "pgo-74",
+      "number": "74",
+      "name": "Conkeldurr V",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-74/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-74/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-74/large"
+      }
+    },
+    {
+      "id": "pgo-75",
+      "number": "75",
+      "name": "Melmetal V",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-75/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-75/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-75/large"
+      }
+    },
+    {
+      "id": "pgo-76",
+      "number": "76",
+      "name": "Dragonite V",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-76/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-76/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-76/large"
+      }
+    },
+    {
+      "id": "pgo-77",
+      "number": "77",
+      "name": "Slaking V",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-77/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-77/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-77/large"
+      }
+    },
+    {
+      "id": "pgo-78",
+      "number": "78",
+      "name": "Professor's Research",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-78/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-78/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-78/large"
+      }
+    },
+    {
+      "id": "pgo-79",
+      "number": "79",
+      "name": "Mewtwo VSTAR",
+      "rarity": "Rare Rainbow",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-79/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-79/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-79/large"
+      }
+    },
+    {
+      "id": "pgo-80",
+      "number": "80",
+      "name": "Melmetal VMAX",
+      "rarity": "Rare Rainbow",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-80/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-80/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-80/large"
+      }
+    },
+    {
+      "id": "pgo-81",
+      "number": "81",
+      "name": "Dragonite VSTAR",
+      "rarity": "Rare Rainbow",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-81/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-81/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-81/large"
+      }
+    },
+    {
+      "id": "pgo-82",
+      "number": "82",
+      "name": "Blanche",
+      "rarity": "Rare Rainbow",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-82/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-82/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-82/large"
+      }
+    },
+    {
+      "id": "pgo-83",
+      "number": "83",
+      "name": "Candela",
+      "rarity": "Rare Rainbow",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-83/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-83/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-83/large"
+      }
+    },
+    {
+      "id": "pgo-84",
+      "number": "84",
+      "name": "Professor's Research",
+      "rarity": "Rare Rainbow",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-84/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-84/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-84/large"
+      }
+    },
+    {
+      "id": "pgo-85",
+      "number": "85",
+      "name": "Spark",
+      "rarity": "Rare Rainbow",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-85/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-85/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-85/large"
+      }
+    },
+    {
+      "id": "pgo-86",
+      "number": "86",
+      "name": "Mewtwo VSTAR",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-86/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-86/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-86/large"
+      }
+    },
+    {
+      "id": "pgo-87",
+      "number": "87",
+      "name": "Egg Incubator",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-87/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-87/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-87/large"
+      }
+    },
+    {
+      "id": "pgo-88",
+      "number": "88",
+      "name": "Lure Module",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pgo-88/small",
+        "medium": "https://images.scrydex.com/pokemon/pgo-88/medium",
+        "large": "https://images.scrydex.com/pokemon/pgo-88/large"
+      }
+    }
+  ]
+}

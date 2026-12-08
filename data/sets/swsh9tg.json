@@ -1,0 +1,375 @@
+{
+  "id": "swsh9tg",
+  "name": "Brilliant Stars Trainer Gallery",
+  "series": "Sword & Shield",
+  "total": 30,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2022/02/25",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/swsh9tg-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/swsh9tg-symbol/symbol",
+  "cards": [
+    {
+      "id": "swsh9tg-TG01",
+      "number": "TG01",
+      "name": "Flareon",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG01/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG01/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG01/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG02",
+      "number": "TG02",
+      "name": "Vaporeon",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG02/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG02/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG02/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG03",
+      "number": "TG03",
+      "name": "Octillery",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG03/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG03/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG03/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG04",
+      "number": "TG04",
+      "name": "Jolteon",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG04/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG04/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG04/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG05",
+      "number": "TG05",
+      "name": "Zekrom",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG05/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG05/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG05/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG06",
+      "number": "TG06",
+      "name": "Dusknoir",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG06/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG06/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG06/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG07",
+      "number": "TG07",
+      "name": "Dedenne",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG07/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG07/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG07/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG08",
+      "number": "TG08",
+      "name": "Alcremie",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG08/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG08/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG08/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG09",
+      "number": "TG09",
+      "name": "Ariados",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG09/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG09/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG09/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG10",
+      "number": "TG10",
+      "name": "Houndoom",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG10/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG10/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG10/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG11",
+      "number": "TG11",
+      "name": "Eevee",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG11/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG11/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG11/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG12",
+      "number": "TG12",
+      "name": "Oranguru",
+      "rarity": "Trainer Gallery Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG12/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG12/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG12/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG13",
+      "number": "TG13",
+      "name": "Boltund V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG13/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG13/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG13/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG14",
+      "number": "TG14",
+      "name": "Sylveon V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG14/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG14/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG14/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG15",
+      "number": "TG15",
+      "name": "Sylveon VMAX",
+      "rarity": "Rare Holo VMAX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG15/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG15/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG15/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG16",
+      "number": "TG16",
+      "name": "Mimikyu V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG16/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG16/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG16/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG17",
+      "number": "TG17",
+      "name": "Mimikyu VMAX",
+      "rarity": "Rare Holo VMAX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG17/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG17/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG17/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG18",
+      "number": "TG18",
+      "name": "Single Strike Urshifu V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG18/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG18/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG18/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG19",
+      "number": "TG19",
+      "name": "Single Strike Urshifu VMAX",
+      "rarity": "Rare Holo VMAX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG19/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG19/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG19/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG20",
+      "number": "TG20",
+      "name": "Rapid Strike Urshifu V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG20/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG20/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG20/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG21",
+      "number": "TG21",
+      "name": "Rapid Strike Urshifu VMAX",
+      "rarity": "Rare Holo VMAX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG21/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG21/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG21/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG22",
+      "number": "TG22",
+      "name": "Umbreon V",
+      "rarity": "Rare Holo V",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG22/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG22/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG22/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG23",
+      "number": "TG23",
+      "name": "Umbreon VMAX",
+      "rarity": "Rare Holo VMAX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG23/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG23/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG23/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG24",
+      "number": "TG24",
+      "name": "Acerola's Premonition",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG24/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG24/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG24/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG25",
+      "number": "TG25",
+      "name": "Café Master",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG25/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG25/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG25/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG26",
+      "number": "TG26",
+      "name": "Gloria",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG26/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG26/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG26/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG27",
+      "number": "TG27",
+      "name": "Rapid Strike Style Mustard",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG27/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG27/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG27/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG28",
+      "number": "TG28",
+      "name": "Single Strike Style Mustard",
+      "rarity": "Rare Ultra",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG28/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG28/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG28/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG29",
+      "number": "TG29",
+      "name": "Single Strike Urshifu VMAX",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG29/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG29/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG29/large"
+      }
+    },
+    {
+      "id": "swsh9tg-TG30",
+      "number": "TG30",
+      "name": "Rapid Strike Urshifu VMAX",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/swsh9tg-TG30/small",
+        "medium": "https://images.scrydex.com/pokemon/swsh9tg-TG30/medium",
+        "large": "https://images.scrydex.com/pokemon/swsh9tg-TG30/large"
+      }
+    }
+  ],
+  "packable": false
+}

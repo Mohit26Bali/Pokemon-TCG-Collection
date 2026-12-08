@@ -45,6 +45,13 @@ describe.each(allSets.map((s) => [s.id] as const))('set data %s', (id) => {
 })
 
 describe.each(sets.map((s) => [s.id] as const))('packs from %s', (id) => {
+  it('can pull every rarity the set contains', async () => {
+    const set = await loadSet(id)
+    const pullable = new Set(slotsFor(set).flatMap((slot) => Object.keys(slot)))
+    const stuck = [...new Set(set.cards.map((c) => c.rarity))].filter((r) => !pullable.has(r))
+    expect(stuck).toEqual([])
+  })
+
   it('always generates a full, duplicate-free pack', async () => {
     const set = await loadSet(id)
     for (let seed = 1; seed <= 200; seed++) {

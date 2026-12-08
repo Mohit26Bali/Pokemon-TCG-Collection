@@ -84,7 +84,7 @@ for (const s of wanted) {
     const parsed = spawnSync('node', ['scripts/parse-set.mjs', s.id, s.slug], { encoding: 'utf8' })
     if (parsed.status !== 0) throw new Error((parsed.stderr || parsed.stdout).trim().split('\n').slice(0, 4).join(' | '))
     const checked = spawnSync('node', ['scripts/check-images.mjs', s.id], { encoding: 'utf8' })
-    console.log(`${checked.status === 0 ? 'OK  ' : 'WARN'} ${s.id} ${s.name}: ${parsed.stdout.split('\n')[0].replace(`${s.id}: `, '')} | ${checked.stdout.split('\n')[0]}`)
+    console.log(`${checked.status === 0 ? 'OK  ' : 'WARN'} ${s.id} ${s.name}: ${(parsed.stdout.match(/\d+ cards OK/) ?? ['?'])[0]} |${checked.stdout.split('\n')[0]}`)
     if (checked.status !== 0) failed.push(`${s.id}: images — ${checked.stdout.trim().split('\n').slice(1, 4).join('; ')}`)
   } catch (e) {
     console.log(`FAIL ${s.id} ${s.name}: ${e.message}`, process.env.DEBUG ? e.stack : '')

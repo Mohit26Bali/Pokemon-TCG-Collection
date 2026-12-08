@@ -1019,6 +1019,81 @@
   "packable": false
  },
  {
+  "id": "col1",
+  "name": "Call of Legends",
+  "series": "HeartGold & SoulSilver",
+  "total": 106,
+  "release_date": "2011/02/09",
+  "logo": "https://images.scrydex.com/pokemon/col1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/col1-symbol/symbol"
+ },
+ {
+  "id": "hgss4",
+  "name": "HS—Triumphant",
+  "series": "HeartGold & SoulSilver",
+  "total": 103,
+  "release_date": "2010/11/03",
+  "logo": "https://images.scrydex.com/pokemon/hgss4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/hgss4-symbol/symbol"
+ },
+ {
+  "id": "hgss3",
+  "name": "HS—Undaunted",
+  "series": "HeartGold & SoulSilver",
+  "total": 91,
+  "release_date": "2010/08/18",
+  "logo": "https://images.scrydex.com/pokemon/hgss3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/hgss3-symbol/symbol"
+ },
+ {
+  "id": "hgss2",
+  "name": "HS—Unleashed",
+  "series": "HeartGold & SoulSilver",
+  "total": 96,
+  "release_date": "2010/05/12",
+  "logo": "https://images.scrydex.com/pokemon/hgss2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/hgss2-symbol/symbol"
+ },
+ {
+  "id": "tk4a",
+  "name": "HGSS Trainer Kit Raichu",
+  "series": "HeartGold & SoulSilver",
+  "total": 30,
+  "release_date": "2010/05/01",
+  "logo": "https://images.scrydex.com/pokemon/tk4a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk4a-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "tk4b",
+  "name": "HGSS Trainer Kit Gyarados",
+  "series": "HeartGold & SoulSilver",
+  "total": 30,
+  "release_date": "2010/05/01",
+  "logo": "https://images.scrydex.com/pokemon/tk4b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk4b-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "hgss1",
+  "name": "HeartGold & SoulSilver",
+  "series": "HeartGold & SoulSilver",
+  "total": 124,
+  "release_date": "2010/02/10",
+  "logo": "https://images.scrydex.com/pokemon/hgss1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/hgss1-symbol/symbol"
+ },
+ {
+  "id": "hsp",
+  "name": "HGSS Black Star Promos",
+  "series": "HeartGold & SoulSilver",
+  "total": 25,
+  "release_date": "2010/02/10",
+  "logo": "https://images.scrydex.com/pokemon/hsp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/hsp-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "dp7",
   "name": "Stormfront",
   "series": "Diamond & Pearl",

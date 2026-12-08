@@ -1,0 +1,315 @@
+{
+  "id": "hsp",
+  "name": "HGSS Black Star Promos",
+  "series": "HeartGold & SoulSilver",
+  "total": 25,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2010/02/10",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/hsp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/hsp-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "hsp-HGSS01",
+      "number": "HGSS01",
+      "name": "Ho-Oh",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS01/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS01/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS01/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS02",
+      "number": "HGSS02",
+      "name": "Lugia",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS02/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS02/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS02/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS03",
+      "number": "HGSS03",
+      "name": "Pikachu",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS03/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS03/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS03/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS04",
+      "number": "HGSS04",
+      "name": "Wobbuffet",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS04/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS04/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS04/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS05",
+      "number": "HGSS05",
+      "name": "Hoothoot",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS05/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS05/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS05/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS06",
+      "number": "HGSS06",
+      "name": "Noctowl",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS06/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS06/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS06/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS07",
+      "number": "HGSS07",
+      "name": "Feraligatr",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS07/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS07/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS07/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS08",
+      "number": "HGSS08",
+      "name": "Meganium",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS08/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS08/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS08/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS09",
+      "number": "HGSS09",
+      "name": "Typhlosion",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS09/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS09/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS09/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS10",
+      "number": "HGSS10",
+      "name": "Latias",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS10/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS10/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS10/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS11",
+      "number": "HGSS11",
+      "name": "Latios",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS11/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS11/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS11/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS12",
+      "number": "HGSS12",
+      "name": "Cleffa",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS12/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS12/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS12/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS13",
+      "number": "HGSS13",
+      "name": "Smoochum",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS13/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS13/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS13/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS14",
+      "number": "HGSS14",
+      "name": "Lapras",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS14/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS14/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS14/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS15",
+      "number": "HGSS15",
+      "name": "Shuckle",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS15/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS15/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS15/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS16",
+      "number": "HGSS16",
+      "name": "Plusle",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS16/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS16/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS16/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS17",
+      "number": "HGSS17",
+      "name": "Minun",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS17/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS17/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS17/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS18",
+      "number": "HGSS18",
+      "name": "Tropical Tidal Wave",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS18/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS18/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS18/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS19",
+      "number": "HGSS19",
+      "name": "Raikou",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS19/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS19/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS19/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS20",
+      "number": "HGSS20",
+      "name": "Entei",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS20/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS20/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS20/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS21",
+      "number": "HGSS21",
+      "name": "Suicune",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS21/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS21/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS21/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS22",
+      "number": "HGSS22",
+      "name": "Porygon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS22/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS22/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS22/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS23",
+      "number": "HGSS23",
+      "name": "Porygon2",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS23/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS23/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS23/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS24",
+      "number": "HGSS24",
+      "name": "Hitmonchan",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS24/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS24/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS24/large"
+      }
+    },
+    {
+      "id": "hsp-HGSS25",
+      "number": "HGSS25",
+      "name": "Hitmonlee",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/hsp-HGSS25/small",
+        "medium": "https://images.scrydex.com/pokemon/hsp-HGSS25/medium",
+        "large": "https://images.scrydex.com/pokemon/hsp-HGSS25/large"
+      }
+    }
+  ]
+}

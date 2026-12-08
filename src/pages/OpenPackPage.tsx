@@ -1,12 +1,32 @@
-import { Link, useParams } from 'react-router-dom'
+import { useRef, useState } from 'react'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { PiArrowLeft, PiPackageFill } from 'react-icons/pi'
-import { getSet } from '../lib/sets'
+import { savePack } from '../db'
+import { getSet, type Card } from '../lib/sets'
+import { generatePack } from '../lib/packs'
+import { createRng, randomSeed } from '../lib/rng'
+import { preloadImages } from '../lib/preload'
+import { rarityStyle } from '../lib/rarity'
 import { RarityBadge } from '../components/RarityBadge'
-import { RARITY_ORDER } from '../lib/rarity'
+import { RevealCard } from '../components/RevealCard'
+import { useEffectsSetting } from '../hooks/useEffectsSetting'
+
+type Phase = 'idle' | 'loading' | 'revealing' | 'done'
 
 export function OpenPackPage() {
   const { setId } = useParams()
   const set = getSet(setId)
+  const effects = useEffectsSetting()
+  const [params] = useSearchParams()
+
+  const [phase, setPhase] = useState<Phase>('idle')
+  const [progress, setProgress] = useState(0)
+  const [pack, setPack] = useState<Card[]>([])
+  const [fresh, setFresh] = useState<Set<string>>(new Set())
+  const [index, setIndex] = useState(0)
+  const [flipped, setFlipped] = useState(false)
+  const [error, setError] = useState('')
+  const busy = useRef(false)
 
   if (!set) {
     return (
@@ -17,52 +37,128 @@ export function OpenPackPage() {
     )
   }
 
+  async function open() {
+    if (!set || busy.current) return
+    busy.current = true
+    setError('')
+    setProgress(0)
+    setPhase('loading')
+    // A fixed seed can be passed in development to reproduce a pack.
+    const seedParam = import.meta.env.DEV ? Number(params.get('seed')) : 0
+    const cards = generatePack(set, createRng(seedParam || randomSeed()))
+    try {
+      // Every card image is ready before the first flip; a card that can't load is retryable on its own.
+      await preloadImages(cards.map((c) => c.images.medium), (done, total) => setProgress(done / total))
+      setFresh(await savePack(set.id, cards.map((c) => c.id)))
+      setPack(cards)
+      setIndex(0)
+      setFlipped(false)
+      setPhase('revealing')
+    } catch {
+      setError('Something went wrong opening that pack. Please try again.')
+      setPhase('idle')
+    } finally {
+      busy.current = false
+    }
+  }
+
+  function tap() {
+    if (!flipped) return setFlipped(true)
+    if (index + 1 < pack.length) {
+      setIndex(index + 1)
+      setFlipped(false)
+    } else setPhase('done')
+  }
+
+  const current = pack[index]
+
   return (
     <>
       <Link to="/" className="mb-6 inline-flex min-h-11 items-center gap-2 text-sm text-muted hover:text-text">
         <PiArrowLeft aria-hidden /> All packs
       </Link>
-      <div className="grid gap-8 lg:grid-cols-[1fr_20rem]">
-        {/* Stage: where the pack and the card reveals will happen. */}
-        <section aria-label="Pack stage" className="panel relative grid min-h-[32rem] place-items-center overflow-hidden p-6">
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgb(245_184_61/0.10),transparent_65%)]" />
+
+      <section aria-label="Pack stage" className="panel relative grid min-h-[34rem] place-items-center overflow-hidden px-4 py-8">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgb(245_184_61/0.10),transparent_65%)]" />
+
+        {phase === 'idle' && (
           <div className="relative flex flex-col items-center gap-6 text-center">
             <div className="grid h-72 w-52 place-items-center rounded-2xl border border-line bg-raised shadow-card">
               <PiPackageFill className="text-6xl text-accent" aria-hidden />
             </div>
             <div>
               <h1 className="text-2xl font-bold">{set.name}</h1>
-              <p className="text-sm text-muted">{set.series}</p>
+              <p className="text-sm text-muted">{set.series} · 5 cards</p>
             </div>
-            <button type="button" className="btn-primary" disabled>
-              Open pack
-            </button>
-            <p className="text-xs text-muted">Pack opening comes next.</p>
+            {error && <p role="alert" className="text-sm text-r-mega">{error}</p>}
+            <button type="button" className="btn-primary" onClick={open}>Open pack</button>
           </div>
-        </section>
+        )}
 
-        <aside className="flex flex-col gap-4">
-          <div className="panel p-5">
-            <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted">This set</h2>
-            <dl className="grid grid-cols-2 gap-y-2 text-sm">
-              <dt className="text-muted">Cards</dt><dd>{set.total}</dd>
-              <dt className="text-muted">Printed</dt><dd>{set.printed_total}</dd>
-              <dt className="text-muted">Released</dt><dd>{set.release_date}</dd>
-            </dl>
+        {phase === 'loading' && (
+          <div className="relative flex w-full max-w-xs flex-col items-center gap-4 text-center" aria-live="polite">
+            <h1 className="text-xl font-bold">Opening your pack…</h1>
+            <div
+              className="h-2 w-full overflow-hidden rounded-full bg-raised"
+              role="progressbar"
+              aria-label="Loading card art"
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-valuenow={Math.round(progress * 100)}
+            >
+              <div className="h-full rounded-full bg-accent transition-[width]" style={{ width: `${progress * 100}%` }} />
+            </div>
+            <p className="text-sm text-muted">Loading card art</p>
           </div>
-          <div className="panel p-5">
-            <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted">Rarities</h2>
-            <ul className="flex flex-col gap-2">
-              {RARITY_ORDER.map((r) => (
-                <li key={r} className="flex items-center justify-between text-sm">
-                  <RarityBadge rarity={r} />
-                  <span className="text-muted">{set.cards.filter((c) => c.rarity === r).length}</span>
+        )}
+
+        {phase === 'revealing' && current && (
+          <div className="relative flex flex-col items-center gap-5">
+            <RevealCard key={current.id} card={current} revealed={flipped} effects={effects} onTap={tap} />
+            <div className="flex min-h-14 flex-col items-center gap-1 text-center" aria-live="polite">
+              {flipped ? (
+                <>
+                  <p className="text-lg font-semibold">{current.name}</p>
+                  <div className="flex items-center gap-2">
+                    <RarityBadge rarity={current.rarity} />
+                    {fresh.has(current.id) && <span className="rounded-full bg-accent px-2 py-0.5 text-xs font-bold text-accent-ink">NEW</span>}
+                  </div>
+                </>
+              ) : (
+                <p className="text-sm text-muted">Card {index + 1} of {pack.length}</p>
+              )}
+            </div>
+            <div className="flex gap-3">
+              <button type="button" className="btn-primary" onClick={tap}>
+                {!flipped ? 'Reveal' : index + 1 < pack.length ? 'Next card' : 'See summary'}
+              </button>
+              <button type="button" className="btn-quiet" onClick={() => setPhase('done')}>Skip to summary</button>
+            </div>
+          </div>
+        )}
+
+        {phase === 'done' && (
+          <div className="relative flex w-full max-w-4xl flex-col items-center gap-6">
+            <h1 className="text-2xl font-bold">Your pull</h1>
+            <ul className="grid w-full grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-5">
+              {pack.map((c) => (
+                <li key={c.id} className="flex flex-col items-center gap-2">
+                  <div className="relative aspect-[5/7] w-full overflow-hidden rounded-xl border-2 bg-raised" style={{ borderColor: rarityStyle(c.rarity).tier ? rarityStyle(c.rarity).color : 'var(--color-line)' }}>
+                    <img src={c.images.medium} alt={c.name} className="h-full w-full object-cover" />
+                    {fresh.has(c.id) && <span className="absolute right-1.5 top-1.5 rounded-full bg-accent px-2 py-0.5 text-[10px] font-bold text-accent-ink">NEW</span>}
+                  </div>
+                  <p className="max-w-full truncate text-xs">{c.name}</p>
+                  <RarityBadge rarity={c.rarity} />
                 </li>
               ))}
             </ul>
+            <div className="flex gap-3">
+              <button type="button" className="btn-primary" onClick={() => setPhase('idle')}>Open another</button>
+              <Link to="/collection" className="btn-quiet">View collection</Link>
+            </div>
           </div>
-        </aside>
-      </div>
+        )}
+      </section>
     </>
   )
 }

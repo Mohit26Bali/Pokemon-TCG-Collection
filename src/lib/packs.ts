@@ -1,0 +1,54 @@
+import type { Card, CardSet } from './sets'
+import { pickWeighted, type Rng } from './rng'
+
+/** One slot in a booster: which rarities can fill it, and how likely each is. */
+export type Slot = Readonly<Record<string, number>>
+
+/**
+ * Five-card layout used for every set for now. Nothing past the first two slots is guaranteed:
+ * a pack can be all Commons and Uncommons (about 1 in 4), and big hits are rare.
+ * Odds are a sensible approximation, not official pull rates — tune them here.
+ */
+export const PACK_SLOTS: readonly Slot[] = [
+  { Common: 1 },
+  { Common: 1 },
+  { Uncommon: 60, Common: 40 },
+  // Slot 4: usually an Uncommon, sometimes a Rare, rarely better.
+  { Common: 20, Uncommon: 55, Rare: 20, 'Double Rare': 4, 'Ultra Rare': 1 },
+  // Slot 5: the best chance of a hit, but still often a plain card.
+  {
+    Common: 15,
+    Uncommon: 20,
+    Rare: 34,
+    'Double Rare': 13,
+    'Ultra Rare': 8,
+    'Illustration Rare': 6,
+    'Special Illustration Rare': 3.5,
+    'Mega Hyper Rare': 0.5,
+  },
+]
+
+export function generatePack(set: Pick<CardSet, 'cards'>, rng: Rng, slots: readonly Slot[] = PACK_SLOTS): Card[] {
+  const byRarity = new Map<string, Card[]>()
+  for (const c of set.cards) byRarity.set(c.rarity, [...(byRarity.get(c.rarity) ?? []), c])
+  if (byRarity.size === 0) throw new Error('Set has no cards')
+
+  const pack: Card[] = []
+  const taken = new Set<string>()
+
+  for (const slot of slots) {
+    // Only rarities that still have an unused card can be drawn for this slot.
+    const options = Object.entries(slot)
+      .filter(([r]) => (byRarity.get(r) ?? []).some((c) => !taken.has(c.id)))
+      .map(([r, weight]) => ({ value: r, weight }))
+    // A set missing every rarity in the slot falls back to any unused card.
+    const pool = options.length
+      ? (byRarity.get(pickWeighted(options, rng)) ?? []).filter((c) => !taken.has(c.id))
+      : set.cards.filter((c) => !taken.has(c.id))
+    if (pool.length === 0) break
+    const card = pool[Math.floor(rng() * pool.length)]
+    taken.add(card.id)
+    pack.push(card)
+  }
+  return pack
+}

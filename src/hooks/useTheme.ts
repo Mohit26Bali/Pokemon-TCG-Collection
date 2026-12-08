@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react'
 
 export const THEMES = [
-  { id: 'yellow', label: 'Electric Yellow', swatch: '#ffcb05' },
+  { id: 'yellow', label: 'Electric Yellow', swatch: '#ffc800' },
   { id: 'red', label: 'Poké Ball Red', swatch: '#ff4545' },
   { id: 'blue', label: 'Ocean Blue', swatch: '#4d8dff' },
   { id: 'magenta', label: 'Magenta', swatch: '#e040e0' },

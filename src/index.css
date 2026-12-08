@@ -8,19 +8,19 @@
   --font-sans: 'Fredoka Variable', system-ui, sans-serif;
 
   /* Black stage with one switchable accent colour (see the themes below). */
-  --color-bg: #000000;
+  --color-bg: #050505;
   --color-surface: #0c0c11;
   --color-raised: #16161e;
   --color-line: #2b2b38;
   --color-text: #ffffff;
   --color-muted: #a8a8ba;
   /* Electric yellow is the default theme; the others override these in [data-theme] blocks below. */
-  --color-accent: #ffcb05;
+  --color-accent: #ffc800;
   --color-accent-ink: #000000;
   --color-tile: #211b06;
-  --color-glow-a: #ffcb05;
+  --color-glow-a: #ffc800;
   --color-glow-b: #2f4fd8;
-  --color-glow-c: #ff7a1a;
+  --color-glow-c: #7c3aed;
   --color-focus: #8fb4ff;
 
   /* Rarity tiers, used by badges now and reveal effects later. */
@@ -69,7 +69,7 @@
   --color-tile: #2a0b0b;
   --color-glow-a: #ff4545;
   --color-glow-b: #ff8a3d;
-  --color-glow-c: #ffcb05;
+  --color-glow-c: #ffc800;
 }
 :root[data-theme='blue'] {
   --color-accent: #4d8dff;
@@ -204,7 +204,7 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
 .hero-word { display: inline-block; animation: rise 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; animation-delay: calc(var(--i) * 110ms + 150ms); }
 .hero-fade { animation: rise 0.8s ease-out both; animation-delay: var(--d, 0.6s); }
 .gradient-text {
-  background: linear-gradient(90deg, #ff7ad9, #ffd166, #6ef3d6, #8fb4ff, #ff7ad9);
+  background: linear-gradient(90deg, #22d3ee, #8b5cf6, #22d3ee);
   background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: shine 6s linear infinite;
 }
@@ -216,13 +216,34 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
 .sparkle::before { transform: scaleY(0.2); }
 .sparkle::after { transform: scaleX(0.2); }
 
-.fan-card { position: absolute; left: 50%; top: 50%; width: var(--w, 11.5rem); aspect-ratio: 63 / 88; will-change: transform;
-  transform: translate(calc(-50% + var(--x) + var(--px, 0) * var(--depth) * 1px), calc(-50% + var(--y, 0px) + var(--py, 0) * var(--depth) * 1px)) rotate(var(--r));
-  transition: transform 0.25s ease-out; z-index: var(--z); }
-.fan-card > div { width: 100%; height: 100%; border-radius: 0.9rem; overflow: hidden; box-shadow: 0 24px 40px -14px rgb(0 0 0 / 0.9), 0 0 0 2px var(--c);
-  animation: pop-in 0.9s cubic-bezier(0.2, 0.9, 0.3, 1.1) both, bob 5.5s ease-in-out infinite;
+/* Hero card showcase. Sizes and positions are in container-width units (cqw), so the whole fan scales as one
+   piece and always stays inside its box: five cards, the middle one largest, overlapping a little. */
+.showcase { container-type: inline-size; position: relative; width: 100%; aspect-ratio: 100 / 66; }
+.fan-card { position: absolute; left: calc(50% + var(--x) * 1cqw); top: calc(50% + var(--y) * 1cqw); width: calc(var(--w) * 1cqw);
+  aspect-ratio: 63 / 88; transform: translate(-50%, -50%) rotate(var(--r)); z-index: var(--z); }
+.fan-card:hover { z-index: 20; }
+.fc-a { --w: 24; --x: -35; --y: 3.5; --r: -8deg; --z: 1; }
+.fc-b { --w: 28; --x: -20; --y: 1; --r: -4deg; --z: 2; }
+.fc-c { --w: 32; --x: 0; --y: -1.5; --r: 0deg; --z: 5; }
+.fc-d { --w: 28; --x: 20; --y: 1; --r: 4deg; --z: 3; }
+.fc-e { --w: 24; --x: 35; --y: 3.5; --r: 8deg; --z: 2; }
+@container (max-width: 480px) {
+  .fc-a { --w: 27; --x: -33; } .fc-b { --w: 32; --x: -17; } .fc-c { --w: 38; }
+  .fc-d { --w: 32; --x: 17; } .fc-e { --w: 27; --x: 33; }
+}
+.fan-float { width: 100%; height: 100%; animation: pop-in 0.9s cubic-bezier(0.2, 0.9, 0.3, 1.1) both, bob 6s ease-in-out infinite;
   animation-delay: var(--delay), calc(var(--delay) + 0.9s); }
-.fan-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fan-face { width: 100%; height: 100%; border-radius: 6%; overflow: hidden; box-shadow: 0 26px 44px -16px rgb(0 0 0 / 0.95), 0 0 0 2px var(--c); background: #111; }
+.fan-face img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* A slow holographic sweep crossing each card now and then. */
+.fan-face::after { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(115deg, transparent 40%, rgb(255 255 255 / 0.35) 50%, transparent 60%); transform: translateX(-130%);
+  animation: fan-sweep 7s ease-in-out infinite; animation-delay: calc(var(--delay) + 1.5s); }
+@keyframes fan-sweep { 0%, 70% { transform: translateX(-130%); } 100% { transform: translateX(130%); } }
+.showcase-glow { position: absolute; inset: 6% 4%; border-radius: 9999px; pointer-events: none; filter: blur(48px); opacity: 0.55;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--color-glow-a) 45%, transparent), transparent 70%),
+              radial-gradient(closest-side at 80% 70%, color-mix(in srgb, var(--color-glow-b) 55%, transparent), transparent 70%),
+              radial-gradient(closest-side at 15% 30%, color-mix(in srgb, var(--color-glow-c) 40%, transparent), transparent 70%); }
 
 .marquee { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .marquee-track { display: flex; width: max-content; gap: 3rem; animation: marquee 50s linear infinite; }
@@ -238,9 +259,13 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
 .cta-glow::after { content: ''; position: absolute; inset: -6px; border-radius: inherit; background: var(--color-accent); filter: blur(18px); opacity: 0.45; z-index: -1; animation: chip-pulse 2.6s ease-in-out infinite; --c: transparent; }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-word, .hero-fade, .fan-card > div, .orb, .sparkle, .step-icon, .rarity-chip, .gradient-text, .cta-glow::after { animation: none !important; }
+  .hero-word, .hero-fade, .fan-float, .fan-face::after, .orb, .sparkle, .step-icon, .rarity-chip, .gradient-text, .cta-glow::after { animation: none !important; }
   .sparkle { opacity: 0.6; }
   .marquee-track { animation: none; flex-wrap: wrap; justify-content: center; width: auto; }
   [data-reveal] { opacity: 1; transform: none; transition: none; }
-  .fan-card { transition: none; }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  /* Keep the rarity ring on a hovered showcase card and add a glow in its colour. */
+  .fan-face.tilt:hover { box-shadow: 0 32px 52px -16px rgb(0 0 0 / 0.95), 0 0 0 2px var(--c), 0 0 30px 2px color-mix(in srgb, var(--c) 55%, transparent); }
 }

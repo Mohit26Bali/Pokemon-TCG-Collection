@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
-import { noSidewaysScroll, openPack } from './helpers'
+import { noSidewaysScroll, openPack, settle } from './helpers'
 
 test.beforeEach(async ({ page }) => {
   await page.goto('/')
@@ -42,6 +42,90 @@ test('home page: reduced motion shows everything without animating', async ({ br
   await expect(page.locator('[data-stat=sets] [data-shown]')).toHaveText('129')
   expect(await page.locator('.hero-word').first().evaluate((e) => getComputedStyle(e).animationName)).toBe('none')
   await context.close()
+})
+
+// Measures the hero and the five-card fan. The cards float, so it samples across a full float cycle.
+async function heroMetrics(page: import('@playwright/test').Page) {
+  await settle(page)
+  const samples = []
+  for (let i = 0; i < 6; i++) {
+    samples.push(
+      await page.evaluate(() => {
+        const rect = (el: Element) => el.getBoundingClientRect()
+        const box = rect(document.querySelector('[data-testid=showcase]')!)
+        const h1 = rect(document.querySelector('h1')!)
+        const cards = [...document.querySelectorAll('.fan-card')].map((c) => rect(c.querySelector('.fan-float')!))
+        const hero = rect(document.querySelector('section[aria-labelledby=home-title]')!)
+        const over = Math.max(...cards.map((c) => Math.max(box.left - c.left, c.right - box.right, box.top - c.top, c.bottom - box.bottom)))
+        return {
+          count: cards.length,
+          widest: cards.indexOf(cards.reduce((a, b) => (b.width > a.width ? b : a))),
+          overshoot: over,
+          textRightOfCards: h1.right <= box.left + 8,
+          textAboveCards: h1.bottom <= box.top,
+          heroHeight: hero.height,
+          cardsInViewport: cards.every((c) => c.left >= 0 && c.right <= innerWidth),
+        }
+      }),
+    )
+    await page.waitForTimeout(1000)
+  }
+  return samples
+}
+
+test('home hero on desktop: text left, five fully visible cards right, centre card largest', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
+  await page.goto('/')
+  for (const m of await heroMetrics(page)) {
+    expect(m.count).toBe(5)
+    expect(m.widest).toBe(2)
+    expect(m.overshoot).toBeLessThanOrEqual(1)
+    expect(m.textRightOfCards).toBe(true)
+    expect(m.cardsInViewport).toBe(true)
+    expect(m.heroHeight).toBeGreaterThanOrEqual(600)
+    expect(m.heroHeight).toBeLessThanOrEqual(800)
+  }
+  // The button row and the fan are both above the fold.
+  const cta = await page.getByRole('link', { name: 'Open a pack' }).first().boundingBox()
+  expect(cta!.y + cta!.height).toBeLessThan(900)
+})
+
+test('home hero on a phone: text first, cards underneath, all five fully visible', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/')
+  for (const m of await heroMetrics(page)) {
+    expect(m.count).toBe(5)
+    expect(m.widest).toBe(2)
+    expect(m.overshoot).toBeLessThanOrEqual(1)
+    expect(m.textAboveCards).toBe(true)
+    expect(m.cardsInViewport).toBe(true)
+  }
+  await noSidewaysScroll(page)
+})
+
+test('hovering a showcase card tilts it in 3D and brings it to the front', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
+  await page.goto('/')
+  await settle(page)
+  const card = page.locator('.fan-card.fc-b')
+  const face = card.locator('.fan-face')
+  const resting = await face.evaluate((e) => getComputedStyle(e).transform)
+  expect(await card.evaluate((e) => getComputedStyle(e).zIndex)).toBe('2')
+
+  // Hover the visible left part of the card (its right side is under the centre card).
+  const box = (await face.boundingBox())!
+  const [hx, hy] = [box.x + box.width * 0.2, box.y + box.height * 0.25]
+  await page.mouse.move(hx - 40, hy - 40)
+  await page.mouse.move(hx, hy, { steps: 5 }) // a real mouse travels, it doesn't teleport
+  await page.waitForTimeout(600)
+  const hovered = await face.evaluate((e) => getComputedStyle(e).transform)
+  expect(hovered).toContain('matrix3d')
+  expect(hovered).not.toBe(resting)
+  expect(await card.evaluate((e) => getComputedStyle(e).zIndex)).toBe('20')
+
+  await page.mouse.move(5, 5)
+  await page.waitForTimeout(700)
+  expect(await card.evaluate((e) => getComputedStyle(e).zIndex)).toBe('2')
 })
 
 test('the Home link is in the menu and the logo returns home', async ({ page }) => {
@@ -175,7 +259,7 @@ test('a binder can hold cards from different sets', async ({ page }) => {
 test('theme picker: yellow by default, switches live, and is remembered', async ({ page }) => {
   await page.goto('/')
   const accent = () => page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--color-accent').trim())
-  expect(await accent()).toBe('#ffcb05')
+  expect(await accent()).toBe('#ffc800')
 
   await page.goto('/settings')
   await expect(page.getByLabel('Electric Yellow')).toBeChecked()
@@ -193,7 +277,7 @@ test('theme picker: yellow by default, switches live, and is remembered', async 
   await page.getByText('Magenta', { exact: true }).click()
   expect(await accent()).toBe('#e040e0')
   await page.getByText('Electric Yellow').click()
-  expect(await accent()).toBe('#ffcb05')
+  expect(await accent()).toBe('#ffc800')
 })
 
 test('the theme can be changed from the keyboard', async ({ page }) => {
@@ -205,14 +289,16 @@ test('the theme can be changed from the keyboard', async ({ page }) => {
 })
 
 test('every theme passes the contrast and accessibility scan', async ({ page }) => {
+  test.setTimeout(120_000) // 4 themes x 3 pages, each waiting for animations to settle
   for (const theme of ['yellow', 'red', 'blue', 'magenta']) {
     await page.goto('/')
     await page.evaluate((t) => localStorage.setItem('pack-vault:theme', t), theme)
     for (const path of ['/', '/packs', '/settings']) {
       await page.goto(path)
-      await page.waitForTimeout(400)
+      await settle(page)
       const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
-      expect(result.violations.map((v) => `${v.id} @ ${path} (${theme})`)).toEqual([])
+      const found = result.violations.flatMap((v) => v.nodes.map((n) => `${v.id} @ ${path} (${theme}): ${n.target.join(' ')} — ${(n.any[0]?.message ?? n.html).slice(0, 170)}`))
+      expect(found).toEqual([])
     }
   }
 })
@@ -230,10 +316,12 @@ for (const [name, size] of [['phone', { width: 390, height: 844 }], ['desktop', 
       const binderUrl = page.url()
       for (const path of ['/', '/packs', '/open/me6', '/collection', '/binders', binderUrl, '/stats', '/settings']) {
         await page.goto(path)
-        await page.waitForTimeout(500)
+        await settle(page)
         await noSidewaysScroll(page)
         const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
-        expect(result.violations.map((v) => `${v.id} @ ${path}`)).toEqual([])
+        // Report which element failed and why, so a flaky run can be diagnosed from its output.
+        const found = result.violations.flatMap((v) => v.nodes.map((n) => `${v.id} @ ${path}: ${n.target.join(' ')} — ${(n.any[0]?.message ?? n.html).slice(0, 160)}`))
+        expect(found).toEqual([])
       }
     })
 

@@ -18,7 +18,7 @@ function contrast(a: string, b: string): number {
 describe('colour themes', () => {
   it('defaults to yellow, and yellow is the base theme in the stylesheet', () => {
     expect(THEMES[0].id).toBe('yellow')
-    expect(css).toMatch(/--color-accent:\s*#ffcb05/i)
+    expect(css).toMatch(/--color-accent:\s*#ffc800/i)
   })
 
   it('defines every colour for each of the other themes', () => {

@@ -1,20 +1,21 @@
-import { Fragment, useState, type CSSProperties, type PointerEvent } from 'react'
+import { Fragment, type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { PiBooksFill, PiPackageFill, PiSquaresFourFill } from 'react-icons/pi'
 import { RARITY_ORDER, rarityStyle } from '../lib/rarity'
 import { sets } from '../lib/sets'
 import { useCountUp } from '../hooks/useCountUp'
 import { useReveal } from '../hooks/useReveal'
+import { Tilt } from '../components/Tilt'
 
 const IMG = 'https://images.scrydex.com/pokemon'
 
-/** Showcase cards for the hero: a chase card from different eras, fanned out. */
+/** Showcase cards for the hero, left to right: a chase card from different eras. The middle one is the star. */
 const FAN = [
-  { id: 'swsh7-214', rarity: 'Rare Rainbow', x: -17, y: 1.6, r: -14, z: 1, depth: 10, delay: 0.55 },
-  { id: 'base1-4', rarity: 'Rare Holo', x: -8.6, y: -0.8, r: -7, z: 2, depth: 18, delay: 0.7 },
-  { id: 'me6-141', rarity: 'Mega Hyper Rare', x: 0, y: -2.4, r: 0, z: 5, depth: 30, delay: 0.85 },
-  { id: 'me6-136', rarity: 'Special Illustration Rare', x: 8.6, y: -0.8, r: 7, z: 3, depth: 18, delay: 1 },
-  { id: 'sv3pt5-199', rarity: 'Special Illustration Rare', x: 17, y: 1.6, r: 14, z: 1, depth: 10, delay: 1.15 },
+  { key: 'a', id: 'swsh7-214', rarity: 'Rare Rainbow', delay: 0.5 },
+  { key: 'b', id: 'base1-4', rarity: 'Rare Holo', delay: 0.65 },
+  { key: 'c', id: 'me6-141', rarity: 'Mega Hyper Rare', delay: 0.8 },
+  { key: 'd', id: 'me6-136', rarity: 'Special Illustration Rare', delay: 0.95 },
+  { key: 'e', id: 'sv3pt5-199', rarity: 'Special Illustration Rare', delay: 1.1 },
 ]
 
 const SPARKLES = [
@@ -48,39 +49,23 @@ function Stat({ id, value, label }: { id: string; value: number; label: string }
 
 export function HomePage() {
   const revealRef = useReveal<HTMLDivElement>()
-  const [tilt, setTilt] = useState({ x: 0, y: 0 })
   const logos = LOGO_SETS.map((id) => sets.find((s) => s.id === id)).filter((s) => !!s)
   const totalCards = sets.reduce((n, s) => n + s.total, 0)
 
-  function move(e: PointerEvent<HTMLElement>) {
-    if (e.pointerType !== 'mouse') return
-    const r = e.currentTarget.getBoundingClientRect()
-    setTilt({ x: ((e.clientX - r.left) / r.width - 0.5) * 2, y: ((e.clientY - r.top) / r.height - 0.5) * 2 })
-  }
-
   return (
     <div ref={revealRef} className="flex flex-col gap-24 sm:gap-32">
-      {/* Hero */}
-      <section
-        aria-labelledby="home-title"
-        className="relative pb-4 pt-6 text-center"
-        onPointerMove={move}
-        onPointerLeave={() => setTilt({ x: 0, y: 0 })}
-      >
-        <div aria-hidden>
-          <span className="orb -left-24 top-10 size-80 bg-glow-a" />
-          <span className="orb right-0 top-40 size-96 bg-glow-b" style={{ animationDelay: '-5s' }} />
-          <span className="orb bottom-0 left-1/3 size-72 bg-glow-c" style={{ animationDelay: '-9s', opacity: 0.3 }} />
-          {SPARKLES.map(([x, y, d], i) => (
-            <span key={i} className="sparkle" style={{ left: x, top: y, ['--d' as string]: `${d}s` } as CSSProperties} />
-          ))}
+      {/* Hero: text on the left, the card showcase on the right (stacked on phones, text first). */}
+      <section aria-labelledby="home-title" className="relative grid items-center gap-10 pb-4 pt-6 lg:min-h-[44rem] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:gap-6">
+        <div aria-hidden className="pointer-events-none absolute inset-0">
+          <span className="orb -left-32 top-0 size-80 bg-glow-a" style={{ opacity: 0.22 }} />
+          <span className="orb -bottom-10 left-1/4 size-72 bg-glow-c" style={{ animationDelay: '-9s', opacity: 0.28 }} />
         </div>
 
-        <div className="relative mx-auto max-w-3xl">
-          <p className="hero-fade mb-4 inline-flex items-center gap-2 rounded-full border border-line bg-surface/80 px-4 py-1.5 text-sm text-muted" style={{ ['--d' as string]: '0s' } as CSSProperties}>
+        <div className="relative text-center lg:text-left">
+          <p className="hero-fade mb-5 inline-flex items-center gap-2 rounded-full border border-line bg-surface/80 px-4 py-1.5 text-sm text-muted" style={{ ['--d' as string]: '0s' } as CSSProperties}>
             <span className="inline-block size-2 rounded-full bg-accent" aria-hidden /> Pokémon TCG pack simulator
           </p>
-          <h1 id="home-title" className="text-5xl font-bold leading-[1.05] sm:text-7xl">
+          <h1 id="home-title" className="text-5xl font-bold leading-[1.05] sm:text-6xl xl:text-7xl">
             {['Rip', 'open', 'packs.'].map((w, i) => (
               <Fragment key={w}>
                 <span className="hero-word" style={{ ['--i' as string]: i } as CSSProperties}>{w}</span>{' '}
@@ -93,41 +78,29 @@ export function HomePage() {
               </Fragment>
             ))}
           </h1>
-          <p className="hero-fade mx-auto mt-6 max-w-xl text-lg text-muted sm:text-xl" style={{ ['--d' as string]: '0.9s' } as CSSProperties}>
+          <p className="hero-fade mx-auto mt-6 max-w-lg text-lg text-muted sm:text-xl lg:mx-0" style={{ ['--d' as string]: '0.9s' } as CSSProperties}>
             Open booster packs from every era, watch rare cards light up the screen, and fill your own collection. No account, no cost.
           </p>
-          <div className="hero-fade mt-8 flex flex-wrap items-center justify-center gap-4" style={{ ['--d' as string]: '1.1s' } as CSSProperties}>
+          <div className="hero-fade mt-8 flex flex-wrap items-center justify-center gap-4 lg:justify-start" style={{ ['--d' as string]: '1.1s' } as CSSProperties}>
             <Link to="/packs" className="btn-primary cta-glow min-h-12 px-8 text-lg">Open a pack</Link>
             <Link to="/collection" className="btn-quiet min-h-12 px-8 text-lg">My collection</Link>
           </div>
         </div>
 
-        {/* The fan of showcase cards follows the mouse a little (mouse only; off for reduced motion). */}
-        <div
-          aria-hidden
-          className="relative mx-auto mt-12 h-[calc(24rem*var(--k))] w-full max-w-4xl [--k:0.45] sm:[--k:0.75] lg:[--k:1]"
-          style={{ ['--px' as string]: tilt.x, ['--py' as string]: tilt.y } as CSSProperties}
-        >
+        {/* The fan has its own box and scales as one piece, so no card is ever cut off. */}
+        <div className="showcase" data-testid="showcase">
+          <div className="showcase-glow" aria-hidden />
+          <div aria-hidden>
+            {SPARKLES.map(([x, y, d], i) => (
+              <span key={i} className="sparkle" style={{ left: x, top: y, ['--d' as string]: `${d}s` } as CSSProperties} />
+            ))}
+          </div>
           {FAN.map((c) => (
-            <div
-              key={c.id}
-              className="fan-card"
-              style={
-                {
-                  ['--w' as string]: 'calc(11.5rem * var(--k))',
-                  ['--x' as string]: `calc(${c.x}rem * var(--k))`,
-                  ['--y' as string]: `calc(${c.y}rem * var(--k))`,
-                  ['--r' as string]: `${c.r}deg`,
-                  ['--r0' as string]: `${c.r * 2}deg`,
-                  ['--z' as string]: c.z,
-                  ['--depth' as string]: c.depth,
-                  ['--delay' as string]: `${c.delay}s`,
-                  ['--c' as string]: rarityStyle(c.rarity).color,
-                } as CSSProperties
-              }
-            >
-              <div>
-                <img src={`${IMG}/${c.id}/medium`} alt="" draggable={false} onError={(e) => (e.currentTarget.style.visibility = 'hidden')} />
+            <div key={c.id} className={`fan-card fc-${c.key}`} style={{ ['--delay' as string]: `${c.delay}s`, ['--c' as string]: rarityStyle(c.rarity).color } as CSSProperties}>
+              <div className="fan-float">
+                <Tilt className="fan-face" max={10}>
+                  <img src={`${IMG}/${c.id}/medium`} alt="" draggable={false} onError={(e) => (e.currentTarget.style.visibility = 'hidden')} />
+                </Tilt>
               </div>
             </div>
           ))}

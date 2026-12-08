@@ -16,3 +16,15 @@ export async function openPack(page: Page, setId: string, seed: number) {
 export async function noSidewaysScroll(page: Page) {
   expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false)
 }
+
+/**
+ * Waits until every finite animation and transition on the page has finished. Entrance animations fade
+ * text in, and a colour-contrast scan taken mid-fade measures a half-transparent colour. Endless
+ * decorative loops (floating, twinkling) are left running: they only move things, not fade text.
+ */
+export async function settle(page: Page) {
+  await page.evaluate(async () => {
+    const finite = document.getAnimations().filter((a) => a.effect?.getComputedTiming().iterations !== Infinity)
+    await Promise.all(finite.map((a) => a.finished.catch(() => undefined)))
+  })
+}

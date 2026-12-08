@@ -89,7 +89,7 @@ for (const s of wanted) {
       logo: `https://images.scrydex.com/pokemon/${s.id}-logo/logo`,
       symbol: `https://images.scrydex.com/pokemon/${s.id}-symbol/symbol`,
       // Promos, trainer kits and starter sets are not boosters. Galleries and vaults are worth a look by hand.
-      ...(/promo|trainer kit|starter set/i.test(s.name) ? { packable: false } : {}),
+      ...(/promo|trainer kit|starter set|^POP Series/i.test(s.name) ? { packable: false } : {}),
     }
     await writeFile(`data/meta/${s.id}.json`, JSON.stringify(meta, null, 2) + '\n')
     const parsed = spawnSync('node', ['scripts/parse-set.mjs', s.id, s.slug], { encoding: 'utf8' })

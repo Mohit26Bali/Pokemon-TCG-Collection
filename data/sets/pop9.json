@@ -1,0 +1,219 @@
+{
+  "id": "pop9",
+  "name": "POP Series 9",
+  "series": "POP",
+  "total": 17,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2009/03/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/pop9-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop9-symbol/symbol",
+  "cards": [
+    {
+      "id": "pop9-1",
+      "number": "1",
+      "name": "Garchomp",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-1/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-1/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-1/large"
+      }
+    },
+    {
+      "id": "pop9-2",
+      "number": "2",
+      "name": "Manaphy",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-2/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-2/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-2/large"
+      }
+    },
+    {
+      "id": "pop9-3",
+      "number": "3",
+      "name": "Raichu",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-3/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-3/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-3/large"
+      }
+    },
+    {
+      "id": "pop9-4",
+      "number": "4",
+      "name": "Regigigas",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-4/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-4/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-4/large"
+      }
+    },
+    {
+      "id": "pop9-5",
+      "number": "5",
+      "name": "Rotom",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-5/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-5/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-5/large"
+      }
+    },
+    {
+      "id": "pop9-6",
+      "number": "6",
+      "name": "Buizel",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-6/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-6/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-6/large"
+      }
+    },
+    {
+      "id": "pop9-7",
+      "number": "7",
+      "name": "Croagunk",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-7/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-7/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-7/large"
+      }
+    },
+    {
+      "id": "pop9-8",
+      "number": "8",
+      "name": "Gabite",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-8/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-8/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-8/large"
+      }
+    },
+    {
+      "id": "pop9-9",
+      "number": "9",
+      "name": "Lopunny",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-9/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-9/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-9/large"
+      }
+    },
+    {
+      "id": "pop9-10",
+      "number": "10",
+      "name": "Pachirisu",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-10/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-10/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-10/large"
+      }
+    },
+    {
+      "id": "pop9-11",
+      "number": "11",
+      "name": "Pichu",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-11/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-11/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-11/large"
+      }
+    },
+    {
+      "id": "pop9-12",
+      "number": "12",
+      "name": "Buneary",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-12/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-12/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-12/large"
+      }
+    },
+    {
+      "id": "pop9-13",
+      "number": "13",
+      "name": "Chimchar",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-13/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-13/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-13/large"
+      }
+    },
+    {
+      "id": "pop9-14",
+      "number": "14",
+      "name": "Gible",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-14/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-14/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-14/large"
+      }
+    },
+    {
+      "id": "pop9-15",
+      "number": "15",
+      "name": "Pikachu",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-15/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-15/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-15/large"
+      }
+    },
+    {
+      "id": "pop9-16",
+      "number": "16",
+      "name": "Piplup",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-16/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-16/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-16/large"
+      }
+    },
+    {
+      "id": "pop9-17",
+      "number": "17",
+      "name": "Turtwig",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop9-17/small",
+        "medium": "https://images.scrydex.com/pokemon/pop9-17/medium",
+        "large": "https://images.scrydex.com/pokemon/pop9-17/large"
+      }
+    }
+  ],
+  "packable": false
+}

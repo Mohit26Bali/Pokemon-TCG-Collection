@@ -1,0 +1,219 @@
+{
+  "id": "pop4",
+  "name": "POP Series 4",
+  "series": "POP",
+  "total": 17,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2006/08/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/pop4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop4-symbol/symbol",
+  "cards": [
+    {
+      "id": "pop4-1",
+      "number": "1",
+      "name": "Chimecho δ",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-1/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-1/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-1/large"
+      }
+    },
+    {
+      "id": "pop4-2",
+      "number": "2",
+      "name": "Deoxys δ",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-2/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-2/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-2/large"
+      }
+    },
+    {
+      "id": "pop4-3",
+      "number": "3",
+      "name": "Flygon",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-3/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-3/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-3/large"
+      }
+    },
+    {
+      "id": "pop4-4",
+      "number": "4",
+      "name": "Mew",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-4/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-4/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-4/large"
+      }
+    },
+    {
+      "id": "pop4-5",
+      "number": "5",
+      "name": "Sceptile",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-5/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-5/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-5/large"
+      }
+    },
+    {
+      "id": "pop4-6",
+      "number": "6",
+      "name": "Combusken",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-6/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-6/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-6/large"
+      }
+    },
+    {
+      "id": "pop4-7",
+      "number": "7",
+      "name": "Grovyle",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-7/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-7/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-7/large"
+      }
+    },
+    {
+      "id": "pop4-8",
+      "number": "8",
+      "name": "Heal Energy",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-8/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-8/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-8/large"
+      }
+    },
+    {
+      "id": "pop4-9",
+      "number": "9",
+      "name": "Pokémon Fan Club",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-9/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-9/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-9/large"
+      }
+    },
+    {
+      "id": "pop4-10",
+      "number": "10",
+      "name": "Scramble Energy",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-10/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-10/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-10/large"
+      }
+    },
+    {
+      "id": "pop4-11",
+      "number": "11",
+      "name": "Mudkip",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-11/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-11/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-11/large"
+      }
+    },
+    {
+      "id": "pop4-12",
+      "number": "12",
+      "name": "Pidgey",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-12/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-12/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-12/large"
+      }
+    },
+    {
+      "id": "pop4-13",
+      "number": "13",
+      "name": "Pikachu",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-13/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-13/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-13/large"
+      }
+    },
+    {
+      "id": "pop4-14",
+      "number": "14",
+      "name": "Squirtle",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-14/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-14/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-14/large"
+      }
+    },
+    {
+      "id": "pop4-15",
+      "number": "15",
+      "name": "Treecko δ",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-15/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-15/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-15/large"
+      }
+    },
+    {
+      "id": "pop4-16",
+      "number": "16",
+      "name": "Wobbuffet",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-16/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-16/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-16/large"
+      }
+    },
+    {
+      "id": "pop4-17",
+      "number": "17",
+      "name": "Deoxys ex",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop4-17/small",
+        "medium": "https://images.scrydex.com/pokemon/pop4-17/medium",
+        "large": "https://images.scrydex.com/pokemon/pop4-17/large"
+      }
+    }
+  ],
+  "packable": false
+}

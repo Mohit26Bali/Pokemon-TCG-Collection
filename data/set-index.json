@@ -1121,6 +1121,16 @@
   "symbol": "https://images.scrydex.com/pokemon/pl2-symbol/symbol"
  },
  {
+  "id": "pop9",
+  "name": "POP Series 9",
+  "series": "POP",
+  "total": 17,
+  "release_date": "2009/03/01",
+  "logo": "https://images.scrydex.com/pokemon/pop9-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop9-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "pl1",
   "name": "Platinum",
   "series": "Platinum",
@@ -1137,6 +1147,16 @@
   "release_date": "2008/11/01",
   "logo": "https://images.scrydex.com/pokemon/dp7-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/dp7-symbol/symbol"
+ },
+ {
+  "id": "pop8",
+  "name": "POP Series 8",
+  "series": "POP",
+  "total": 17,
+  "release_date": "2008/09/01",
+  "logo": "https://images.scrydex.com/pokemon/pop8-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop8-symbol/symbol",
+  "packable": false
  },
  {
   "id": "dp6",
@@ -1157,6 +1177,16 @@
   "symbol": "https://images.scrydex.com/pokemon/dp5-symbol/symbol"
  },
  {
+  "id": "pop7",
+  "name": "POP Series 7",
+  "series": "POP",
+  "total": 17,
+  "release_date": "2008/03/01",
+  "logo": "https://images.scrydex.com/pokemon/pop7-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop7-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "dp4",
   "name": "Great Encounters",
   "series": "Diamond & Pearl",
@@ -1173,6 +1203,16 @@
   "release_date": "2007/11/01",
   "logo": "https://images.scrydex.com/pokemon/dp3-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/dp3-symbol/symbol"
+ },
+ {
+  "id": "pop6",
+  "name": "POP Series 6",
+  "series": "POP",
+  "total": 17,
+  "release_date": "2007/09/01",
+  "logo": "https://images.scrydex.com/pokemon/pop6-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop6-symbol/symbol",
+  "packable": false
  },
  {
   "id": "tk3a",
@@ -1223,6 +1263,16 @@
   "packable": false
  },
  {
+  "id": "pop5",
+  "name": "POP Series 5",
+  "series": "POP",
+  "total": 17,
+  "release_date": "2007/03/01",
+  "logo": "https://images.scrydex.com/pokemon/pop5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop5-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "ex16",
   "name": "Power Keepers",
   "series": "EX",
@@ -1250,6 +1300,16 @@
   "symbol": "https://images.scrydex.com/pokemon/ex14-symbol/symbol"
  },
  {
+  "id": "pop4",
+  "name": "POP Series 4",
+  "series": "POP",
+  "total": 17,
+  "release_date": "2006/08/01",
+  "logo": "https://images.scrydex.com/pokemon/pop4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop4-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "ex13",
   "name": "Holon Phantoms",
   "series": "EX",
@@ -1257,6 +1317,16 @@
   "release_date": "2006/05/01",
   "logo": "https://images.scrydex.com/pokemon/ex13-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/ex13-symbol/symbol"
+ },
+ {
+  "id": "pop3",
+  "name": "POP Series 3",
+  "series": "POP",
+  "total": 17,
+  "release_date": "2006/04/01",
+  "logo": "https://images.scrydex.com/pokemon/pop3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop3-symbol/symbol",
+  "packable": false
  },
  {
   "id": "tk2a",
@@ -1306,6 +1376,16 @@
   "symbol": "https://images.scrydex.com/pokemon/ex10-symbol/symbol"
  },
  {
+  "id": "pop2",
+  "name": "POP Series 2",
+  "series": "POP",
+  "total": 17,
+  "release_date": "2005/08/01",
+  "logo": "https://images.scrydex.com/pokemon/pop2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop2-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "ex9",
   "name": "Emerald",
   "series": "EX",
@@ -1340,6 +1420,16 @@
   "release_date": "2004/09/01",
   "logo": "https://images.scrydex.com/pokemon/ex6-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/ex6-symbol/symbol"
+ },
+ {
+  "id": "pop1",
+  "name": "POP Series 1",
+  "series": "POP",
+  "total": 17,
+  "release_date": "2004/09/01",
+  "logo": "https://images.scrydex.com/pokemon/pop1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop1-symbol/symbol",
+  "packable": false
  },
  {
   "id": "ex5",

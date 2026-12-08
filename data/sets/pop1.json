@@ -1,0 +1,219 @@
+{
+  "id": "pop1",
+  "name": "POP Series 1",
+  "series": "POP",
+  "total": 17,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2004/09/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/pop1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop1-symbol/symbol",
+  "cards": [
+    {
+      "id": "pop1-1",
+      "number": "1",
+      "name": "Blaziken",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-1/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-1/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-1/large"
+      }
+    },
+    {
+      "id": "pop1-2",
+      "number": "2",
+      "name": "Metagross",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-2/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-2/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-2/large"
+      }
+    },
+    {
+      "id": "pop1-3",
+      "number": "3",
+      "name": "Rayquaza",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-3/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-3/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-3/large"
+      }
+    },
+    {
+      "id": "pop1-4",
+      "number": "4",
+      "name": "Sceptile",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-4/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-4/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-4/large"
+      }
+    },
+    {
+      "id": "pop1-5",
+      "number": "5",
+      "name": "Swampert",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-5/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-5/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-5/large"
+      }
+    },
+    {
+      "id": "pop1-6",
+      "number": "6",
+      "name": "Beautifly",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-6/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-6/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-6/large"
+      }
+    },
+    {
+      "id": "pop1-7",
+      "number": "7",
+      "name": "Masquerain",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-7/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-7/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-7/large"
+      }
+    },
+    {
+      "id": "pop1-8",
+      "number": "8",
+      "name": "Murkrow",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-8/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-8/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-8/large"
+      }
+    },
+    {
+      "id": "pop1-9",
+      "number": "9",
+      "name": "Pupitar",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-9/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-9/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-9/large"
+      }
+    },
+    {
+      "id": "pop1-10",
+      "number": "10",
+      "name": "Torkoal",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-10/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-10/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-10/large"
+      }
+    },
+    {
+      "id": "pop1-11",
+      "number": "11",
+      "name": "Larvitar",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-11/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-11/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-11/large"
+      }
+    },
+    {
+      "id": "pop1-12",
+      "number": "12",
+      "name": "Minun",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-12/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-12/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-12/large"
+      }
+    },
+    {
+      "id": "pop1-13",
+      "number": "13",
+      "name": "Plusle",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-13/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-13/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-13/large"
+      }
+    },
+    {
+      "id": "pop1-14",
+      "number": "14",
+      "name": "Surskit",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-14/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-14/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-14/large"
+      }
+    },
+    {
+      "id": "pop1-15",
+      "number": "15",
+      "name": "Swellow",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-15/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-15/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-15/large"
+      }
+    },
+    {
+      "id": "pop1-16",
+      "number": "16",
+      "name": "Armaldo ex",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-16/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-16/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-16/large"
+      }
+    },
+    {
+      "id": "pop1-17",
+      "number": "17",
+      "name": "Tyranitar ex",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop1-17/small",
+        "medium": "https://images.scrydex.com/pokemon/pop1-17/medium",
+        "large": "https://images.scrydex.com/pokemon/pop1-17/large"
+      }
+    }
+  ],
+  "packable": false
+}

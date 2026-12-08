@@ -1,0 +1,219 @@
+{
+  "id": "pop7",
+  "name": "POP Series 7",
+  "series": "POP",
+  "total": 17,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2008/03/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/pop7-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pop7-symbol/symbol",
+  "cards": [
+    {
+      "id": "pop7-1",
+      "number": "1",
+      "name": "Ampharos",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-1/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-1/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-1/large"
+      }
+    },
+    {
+      "id": "pop7-2",
+      "number": "2",
+      "name": "Gallade",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-2/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-2/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-2/large"
+      }
+    },
+    {
+      "id": "pop7-3",
+      "number": "3",
+      "name": "Latias",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-3/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-3/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-3/large"
+      }
+    },
+    {
+      "id": "pop7-4",
+      "number": "4",
+      "name": "Latios",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-4/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-4/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-4/large"
+      }
+    },
+    {
+      "id": "pop7-5",
+      "number": "5",
+      "name": "Mothim",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-5/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-5/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-5/large"
+      }
+    },
+    {
+      "id": "pop7-6",
+      "number": "6",
+      "name": "Delibird",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-6/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-6/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-6/large"
+      }
+    },
+    {
+      "id": "pop7-7",
+      "number": "7",
+      "name": "Flaaffy",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-7/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-7/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-7/large"
+      }
+    },
+    {
+      "id": "pop7-8",
+      "number": "8",
+      "name": "Kirlia",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-8/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-8/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-8/large"
+      }
+    },
+    {
+      "id": "pop7-9",
+      "number": "9",
+      "name": "Stantler",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-9/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-9/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-9/large"
+      }
+    },
+    {
+      "id": "pop7-10",
+      "number": "10",
+      "name": "Wormadam Sandy Cloak",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-10/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-10/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-10/large"
+      }
+    },
+    {
+      "id": "pop7-11",
+      "number": "11",
+      "name": "Burmy Plant Cloak",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-11/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-11/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-11/large"
+      }
+    },
+    {
+      "id": "pop7-12",
+      "number": "12",
+      "name": "Burmy Sandy Cloak",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-12/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-12/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-12/large"
+      }
+    },
+    {
+      "id": "pop7-13",
+      "number": "13",
+      "name": "Corsola",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-13/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-13/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-13/large"
+      }
+    },
+    {
+      "id": "pop7-14",
+      "number": "14",
+      "name": "Mareep",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-14/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-14/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-14/large"
+      }
+    },
+    {
+      "id": "pop7-15",
+      "number": "15",
+      "name": "Ralts",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-15/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-15/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-15/large"
+      }
+    },
+    {
+      "id": "pop7-16",
+      "number": "16",
+      "name": "Sentret",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-16/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-16/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-16/large"
+      }
+    },
+    {
+      "id": "pop7-17",
+      "number": "17",
+      "name": "Spinda",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pop7-17/small",
+        "medium": "https://images.scrydex.com/pokemon/pop7-17/medium",
+        "large": "https://images.scrydex.com/pokemon/pop7-17/large"
+      }
+    }
+  ],
+  "packable": false
+}

@@ -1094,6 +1094,42 @@
   "packable": false
  },
  {
+  "id": "pl4",
+  "name": "Arceus",
+  "series": "Platinum",
+  "total": 111,
+  "release_date": "2009/11/04",
+  "logo": "https://images.scrydex.com/pokemon/pl4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pl4-symbol/symbol"
+ },
+ {
+  "id": "pl3",
+  "name": "Supreme Victors",
+  "series": "Platinum",
+  "total": 153,
+  "release_date": "2009/08/19",
+  "logo": "https://images.scrydex.com/pokemon/pl3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pl3-symbol/symbol"
+ },
+ {
+  "id": "pl2",
+  "name": "Rising Rivals",
+  "series": "Platinum",
+  "total": 120,
+  "release_date": "2009/05/16",
+  "logo": "https://images.scrydex.com/pokemon/pl2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pl2-symbol/symbol"
+ },
+ {
+  "id": "pl1",
+  "name": "Platinum",
+  "series": "Platinum",
+  "total": 133,
+  "release_date": "2009/02/11",
+  "logo": "https://images.scrydex.com/pokemon/pl1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pl1-symbol/symbol"
+ },
+ {
   "id": "dp7",
   "name": "Stormfront",
   "series": "Diamond & Pearl",

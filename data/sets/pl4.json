@@ -1,0 +1,1346 @@
+{
+  "id": "pl4",
+  "name": "Arceus",
+  "series": "Platinum",
+  "total": 111,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2009/11/04",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/pl4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pl4-symbol/symbol",
+  "cards": [
+    {
+      "id": "pl4-AR1",
+      "number": "AR1",
+      "name": "Arceus",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-AR1/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-AR1/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-AR1/large"
+      }
+    },
+    {
+      "id": "pl4-1",
+      "number": "1",
+      "name": "Charizard",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-1/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-1/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-1/large"
+      }
+    },
+    {
+      "id": "pl4-2",
+      "number": "2",
+      "name": "Froslass",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-2/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-2/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-2/large"
+      }
+    },
+    {
+      "id": "pl4-AR2",
+      "number": "AR2",
+      "name": "Arceus",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-AR2/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-AR2/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-AR2/large"
+      }
+    },
+    {
+      "id": "pl4-3",
+      "number": "3",
+      "name": "Heatran",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-3/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-3/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-3/large"
+      }
+    },
+    {
+      "id": "pl4-AR3",
+      "number": "AR3",
+      "name": "Arceus",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-AR3/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-AR3/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-AR3/large"
+      }
+    },
+    {
+      "id": "pl4-4",
+      "number": "4",
+      "name": "Kabutops",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-4/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-4/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-4/large"
+      }
+    },
+    {
+      "id": "pl4-AR4",
+      "number": "AR4",
+      "name": "Arceus",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-AR4/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-AR4/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-AR4/large"
+      }
+    },
+    {
+      "id": "pl4-5",
+      "number": "5",
+      "name": "Luxray",
+      "rarity": "Rare Holo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-5/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-5/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-5/large"
+      }
+    },
+    {
+      "id": "pl4-AR5",
+      "number": "AR5",
+      "name": "Arceus",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-AR5/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-AR5/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-AR5/large"
+      }
+    },
+    {
+      "id": "pl4-6",
+      "number": "6",
+      "name": "Mothim",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-6/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-6/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-6/large"
+      }
+    },
+    {
+      "id": "pl4-AR6",
+      "number": "AR6",
+      "name": "Arceus",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-AR6/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-AR6/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-AR6/large"
+      }
+    },
+    {
+      "id": "pl4-7",
+      "number": "7",
+      "name": "Probopass",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-7/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-7/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-7/large"
+      }
+    },
+    {
+      "id": "pl4-AR7",
+      "number": "AR7",
+      "name": "Arceus",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-AR7/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-AR7/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-AR7/large"
+      }
+    },
+    {
+      "id": "pl4-8",
+      "number": "8",
+      "name": "Salamence",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-8/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-8/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-8/large"
+      }
+    },
+    {
+      "id": "pl4-AR8",
+      "number": "AR8",
+      "name": "Arceus",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-AR8/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-AR8/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-AR8/large"
+      }
+    },
+    {
+      "id": "pl4-AR9",
+      "number": "AR9",
+      "name": "Arceus",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-AR9/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-AR9/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-AR9/large"
+      }
+    },
+    {
+      "id": "pl4-9",
+      "number": "9",
+      "name": "Swalot",
+      "rarity": "Rare Holo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-9/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-9/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-9/large"
+      }
+    },
+    {
+      "id": "pl4-10",
+      "number": "10",
+      "name": "Tangrowth",
+      "rarity": "Rare Holo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-10/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-10/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-10/large"
+      }
+    },
+    {
+      "id": "pl4-SH10",
+      "number": "SH10",
+      "name": "Bagon",
+      "rarity": "Rare",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-SH10/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-SH10/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-SH10/large"
+      }
+    },
+    {
+      "id": "pl4-11",
+      "number": "11",
+      "name": "Toxicroak",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-11/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-11/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-11/large"
+      }
+    },
+    {
+      "id": "pl4-SH11",
+      "number": "SH11",
+      "name": "Ponyta",
+      "rarity": "Rare",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-SH11/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-SH11/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-SH11/large"
+      }
+    },
+    {
+      "id": "pl4-12",
+      "number": "12",
+      "name": "Zapdos G",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-12/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-12/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-12/large"
+      }
+    },
+    {
+      "id": "pl4-SH12",
+      "number": "SH12",
+      "name": "Shinx",
+      "rarity": "Rare",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-SH12/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-SH12/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-SH12/large"
+      }
+    },
+    {
+      "id": "pl4-13",
+      "number": "13",
+      "name": "Aerodactyl",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-13/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-13/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-13/large"
+      }
+    },
+    {
+      "id": "pl4-14",
+      "number": "14",
+      "name": "Bronzong",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-14/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-14/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-14/large"
+      }
+    },
+    {
+      "id": "pl4-15",
+      "number": "15",
+      "name": "Cherrim",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-15/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-15/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-15/large"
+      }
+    },
+    {
+      "id": "pl4-16",
+      "number": "16",
+      "name": "Gengar",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-16/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-16/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-16/large"
+      }
+    },
+    {
+      "id": "pl4-17",
+      "number": "17",
+      "name": "Gengar",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-17/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-17/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-17/large"
+      }
+    },
+    {
+      "id": "pl4-18",
+      "number": "18",
+      "name": "Glalie",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-18/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-18/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-18/large"
+      }
+    },
+    {
+      "id": "pl4-19",
+      "number": "19",
+      "name": "Golem",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-19/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-19/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-19/large"
+      }
+    },
+    {
+      "id": "pl4-20",
+      "number": "20",
+      "name": "Hariyama",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-20/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-20/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-20/large"
+      }
+    },
+    {
+      "id": "pl4-21",
+      "number": "21",
+      "name": "Lopunny",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-21/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-21/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-21/large"
+      }
+    },
+    {
+      "id": "pl4-22",
+      "number": "22",
+      "name": "Manectric",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-22/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-22/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-22/large"
+      }
+    },
+    {
+      "id": "pl4-23",
+      "number": "23",
+      "name": "Omastar",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-23/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-23/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-23/large"
+      }
+    },
+    {
+      "id": "pl4-24",
+      "number": "24",
+      "name": "Pelipper",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-24/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-24/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-24/large"
+      }
+    },
+    {
+      "id": "pl4-25",
+      "number": "25",
+      "name": "Pichu",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-25/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-25/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-25/large"
+      }
+    },
+    {
+      "id": "pl4-26",
+      "number": "26",
+      "name": "Porygon-Z G",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-26/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-26/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-26/large"
+      }
+    },
+    {
+      "id": "pl4-27",
+      "number": "27",
+      "name": "Raichu",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-27/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-27/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-27/large"
+      }
+    },
+    {
+      "id": "pl4-28",
+      "number": "28",
+      "name": "Rapidash",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-28/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-28/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-28/large"
+      }
+    },
+    {
+      "id": "pl4-29",
+      "number": "29",
+      "name": "Raticate",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-29/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-29/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-29/large"
+      }
+    },
+    {
+      "id": "pl4-30",
+      "number": "30",
+      "name": "Sceptile",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-30/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-30/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-30/large"
+      }
+    },
+    {
+      "id": "pl4-31",
+      "number": "31",
+      "name": "Sceptile",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-31/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-31/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-31/large"
+      }
+    },
+    {
+      "id": "pl4-32",
+      "number": "32",
+      "name": "Spiritomb",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-32/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-32/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-32/large"
+      }
+    },
+    {
+      "id": "pl4-33",
+      "number": "33",
+      "name": "Bronzong",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-33/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-33/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-33/large"
+      }
+    },
+    {
+      "id": "pl4-34",
+      "number": "34",
+      "name": "Bronzor",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-34/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-34/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-34/large"
+      }
+    },
+    {
+      "id": "pl4-35",
+      "number": "35",
+      "name": "Charmeleon",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-35/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-35/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-35/large"
+      }
+    },
+    {
+      "id": "pl4-36",
+      "number": "36",
+      "name": "Gastly",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-36/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-36/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-36/large"
+      }
+    },
+    {
+      "id": "pl4-37",
+      "number": "37",
+      "name": "Graveler",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-37/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-37/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-37/large"
+      }
+    },
+    {
+      "id": "pl4-38",
+      "number": "38",
+      "name": "Grovyle",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-38/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-38/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-38/large"
+      }
+    },
+    {
+      "id": "pl4-39",
+      "number": "39",
+      "name": "Grovyle",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-39/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-39/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-39/large"
+      }
+    },
+    {
+      "id": "pl4-40",
+      "number": "40",
+      "name": "Gulpin",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-40/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-40/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-40/large"
+      }
+    },
+    {
+      "id": "pl4-41",
+      "number": "41",
+      "name": "Haunter",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-41/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-41/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-41/large"
+      }
+    },
+    {
+      "id": "pl4-42",
+      "number": "42",
+      "name": "Haunter",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-42/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-42/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-42/large"
+      }
+    },
+    {
+      "id": "pl4-43",
+      "number": "43",
+      "name": "Luxio",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-43/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-43/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-43/large"
+      }
+    },
+    {
+      "id": "pl4-44",
+      "number": "44",
+      "name": "Manectric",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-44/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-44/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-44/large"
+      }
+    },
+    {
+      "id": "pl4-45",
+      "number": "45",
+      "name": "Pelipper",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-45/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-45/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-45/large"
+      }
+    },
+    {
+      "id": "pl4-46",
+      "number": "46",
+      "name": "Ponyta",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-46/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-46/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-46/large"
+      }
+    },
+    {
+      "id": "pl4-47",
+      "number": "47",
+      "name": "Rapidash",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-47/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-47/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-47/large"
+      }
+    },
+    {
+      "id": "pl4-48",
+      "number": "48",
+      "name": "Shelgon",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-48/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-48/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-48/large"
+      }
+    },
+    {
+      "id": "pl4-49",
+      "number": "49",
+      "name": "Wormadam Plant Cloak",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-49/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-49/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-49/large"
+      }
+    },
+    {
+      "id": "pl4-50",
+      "number": "50",
+      "name": "Wormadam Sandy Cloak",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-50/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-50/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-50/large"
+      }
+    },
+    {
+      "id": "pl4-51",
+      "number": "51",
+      "name": "Wormadam Trash Cloak",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-51/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-51/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-51/large"
+      }
+    },
+    {
+      "id": "pl4-52",
+      "number": "52",
+      "name": "Bagon",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-52/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-52/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-52/large"
+      }
+    },
+    {
+      "id": "pl4-53",
+      "number": "53",
+      "name": "Beedrill G",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-53/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-53/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-53/large"
+      }
+    },
+    {
+      "id": "pl4-54",
+      "number": "54",
+      "name": "Bronzor",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-54/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-54/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-54/large"
+      }
+    },
+    {
+      "id": "pl4-55",
+      "number": "55",
+      "name": "Buneary",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-55/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-55/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-55/large"
+      }
+    },
+    {
+      "id": "pl4-56",
+      "number": "56",
+      "name": "Burmy Plant Cloak",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-56/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-56/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-56/large"
+      }
+    },
+    {
+      "id": "pl4-57",
+      "number": "57",
+      "name": "Burmy Sandy Cloak",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-57/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-57/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-57/large"
+      }
+    },
+    {
+      "id": "pl4-58",
+      "number": "58",
+      "name": "Burmy Trash Cloak",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-58/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-58/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-58/large"
+      }
+    },
+    {
+      "id": "pl4-59",
+      "number": "59",
+      "name": "Charmander",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-59/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-59/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-59/large"
+      }
+    },
+    {
+      "id": "pl4-60",
+      "number": "60",
+      "name": "Cherubi",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-60/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-60/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-60/large"
+      }
+    },
+    {
+      "id": "pl4-61",
+      "number": "61",
+      "name": "Croagunk",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-61/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-61/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-61/large"
+      }
+    },
+    {
+      "id": "pl4-62",
+      "number": "62",
+      "name": "Electrike",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-62/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-62/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-62/large"
+      }
+    },
+    {
+      "id": "pl4-63",
+      "number": "63",
+      "name": "Electrike",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-63/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-63/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-63/large"
+      }
+    },
+    {
+      "id": "pl4-64",
+      "number": "64",
+      "name": "Gastly",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-64/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-64/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-64/large"
+      }
+    },
+    {
+      "id": "pl4-65",
+      "number": "65",
+      "name": "Geodude",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-65/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-65/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-65/large"
+      }
+    },
+    {
+      "id": "pl4-66",
+      "number": "66",
+      "name": "Gulpin",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-66/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-66/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-66/large"
+      }
+    },
+    {
+      "id": "pl4-67",
+      "number": "67",
+      "name": "Kabuto",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-67/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-67/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-67/large"
+      }
+    },
+    {
+      "id": "pl4-68",
+      "number": "68",
+      "name": "Makuhita",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-68/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-68/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-68/large"
+      }
+    },
+    {
+      "id": "pl4-69",
+      "number": "69",
+      "name": "Nosepass",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-69/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-69/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-69/large"
+      }
+    },
+    {
+      "id": "pl4-70",
+      "number": "70",
+      "name": "Omanyte",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-70/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-70/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-70/large"
+      }
+    },
+    {
+      "id": "pl4-71",
+      "number": "71",
+      "name": "Pikachu",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-71/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-71/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-71/large"
+      }
+    },
+    {
+      "id": "pl4-72",
+      "number": "72",
+      "name": "Ponyta",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-72/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-72/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-72/large"
+      }
+    },
+    {
+      "id": "pl4-73",
+      "number": "73",
+      "name": "Rattata",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-73/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-73/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-73/large"
+      }
+    },
+    {
+      "id": "pl4-74",
+      "number": "74",
+      "name": "Shinx",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-74/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-74/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-74/large"
+      }
+    },
+    {
+      "id": "pl4-75",
+      "number": "75",
+      "name": "Snorunt",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-75/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-75/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-75/large"
+      }
+    },
+    {
+      "id": "pl4-76",
+      "number": "76",
+      "name": "Tangela",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-76/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-76/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-76/large"
+      }
+    },
+    {
+      "id": "pl4-77",
+      "number": "77",
+      "name": "Tangela",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-77/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-77/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-77/large"
+      }
+    },
+    {
+      "id": "pl4-78",
+      "number": "78",
+      "name": "Treecko",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-78/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-78/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-78/large"
+      }
+    },
+    {
+      "id": "pl4-79",
+      "number": "79",
+      "name": "Treecko",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-79/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-79/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-79/large"
+      }
+    },
+    {
+      "id": "pl4-80",
+      "number": "80",
+      "name": "Wingull",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-80/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-80/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-80/large"
+      }
+    },
+    {
+      "id": "pl4-81",
+      "number": "81",
+      "name": "Wingull",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-81/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-81/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-81/large"
+      }
+    },
+    {
+      "id": "pl4-82",
+      "number": "82",
+      "name": "Beginning Door",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-82/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-82/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-82/large"
+      }
+    },
+    {
+      "id": "pl4-83",
+      "number": "83",
+      "name": "Bench Shield",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-83/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-83/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-83/large"
+      }
+    },
+    {
+      "id": "pl4-84",
+      "number": "84",
+      "name": "Buffer Piece",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-84/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-84/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-84/large"
+      }
+    },
+    {
+      "id": "pl4-85",
+      "number": "85",
+      "name": "Department Store Girl",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-85/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-85/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-85/large"
+      }
+    },
+    {
+      "id": "pl4-86",
+      "number": "86",
+      "name": "Energy Restore",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-86/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-86/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-86/large"
+      }
+    },
+    {
+      "id": "pl4-87",
+      "number": "87",
+      "name": "Expert Belt",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-87/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-87/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-87/large"
+      }
+    },
+    {
+      "id": "pl4-88",
+      "number": "88",
+      "name": "Lucky Egg",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-88/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-88/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-88/large"
+      }
+    },
+    {
+      "id": "pl4-89",
+      "number": "89",
+      "name": "Old Amber",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-89/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-89/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-89/large"
+      }
+    },
+    {
+      "id": "pl4-90",
+      "number": "90",
+      "name": "Professor Oak's Visit",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-90/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-90/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-90/large"
+      }
+    },
+    {
+      "id": "pl4-91",
+      "number": "91",
+      "name": "Ultimate Zone",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-91/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-91/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-91/large"
+      }
+    },
+    {
+      "id": "pl4-92",
+      "number": "92",
+      "name": "Dome Fossil",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-92/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-92/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-92/large"
+      }
+    },
+    {
+      "id": "pl4-93",
+      "number": "93",
+      "name": "Helix Fossil",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-93/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-93/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-93/large"
+      }
+    },
+    {
+      "id": "pl4-94",
+      "number": "94",
+      "name": "Arceus LV.X",
+      "rarity": "Rare Holo LV.X",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-94/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-94/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-94/large"
+      }
+    },
+    {
+      "id": "pl4-95",
+      "number": "95",
+      "name": "Arceus LV.X",
+      "rarity": "Rare Holo LV.X",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-95/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-95/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-95/large"
+      }
+    },
+    {
+      "id": "pl4-96",
+      "number": "96",
+      "name": "Arceus LV.X",
+      "rarity": "Rare Holo LV.X",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-96/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-96/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-96/large"
+      }
+    },
+    {
+      "id": "pl4-97",
+      "number": "97",
+      "name": "Gengar LV.X",
+      "rarity": "Rare Holo LV.X",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-97/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-97/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-97/large"
+      }
+    },
+    {
+      "id": "pl4-98",
+      "number": "98",
+      "name": "Salamence LV.X",
+      "rarity": "Rare Holo LV.X",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-98/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-98/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-98/large"
+      }
+    },
+    {
+      "id": "pl4-99",
+      "number": "99",
+      "name": "Tangrowth LV.X",
+      "rarity": "Rare Holo LV.X",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/pl4-99/small",
+        "medium": "https://images.scrydex.com/pokemon/pl4-99/medium",
+        "large": "https://images.scrydex.com/pokemon/pl4-99/large"
+      }
+    }
+  ]
+}

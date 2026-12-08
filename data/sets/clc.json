@@ -1,0 +1,423 @@
+{
+  "id": "clc",
+  "name": "Pokémon TCG Classic - Charizard",
+  "series": "Other",
+  "total": 34,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2023/11/16",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/clc-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/clc-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "clc-1",
+      "number": "1",
+      "name": "Charmander",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-1/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-1/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-1/large"
+      }
+    },
+    {
+      "id": "clc-2",
+      "number": "2",
+      "name": "Charmeleon",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-2/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-2/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-2/large"
+      }
+    },
+    {
+      "id": "clc-3",
+      "number": "3",
+      "name": "Charizard",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-3/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-3/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-3/large"
+      }
+    },
+    {
+      "id": "clc-4",
+      "number": "4",
+      "name": "Ponyta",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-4/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-4/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-4/large"
+      }
+    },
+    {
+      "id": "clc-5",
+      "number": "5",
+      "name": "Rapidash",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-5/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-5/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-5/large"
+      }
+    },
+    {
+      "id": "clc-6",
+      "number": "6",
+      "name": "Magmar",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-6/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-6/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-6/large"
+      }
+    },
+    {
+      "id": "clc-7",
+      "number": "7",
+      "name": "Ho-Oh ex",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-7/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-7/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-7/large"
+      }
+    },
+    {
+      "id": "clc-8",
+      "number": "8",
+      "name": "Pikachu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-8/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-8/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-8/large"
+      }
+    },
+    {
+      "id": "clc-9",
+      "number": "9",
+      "name": "Raichu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-9/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-9/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-9/large"
+      }
+    },
+    {
+      "id": "clc-10",
+      "number": "10",
+      "name": "Voltorb",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-10/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-10/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-10/large"
+      }
+    },
+    {
+      "id": "clc-11",
+      "number": "11",
+      "name": "Electrode",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-11/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-11/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-11/large"
+      }
+    },
+    {
+      "id": "clc-12",
+      "number": "12",
+      "name": "Zapdos",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-12/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-12/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-12/large"
+      }
+    },
+    {
+      "id": "clc-13",
+      "number": "13",
+      "name": "Clefairy",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-13/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-13/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-13/large"
+      }
+    },
+    {
+      "id": "clc-14",
+      "number": "14",
+      "name": "Clefable",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-14/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-14/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-14/large"
+      }
+    },
+    {
+      "id": "clc-15",
+      "number": "15",
+      "name": "Dunsparce",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-15/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-15/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-15/large"
+      }
+    },
+    {
+      "id": "clc-16",
+      "number": "16",
+      "name": "Stantler",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-16/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-16/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-16/large"
+      }
+    },
+    {
+      "id": "clc-17",
+      "number": "17",
+      "name": "Miltank",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-17/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-17/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-17/large"
+      }
+    },
+    {
+      "id": "clc-18",
+      "number": "18",
+      "name": "Bill",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-18/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-18/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-18/large"
+      }
+    },
+    {
+      "id": "clc-19",
+      "number": "19",
+      "name": "Boss's Orders",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-19/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-19/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-19/large"
+      }
+    },
+    {
+      "id": "clc-20",
+      "number": "20",
+      "name": "Computer Search",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-20/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-20/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-20/large"
+      }
+    },
+    {
+      "id": "clc-21",
+      "number": "21",
+      "name": "Poké Ball",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-21/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-21/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-21/large"
+      }
+    },
+    {
+      "id": "clc-22",
+      "number": "22",
+      "name": "Pokémon Fan Club",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-22/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-22/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-22/large"
+      }
+    },
+    {
+      "id": "clc-23",
+      "number": "23",
+      "name": "Professor Oak",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-23/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-23/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-23/large"
+      }
+    },
+    {
+      "id": "clc-24",
+      "number": "24",
+      "name": "Rare Candy",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-24/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-24/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-24/large"
+      }
+    },
+    {
+      "id": "clc-25",
+      "number": "25",
+      "name": "Rocket's Admin",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-25/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-25/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-25/large"
+      }
+    },
+    {
+      "id": "clc-26",
+      "number": "26",
+      "name": "Scorching Charcoal",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-26/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-26/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-26/large"
+      }
+    },
+    {
+      "id": "clc-27",
+      "number": "27",
+      "name": "Super Rod",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-27/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-27/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-27/large"
+      }
+    },
+    {
+      "id": "clc-28",
+      "number": "28",
+      "name": "Super Scoop Up",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-28/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-28/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-28/large"
+      }
+    },
+    {
+      "id": "clc-29",
+      "number": "29",
+      "name": "Switch",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-29/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-29/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-29/large"
+      }
+    },
+    {
+      "id": "clc-30",
+      "number": "30",
+      "name": "Ultra Ball",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-30/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-30/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-30/large"
+      }
+    },
+    {
+      "id": "clc-31",
+      "number": "31",
+      "name": "VS Seeker",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-31/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-31/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-31/large"
+      }
+    },
+    {
+      "id": "clc-32",
+      "number": "32",
+      "name": "Double Colorless Energy",
+      "rarity": "Energy",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-32/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-32/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-32/large"
+      }
+    },
+    {
+      "id": "clc-33",
+      "number": "33",
+      "name": "Basic Fire Energy",
+      "rarity": "Energy",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-33/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-33/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-33/large"
+      }
+    },
+    {
+      "id": "clc-34",
+      "number": "34",
+      "name": "Basic Lightning Energy",
+      "rarity": "Energy",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clc-34/small",
+        "medium": "https://images.scrydex.com/pokemon/clc-34/medium",
+        "large": "https://images.scrydex.com/pokemon/clc-34/large"
+      }
+    }
+  ]
+}

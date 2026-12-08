@@ -1,0 +1,651 @@
+{
+  "id": "basep",
+  "name": "Wizards Black Star Promos",
+  "series": "Base",
+  "total": 53,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "1999/07/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/basep-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/basep-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "basep-1",
+      "number": "1",
+      "name": "Pikachu",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-1/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-1/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-1/large"
+      }
+    },
+    {
+      "id": "basep-2",
+      "number": "2",
+      "name": "Electabuzz",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-2/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-2/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-2/large"
+      }
+    },
+    {
+      "id": "basep-3",
+      "number": "3",
+      "name": "Mewtwo",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-3/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-3/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-3/large"
+      }
+    },
+    {
+      "id": "basep-4",
+      "number": "4",
+      "name": "Pikachu",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-4/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-4/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-4/large"
+      }
+    },
+    {
+      "id": "basep-5",
+      "number": "5",
+      "name": "Dragonite",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-5/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-5/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-5/large"
+      }
+    },
+    {
+      "id": "basep-6",
+      "number": "6",
+      "name": "Arcanine",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-6/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-6/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-6/large"
+      }
+    },
+    {
+      "id": "basep-7",
+      "number": "7",
+      "name": "Jigglypuff",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-7/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-7/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-7/large"
+      }
+    },
+    {
+      "id": "basep-8",
+      "number": "8",
+      "name": "Mew",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-8/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-8/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-8/large"
+      }
+    },
+    {
+      "id": "basep-9",
+      "number": "9",
+      "name": "Mew",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-9/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-9/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-9/large"
+      }
+    },
+    {
+      "id": "basep-10",
+      "number": "10",
+      "name": "Meowth",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-10/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-10/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-10/large"
+      }
+    },
+    {
+      "id": "basep-11",
+      "number": "11",
+      "name": "Eevee",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-11/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-11/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-11/large"
+      }
+    },
+    {
+      "id": "basep-12",
+      "number": "12",
+      "name": "Mewtwo",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-12/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-12/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-12/large"
+      }
+    },
+    {
+      "id": "basep-13",
+      "number": "13",
+      "name": "Venusaur",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-13/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-13/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-13/large"
+      }
+    },
+    {
+      "id": "basep-14",
+      "number": "14",
+      "name": "Mewtwo",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-14/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-14/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-14/large"
+      }
+    },
+    {
+      "id": "basep-15",
+      "number": "15",
+      "name": "Cool Porygon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-15/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-15/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-15/large"
+      }
+    },
+    {
+      "id": "basep-16",
+      "number": "16",
+      "name": "Computer Error",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-16/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-16/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-16/large"
+      }
+    },
+    {
+      "id": "basep-17",
+      "number": "17",
+      "name": "Dark Persian",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-17/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-17/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-17/large"
+      }
+    },
+    {
+      "id": "basep-18",
+      "number": "18",
+      "name": "Team Rocket's Meowth",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-18/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-18/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-18/large"
+      }
+    },
+    {
+      "id": "basep-19",
+      "number": "19",
+      "name": "Sabrina's Abra",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-19/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-19/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-19/large"
+      }
+    },
+    {
+      "id": "basep-20",
+      "number": "20",
+      "name": "Psyduck",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-20/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-20/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-20/large"
+      }
+    },
+    {
+      "id": "basep-21",
+      "number": "21",
+      "name": "Moltres",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-21/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-21/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-21/large"
+      }
+    },
+    {
+      "id": "basep-22",
+      "number": "22",
+      "name": "Articuno",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-22/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-22/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-22/large"
+      }
+    },
+    {
+      "id": "basep-23",
+      "number": "23",
+      "name": "Zapdos",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-23/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-23/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-23/large"
+      }
+    },
+    {
+      "id": "basep-24",
+      "number": "24",
+      "name": "_____'s Pikachu",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-24/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-24/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-24/large"
+      }
+    },
+    {
+      "id": "basep-25",
+      "number": "25",
+      "name": "Flying Pikachu",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-25/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-25/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-25/large"
+      }
+    },
+    {
+      "id": "basep-26",
+      "number": "26",
+      "name": "Pikachu",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-26/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-26/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-26/large"
+      }
+    },
+    {
+      "id": "basep-27",
+      "number": "27",
+      "name": "Pikachu",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-27/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-27/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-27/large"
+      }
+    },
+    {
+      "id": "basep-28",
+      "number": "28",
+      "name": "Surfing Pikachu",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-28/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-28/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-28/large"
+      }
+    },
+    {
+      "id": "basep-29",
+      "number": "29",
+      "name": "Marill",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-29/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-29/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-29/large"
+      }
+    },
+    {
+      "id": "basep-30",
+      "number": "30",
+      "name": "Togepi",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-30/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-30/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-30/large"
+      }
+    },
+    {
+      "id": "basep-31",
+      "number": "31",
+      "name": "Cleffa",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-31/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-31/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-31/large"
+      }
+    },
+    {
+      "id": "basep-32",
+      "number": "32",
+      "name": "Smeargle",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-32/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-32/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-32/large"
+      }
+    },
+    {
+      "id": "basep-33",
+      "number": "33",
+      "name": "Scizor",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-33/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-33/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-33/large"
+      }
+    },
+    {
+      "id": "basep-34",
+      "number": "34",
+      "name": "Entei",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-34/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-34/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-34/large"
+      }
+    },
+    {
+      "id": "basep-35",
+      "number": "35",
+      "name": "Pichu",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-35/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-35/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-35/large"
+      }
+    },
+    {
+      "id": "basep-36",
+      "number": "36",
+      "name": "Igglybuff",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-36/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-36/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-36/large"
+      }
+    },
+    {
+      "id": "basep-37",
+      "number": "37",
+      "name": "Hitmontop",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-37/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-37/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-37/large"
+      }
+    },
+    {
+      "id": "basep-38",
+      "number": "38",
+      "name": "Unown [J]",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-38/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-38/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-38/large"
+      }
+    },
+    {
+      "id": "basep-39",
+      "number": "39",
+      "name": "Misdreavus",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-39/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-39/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-39/large"
+      }
+    },
+    {
+      "id": "basep-40",
+      "number": "40",
+      "name": "Pokémon Center",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-40/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-40/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-40/large"
+      }
+    },
+    {
+      "id": "basep-41",
+      "number": "41",
+      "name": "Lucky Stadium",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-41/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-41/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-41/large"
+      }
+    },
+    {
+      "id": "basep-42",
+      "number": "42",
+      "name": "Pokémon Tower",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-42/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-42/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-42/large"
+      }
+    },
+    {
+      "id": "basep-43",
+      "number": "43",
+      "name": "Machamp",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-43/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-43/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-43/large"
+      }
+    },
+    {
+      "id": "basep-44",
+      "number": "44",
+      "name": "Magmar",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-44/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-44/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-44/large"
+      }
+    },
+    {
+      "id": "basep-45",
+      "number": "45",
+      "name": "Scyther",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-45/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-45/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-45/large"
+      }
+    },
+    {
+      "id": "basep-46",
+      "number": "46",
+      "name": "Electabuzz",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-46/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-46/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-46/large"
+      }
+    },
+    {
+      "id": "basep-47",
+      "number": "47",
+      "name": "Mew",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-47/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-47/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-47/large"
+      }
+    },
+    {
+      "id": "basep-48",
+      "number": "48",
+      "name": "Articuno",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-48/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-48/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-48/large"
+      }
+    },
+    {
+      "id": "basep-49",
+      "number": "49",
+      "name": "Snorlax",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-49/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-49/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-49/large"
+      }
+    },
+    {
+      "id": "basep-50",
+      "number": "50",
+      "name": "Celebi",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-50/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-50/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-50/large"
+      }
+    },
+    {
+      "id": "basep-51",
+      "number": "51",
+      "name": "Rapidash",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-51/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-51/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-51/large"
+      }
+    },
+    {
+      "id": "basep-52",
+      "number": "52",
+      "name": "Ho-oh",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-52/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-52/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-52/large"
+      }
+    },
+    {
+      "id": "basep-53",
+      "number": "53",
+      "name": "Suicune",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/basep-53/small",
+        "medium": "https://images.scrydex.com/pokemon/basep-53/medium",
+        "large": "https://images.scrydex.com/pokemon/basep-53/large"
+      }
+    }
+  ]
+}

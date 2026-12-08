@@ -21,7 +21,13 @@ const imageUrls = (id) => {
 }
 
 // The site occasionally spells a rarity differently on one card (e.g. "Illustration rare").
-const RARITY_ALIASES = { 'illustration rare': 'Illustration Rare' }
+const RARITY_ALIASES = {
+  'illustration rare': 'Illustration Rare',
+  'rare holo ex': 'Rare Holo EX',
+  'holo rare v': 'Rare Holo V',
+  'holo rare vmax': 'Rare Holo VMAX',
+  'holo rare vstar': 'Rare Holo VSTAR',
+}
 const canonRarity = (r) => RARITY_ALIASES[r.toLowerCase()] ?? r
 
 const decode = (s) =>

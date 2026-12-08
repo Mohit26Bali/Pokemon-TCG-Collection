@@ -1,0 +1,195 @@
+{
+  "id": "mcd23",
+  "name": "McDonald's Collection 2023",
+  "series": "Other",
+  "total": 15,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2023/09/11",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mcd23-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd23-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mcd23-1",
+      "number": "1",
+      "name": "Sprigatito",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-1/large"
+      }
+    },
+    {
+      "id": "mcd23-2",
+      "number": "2",
+      "name": "Fuecoco",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-2/large"
+      }
+    },
+    {
+      "id": "mcd23-3",
+      "number": "3",
+      "name": "Quaxly",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-3/large"
+      }
+    },
+    {
+      "id": "mcd23-4",
+      "number": "4",
+      "name": "Cetoddle",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-4/large"
+      }
+    },
+    {
+      "id": "mcd23-5",
+      "number": "5",
+      "name": "Cetitan",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-5/large"
+      }
+    },
+    {
+      "id": "mcd23-6",
+      "number": "6",
+      "name": "Pikachu",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-6/large"
+      }
+    },
+    {
+      "id": "mcd23-7",
+      "number": "7",
+      "name": "Pawmi",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-7/large"
+      }
+    },
+    {
+      "id": "mcd23-8",
+      "number": "8",
+      "name": "Kilowattrel",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-8/large"
+      }
+    },
+    {
+      "id": "mcd23-9",
+      "number": "9",
+      "name": "Flittle",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-9/large"
+      }
+    },
+    {
+      "id": "mcd23-10",
+      "number": "10",
+      "name": "Sandaconda",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-10/large"
+      }
+    },
+    {
+      "id": "mcd23-11",
+      "number": "11",
+      "name": "Klawf",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-11/large"
+      }
+    },
+    {
+      "id": "mcd23-12",
+      "number": "12",
+      "name": "Blissey",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-12/large"
+      }
+    },
+    {
+      "id": "mcd23-13",
+      "number": "13",
+      "name": "Tandemaus",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-13/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-13/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-13/large"
+      }
+    },
+    {
+      "id": "mcd23-14",
+      "number": "14",
+      "name": "Cyclizar",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-14/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-14/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-14/large"
+      }
+    },
+    {
+      "id": "mcd23-15",
+      "number": "15",
+      "name": "Kirlia",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd23-15/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd23-15/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd23-15/large"
+      }
+    }
+  ]
+}

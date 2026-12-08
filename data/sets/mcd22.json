@@ -1,0 +1,195 @@
+{
+  "id": "mcd22",
+  "name": "McDonald's Collection 2022",
+  "series": "Other",
+  "total": 15,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2022/08/03",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mcd22-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd22-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mcd22-1",
+      "number": "1",
+      "name": "Ledyba",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-1/large"
+      }
+    },
+    {
+      "id": "mcd22-2",
+      "number": "2",
+      "name": "Rowlet",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-2/large"
+      }
+    },
+    {
+      "id": "mcd22-3",
+      "number": "3",
+      "name": "Gossifleur",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-3/large"
+      }
+    },
+    {
+      "id": "mcd22-4",
+      "number": "4",
+      "name": "Growlithe",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-4/large"
+      }
+    },
+    {
+      "id": "mcd22-5",
+      "number": "5",
+      "name": "Victini",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-5/large"
+      }
+    },
+    {
+      "id": "mcd22-6",
+      "number": "6",
+      "name": "Lapras",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-6/large"
+      }
+    },
+    {
+      "id": "mcd22-7",
+      "number": "7",
+      "name": "Pikachu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-7/large"
+      }
+    },
+    {
+      "id": "mcd22-8",
+      "number": "8",
+      "name": "Chinchou",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-8/large"
+      }
+    },
+    {
+      "id": "mcd22-9",
+      "number": "9",
+      "name": "Flaaffy",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-9/large"
+      }
+    },
+    {
+      "id": "mcd22-10",
+      "number": "10",
+      "name": "Tynamo",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-10/large"
+      }
+    },
+    {
+      "id": "mcd22-11",
+      "number": "11",
+      "name": "Cutiefly",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-11/large"
+      }
+    },
+    {
+      "id": "mcd22-12",
+      "number": "12",
+      "name": "Bewear",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-12/large"
+      }
+    },
+    {
+      "id": "mcd22-13",
+      "number": "13",
+      "name": "Pangoro",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-13/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-13/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-13/large"
+      }
+    },
+    {
+      "id": "mcd22-14",
+      "number": "14",
+      "name": "Drampa",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-14/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-14/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-14/large"
+      }
+    },
+    {
+      "id": "mcd22-15",
+      "number": "15",
+      "name": "Smeargle",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd22-15/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd22-15/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd22-15/large"
+      }
+    }
+  ]
+}

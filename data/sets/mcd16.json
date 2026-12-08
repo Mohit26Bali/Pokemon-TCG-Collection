@@ -1,0 +1,159 @@
+{
+  "id": "mcd16",
+  "name": "McDonald's Collection 2016",
+  "series": "Other",
+  "total": 12,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2016/08/19",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mcd16-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd16-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mcd16-1",
+      "number": "1",
+      "name": "Vulpix",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-1/large"
+      }
+    },
+    {
+      "id": "mcd16-2",
+      "number": "2",
+      "name": "Torchic",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-2/large"
+      }
+    },
+    {
+      "id": "mcd16-3",
+      "number": "3",
+      "name": "Fennekin",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-3/large"
+      }
+    },
+    {
+      "id": "mcd16-4",
+      "number": "4",
+      "name": "Magikarp",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-4/large"
+      }
+    },
+    {
+      "id": "mcd16-5",
+      "number": "5",
+      "name": "Totodile",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-5/large"
+      }
+    },
+    {
+      "id": "mcd16-6",
+      "number": "6",
+      "name": "Pikachu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-6/large"
+      }
+    },
+    {
+      "id": "mcd16-7",
+      "number": "7",
+      "name": "Scraggy",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-7/large"
+      }
+    },
+    {
+      "id": "mcd16-8",
+      "number": "8",
+      "name": "Jigglypuff",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-8/large"
+      }
+    },
+    {
+      "id": "mcd16-9",
+      "number": "9",
+      "name": "Togepi",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-9/large"
+      }
+    },
+    {
+      "id": "mcd16-10",
+      "number": "10",
+      "name": "Dedenne",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-10/large"
+      }
+    },
+    {
+      "id": "mcd16-11",
+      "number": "11",
+      "name": "Meowth",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-11/large"
+      }
+    },
+    {
+      "id": "mcd16-12",
+      "number": "12",
+      "name": "Eevee",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd16-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd16-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd16-12/large"
+      }
+    }
+  ]
+}

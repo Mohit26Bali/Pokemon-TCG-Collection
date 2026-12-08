@@ -5,6 +5,7 @@
 //   node scripts/add-set.mjs --list                 sets on the site that are not in data/sets yet, by series
 //   node scripts/add-set.mjs ex16 ex15              add these sets
 //   node scripts/add-set.mjs --series "EX"          add every missing set listed under that series
+//   node scripts/add-set.mjs --no-pack mcd24 np     add these sets as data only (not offered as packs)
 //
 // Be polite: requests run one at a time with a short pause.
 import { spawnSync } from 'node:child_process'
@@ -46,6 +47,9 @@ if (args[0] === '--list' || args.length === 0) {
   console.log(`\n${index.length} sets on the site, ${index.filter((s) => have.has(s.id)).length} already added.`)
   process.exit(0)
 }
+
+const noPack = args[0] === '--no-pack'
+if (noPack) args.shift()
 
 let wanted
 if (args[0] === '--series') {
@@ -89,7 +93,7 @@ for (const s of wanted) {
       logo: `https://images.scrydex.com/pokemon/${s.id}-logo/logo`,
       symbol: `https://images.scrydex.com/pokemon/${s.id}-symbol/symbol`,
       // Promos, trainer kits and starter sets are not boosters. Galleries and vaults are worth a look by hand.
-      ...(/promo|trainer kit|starter set|^POP Series/i.test(s.name) ? { packable: false } : {}),
+      ...(noPack || /promo|trainer kit|starter set|^POP Series/i.test(s.name) ? { packable: false } : {}),
     }
     await writeFile(`data/meta/${s.id}.json`, JSON.stringify(meta, null, 2) + '\n')
     const parsed = spawnSync('node', ['scripts/parse-set.mjs', s.id, s.slug], { encoding: 'utf8' })

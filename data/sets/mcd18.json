@@ -1,0 +1,159 @@
+{
+  "id": "mcd18",
+  "name": "McDonald's Collection 2018",
+  "series": "Other",
+  "total": 12,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2018/10/16",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mcd18-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd18-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mcd18-1",
+      "number": "1",
+      "name": "Growlithe",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-1/large"
+      }
+    },
+    {
+      "id": "mcd18-2",
+      "number": "2",
+      "name": "Psyduck",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-2/large"
+      }
+    },
+    {
+      "id": "mcd18-3",
+      "number": "3",
+      "name": "Horsea",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-3/large"
+      }
+    },
+    {
+      "id": "mcd18-4",
+      "number": "4",
+      "name": "Pikachu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-4/large"
+      }
+    },
+    {
+      "id": "mcd18-5",
+      "number": "5",
+      "name": "Slowpoke",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-5/large"
+      }
+    },
+    {
+      "id": "mcd18-6",
+      "number": "6",
+      "name": "Machop",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-6/large"
+      }
+    },
+    {
+      "id": "mcd18-7",
+      "number": "7",
+      "name": "Cubone",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-7/large"
+      }
+    },
+    {
+      "id": "mcd18-8",
+      "number": "8",
+      "name": "Magnemite",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-8/large"
+      }
+    },
+    {
+      "id": "mcd18-9",
+      "number": "9",
+      "name": "Dratini",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-9/large"
+      }
+    },
+    {
+      "id": "mcd18-10",
+      "number": "10",
+      "name": "Chansey",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-10/large"
+      }
+    },
+    {
+      "id": "mcd18-11",
+      "number": "11",
+      "name": "Eevee",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-11/large"
+      }
+    },
+    {
+      "id": "mcd18-12",
+      "number": "12",
+      "name": "Porygon",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd18-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd18-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd18-12/large"
+      }
+    }
+  ]
+}

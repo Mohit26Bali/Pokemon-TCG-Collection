@@ -1,0 +1,195 @@
+{
+  "id": "mcd26",
+  "name": "McDonald's Collection 2026",
+  "series": "Other",
+  "total": 15,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2026/11/03",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mcd26-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd26-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mcd26-1",
+      "number": "1",
+      "name": "Decidueye",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-1/large"
+      }
+    },
+    {
+      "id": "mcd26-2",
+      "number": "2",
+      "name": "Chandelure",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-2/large"
+      }
+    },
+    {
+      "id": "mcd26-3",
+      "number": "3",
+      "name": "Palafin",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-3/large"
+      }
+    },
+    {
+      "id": "mcd26-4",
+      "number": "4",
+      "name": "Pikachu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-4/large"
+      }
+    },
+    {
+      "id": "mcd26-5",
+      "number": "5",
+      "name": "Mimikyu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-5/large"
+      }
+    },
+    {
+      "id": "mcd26-6",
+      "number": "6",
+      "name": "Lucario",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-6/large"
+      }
+    },
+    {
+      "id": "mcd26-7",
+      "number": "7",
+      "name": "Hawlucha",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-7/large"
+      }
+    },
+    {
+      "id": "mcd26-8",
+      "number": "8",
+      "name": "Tyranitar",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-8/large"
+      }
+    },
+    {
+      "id": "mcd26-9",
+      "number": "9",
+      "name": "Absol",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-9/large"
+      }
+    },
+    {
+      "id": "mcd26-10",
+      "number": "10",
+      "name": "Zoroark",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-10/large"
+      }
+    },
+    {
+      "id": "mcd26-11",
+      "number": "11",
+      "name": "Metagross",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-11/large"
+      }
+    },
+    {
+      "id": "mcd26-12",
+      "number": "12",
+      "name": "Jirachi",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-12/large"
+      }
+    },
+    {
+      "id": "mcd26-13",
+      "number": "13",
+      "name": "Eevee",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-13/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-13/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-13/large"
+      }
+    },
+    {
+      "id": "mcd26-14",
+      "number": "14",
+      "name": "Snorlax",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-14/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-14/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-14/large"
+      }
+    },
+    {
+      "id": "mcd26-15",
+      "number": "15",
+      "name": "Wooloo",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd26-15/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd26-15/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd26-15/large"
+      }
+    }
+  ]
+}

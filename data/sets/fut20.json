@@ -1,0 +1,75 @@
+{
+  "id": "fut20",
+  "name": "Pokémon Futsal Collection",
+  "series": "Other",
+  "total": 5,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2020/09/11",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/fut20-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/fut20-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "fut20-1",
+      "number": "1",
+      "name": "Pikachu on the Ball",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/fut20-1/small",
+        "medium": "https://images.scrydex.com/pokemon/fut20-1/medium",
+        "large": "https://images.scrydex.com/pokemon/fut20-1/large"
+      }
+    },
+    {
+      "id": "fut20-2",
+      "number": "2",
+      "name": "Eevee on the Ball",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/fut20-2/small",
+        "medium": "https://images.scrydex.com/pokemon/fut20-2/medium",
+        "large": "https://images.scrydex.com/pokemon/fut20-2/large"
+      }
+    },
+    {
+      "id": "fut20-3",
+      "number": "3",
+      "name": "Grookey on the Ball",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/fut20-3/small",
+        "medium": "https://images.scrydex.com/pokemon/fut20-3/medium",
+        "large": "https://images.scrydex.com/pokemon/fut20-3/large"
+      }
+    },
+    {
+      "id": "fut20-4",
+      "number": "4",
+      "name": "Scorbunny on the Ball",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/fut20-4/small",
+        "medium": "https://images.scrydex.com/pokemon/fut20-4/medium",
+        "large": "https://images.scrydex.com/pokemon/fut20-4/large"
+      }
+    },
+    {
+      "id": "fut20-5",
+      "number": "5",
+      "name": "Sobble on the Ball",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/fut20-5/small",
+        "medium": "https://images.scrydex.com/pokemon/fut20-5/medium",
+        "large": "https://images.scrydex.com/pokemon/fut20-5/large"
+      }
+    }
+  ]
+}

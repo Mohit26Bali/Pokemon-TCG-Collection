@@ -1,0 +1,195 @@
+{
+  "id": "mcd24",
+  "name": "McDonald's Collection 2024",
+  "series": "Other",
+  "total": 15,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2025/01/21",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mcd24-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd24-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mcd24-1",
+      "number": "1",
+      "name": "Charizard",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-1/large"
+      }
+    },
+    {
+      "id": "mcd24-2",
+      "number": "2",
+      "name": "Pikachu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-2/large"
+      }
+    },
+    {
+      "id": "mcd24-3",
+      "number": "3",
+      "name": "Miraidon",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-3/large"
+      }
+    },
+    {
+      "id": "mcd24-4",
+      "number": "4",
+      "name": "Jigglypuff",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-4/large"
+      }
+    },
+    {
+      "id": "mcd24-5",
+      "number": "5",
+      "name": "Hatenna",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-5/large"
+      }
+    },
+    {
+      "id": "mcd24-6",
+      "number": "6",
+      "name": "Dragapult",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-6/large"
+      }
+    },
+    {
+      "id": "mcd24-7",
+      "number": "7",
+      "name": "Quagsire",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-7/large"
+      }
+    },
+    {
+      "id": "mcd24-8",
+      "number": "8",
+      "name": "Koraidon",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-8/large"
+      }
+    },
+    {
+      "id": "mcd24-9",
+      "number": "9",
+      "name": "Umbreon",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-9/large"
+      }
+    },
+    {
+      "id": "mcd24-10",
+      "number": "10",
+      "name": "Hydreigon",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-10/large"
+      }
+    },
+    {
+      "id": "mcd24-11",
+      "number": "11",
+      "name": "Roaring Moon",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-11/large"
+      }
+    },
+    {
+      "id": "mcd24-12",
+      "number": "12",
+      "name": "Dragonite",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-12/large"
+      }
+    },
+    {
+      "id": "mcd24-13",
+      "number": "13",
+      "name": "Eevee",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-13/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-13/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-13/large"
+      }
+    },
+    {
+      "id": "mcd24-14",
+      "number": "14",
+      "name": "Rayquaza",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-14/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-14/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-14/large"
+      }
+    },
+    {
+      "id": "mcd24-15",
+      "number": "15",
+      "name": "Drampa",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd24-15/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd24-15/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd24-15/large"
+      }
+    }
+  ]
+}

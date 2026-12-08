@@ -1,0 +1,159 @@
+{
+  "id": "mcd12",
+  "name": "McDonald's Collection 2012",
+  "series": "Other",
+  "total": 12,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2012/06/15",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mcd12-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd12-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mcd12-1",
+      "number": "1",
+      "name": "Servine",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-1/large"
+      }
+    },
+    {
+      "id": "mcd12-2",
+      "number": "2",
+      "name": "Pansage",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-2/large"
+      }
+    },
+    {
+      "id": "mcd12-3",
+      "number": "3",
+      "name": "Dwebble",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-3/large"
+      }
+    },
+    {
+      "id": "mcd12-4",
+      "number": "4",
+      "name": "Pignite",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-4/large"
+      }
+    },
+    {
+      "id": "mcd12-5",
+      "number": "5",
+      "name": "Dewott",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-5/large"
+      }
+    },
+    {
+      "id": "mcd12-6",
+      "number": "6",
+      "name": "Emolga",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-6/large"
+      }
+    },
+    {
+      "id": "mcd12-7",
+      "number": "7",
+      "name": "Woobat",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-7/large"
+      }
+    },
+    {
+      "id": "mcd12-8",
+      "number": "8",
+      "name": "Drilbur",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-8/large"
+      }
+    },
+    {
+      "id": "mcd12-9",
+      "number": "9",
+      "name": "Purrloin",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-9/large"
+      }
+    },
+    {
+      "id": "mcd12-10",
+      "number": "10",
+      "name": "Scraggy",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-10/large"
+      }
+    },
+    {
+      "id": "mcd12-11",
+      "number": "11",
+      "name": "Klang",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-11/large"
+      }
+    },
+    {
+      "id": "mcd12-12",
+      "number": "12",
+      "name": "Axew",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd12-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd12-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd12-12/large"
+      }
+    }
+  ]
+}

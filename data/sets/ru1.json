@@ -1,0 +1,207 @@
+{
+  "id": "ru1",
+  "name": "Pokémon Rumble",
+  "series": "Other",
+  "total": 16,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2009/12/02",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/ru1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ru1-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "ru1-1",
+      "number": "1",
+      "name": "Venusaur",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-1/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-1/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-1/large"
+      }
+    },
+    {
+      "id": "ru1-2",
+      "number": "2",
+      "name": "Cherrim",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-2/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-2/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-2/large"
+      }
+    },
+    {
+      "id": "ru1-3",
+      "number": "3",
+      "name": "Ninetales",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-3/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-3/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-3/large"
+      }
+    },
+    {
+      "id": "ru1-4",
+      "number": "4",
+      "name": "Heatran",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-4/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-4/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-4/large"
+      }
+    },
+    {
+      "id": "ru1-5",
+      "number": "5",
+      "name": "Starmie",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-5/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-5/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-5/large"
+      }
+    },
+    {
+      "id": "ru1-6",
+      "number": "6",
+      "name": "Gyarados",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-6/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-6/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-6/large"
+      }
+    },
+    {
+      "id": "ru1-7",
+      "number": "7",
+      "name": "Pikachu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-7/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-7/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-7/large"
+      }
+    },
+    {
+      "id": "ru1-8",
+      "number": "8",
+      "name": "Zapdos",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-8/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-8/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-8/large"
+      }
+    },
+    {
+      "id": "ru1-9",
+      "number": "9",
+      "name": "Mewtwo",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-9/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-9/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-9/large"
+      }
+    },
+    {
+      "id": "ru1-10",
+      "number": "10",
+      "name": "Mew",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-10/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-10/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-10/large"
+      }
+    },
+    {
+      "id": "ru1-11",
+      "number": "11",
+      "name": "Diglett",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-11/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-11/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-11/large"
+      }
+    },
+    {
+      "id": "ru1-12",
+      "number": "12",
+      "name": "Lucario",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-12/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-12/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-12/large"
+      }
+    },
+    {
+      "id": "ru1-13",
+      "number": "13",
+      "name": "Skuntank",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-13/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-13/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-13/large"
+      }
+    },
+    {
+      "id": "ru1-14",
+      "number": "14",
+      "name": "Bastiodon",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-14/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-14/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-14/large"
+      }
+    },
+    {
+      "id": "ru1-15",
+      "number": "15",
+      "name": "Rattata",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-15/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-15/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-15/large"
+      }
+    },
+    {
+      "id": "ru1-16",
+      "number": "16",
+      "name": "Bibarel",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ru1-16/small",
+        "medium": "https://images.scrydex.com/pokemon/ru1-16/medium",
+        "large": "https://images.scrydex.com/pokemon/ru1-16/large"
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "bp",
+  "name": "Best of Game",
+  "series": "Other",
+  "total": 9,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2002/12/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/bp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/bp-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "bp-1",
+      "number": "1",
+      "name": "Electabuzz",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bp-1/small",
+        "medium": "https://images.scrydex.com/pokemon/bp-1/medium",
+        "large": "https://images.scrydex.com/pokemon/bp-1/large"
+      }
+    },
+    {
+      "id": "bp-2",
+      "number": "2",
+      "name": "Hitmonchan",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bp-2/small",
+        "medium": "https://images.scrydex.com/pokemon/bp-2/medium",
+        "large": "https://images.scrydex.com/pokemon/bp-2/large"
+      }
+    },
+    {
+      "id": "bp-3",
+      "number": "3",
+      "name": "Professor Elm",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bp-3/small",
+        "medium": "https://images.scrydex.com/pokemon/bp-3/medium",
+        "large": "https://images.scrydex.com/pokemon/bp-3/large"
+      }
+    },
+    {
+      "id": "bp-4",
+      "number": "4",
+      "name": "Rocket's Scizor",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bp-4/small",
+        "medium": "https://images.scrydex.com/pokemon/bp-4/medium",
+        "large": "https://images.scrydex.com/pokemon/bp-4/large"
+      }
+    },
+    {
+      "id": "bp-5",
+      "number": "5",
+      "name": "Rocket's Sneasel",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bp-5/small",
+        "medium": "https://images.scrydex.com/pokemon/bp-5/medium",
+        "large": "https://images.scrydex.com/pokemon/bp-5/large"
+      }
+    },
+    {
+      "id": "bp-6",
+      "number": "6",
+      "name": "Dark Ivysaur",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bp-6/small",
+        "medium": "https://images.scrydex.com/pokemon/bp-6/medium",
+        "large": "https://images.scrydex.com/pokemon/bp-6/large"
+      }
+    },
+    {
+      "id": "bp-7",
+      "number": "7",
+      "name": "Dark Venusaur",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bp-7/small",
+        "medium": "https://images.scrydex.com/pokemon/bp-7/medium",
+        "large": "https://images.scrydex.com/pokemon/bp-7/large"
+      }
+    },
+    {
+      "id": "bp-8",
+      "number": "8",
+      "name": "Rocket's Mewtwo",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bp-8/small",
+        "medium": "https://images.scrydex.com/pokemon/bp-8/medium",
+        "large": "https://images.scrydex.com/pokemon/bp-8/large"
+      }
+    },
+    {
+      "id": "bp-9",
+      "number": "9",
+      "name": "Rocket's Hitmonchan",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/bp-9/small",
+        "medium": "https://images.scrydex.com/pokemon/bp-9/medium",
+        "large": "https://images.scrydex.com/pokemon/bp-9/large"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "miscp",
+  "name": "Miscellaneous",
+  "series": "Other",
+  "total": 1,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "1999/01/09",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/miscp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/miscp-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "miscp-1",
+      "number": "1",
+      "name": "Ancient Mew",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/miscp-1/small",
+        "medium": "https://images.scrydex.com/pokemon/miscp-1/medium",
+        "large": "https://images.scrydex.com/pokemon/miscp-1/large"
+      }
+    }
+  ]
+}

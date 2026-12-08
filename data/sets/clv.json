@@ -1,0 +1,423 @@
+{
+  "id": "clv",
+  "name": "Pokémon TCG Classic - Venusaur",
+  "series": "Other",
+  "total": 34,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2023/11/16",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/clv-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/clv-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "clv-1",
+      "number": "1",
+      "name": "Bulbasaur",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-1/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-1/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-1/large"
+      }
+    },
+    {
+      "id": "clv-2",
+      "number": "2",
+      "name": "Ivysaur",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-2/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-2/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-2/large"
+      }
+    },
+    {
+      "id": "clv-3",
+      "number": "3",
+      "name": "Venusaur",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-3/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-3/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-3/large"
+      }
+    },
+    {
+      "id": "clv-4",
+      "number": "4",
+      "name": "Paras",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-4/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-4/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-4/large"
+      }
+    },
+    {
+      "id": "clv-5",
+      "number": "5",
+      "name": "Parasect",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-5/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-5/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-5/large"
+      }
+    },
+    {
+      "id": "clv-6",
+      "number": "6",
+      "name": "Scyther",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-6/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-6/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-6/large"
+      }
+    },
+    {
+      "id": "clv-7",
+      "number": "7",
+      "name": "Pinsir",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-7/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-7/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-7/large"
+      }
+    },
+    {
+      "id": "clv-8",
+      "number": "8",
+      "name": "Sandshrew",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-8/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-8/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-8/large"
+      }
+    },
+    {
+      "id": "clv-9",
+      "number": "9",
+      "name": "Sandslash",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-9/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-9/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-9/large"
+      }
+    },
+    {
+      "id": "clv-10",
+      "number": "10",
+      "name": "Onix",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-10/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-10/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-10/large"
+      }
+    },
+    {
+      "id": "clv-11",
+      "number": "11",
+      "name": "Hitmonlee",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-11/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-11/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-11/large"
+      }
+    },
+    {
+      "id": "clv-12",
+      "number": "12",
+      "name": "Hitmonchan",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-12/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-12/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-12/large"
+      }
+    },
+    {
+      "id": "clv-13",
+      "number": "13",
+      "name": "Doduo",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-13/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-13/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-13/large"
+      }
+    },
+    {
+      "id": "clv-14",
+      "number": "14",
+      "name": "Dodrio",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-14/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-14/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-14/large"
+      }
+    },
+    {
+      "id": "clv-15",
+      "number": "15",
+      "name": "Chansey",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-15/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-15/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-15/large"
+      }
+    },
+    {
+      "id": "clv-16",
+      "number": "16",
+      "name": "Snorlax",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-16/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-16/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-16/large"
+      }
+    },
+    {
+      "id": "clv-17",
+      "number": "17",
+      "name": "Lugia ex",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-17/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-17/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-17/large"
+      }
+    },
+    {
+      "id": "clv-18",
+      "number": "18",
+      "name": "Bill",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-18/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-18/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-18/large"
+      }
+    },
+    {
+      "id": "clv-19",
+      "number": "19",
+      "name": "Boss's Orders",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-19/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-19/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-19/large"
+      }
+    },
+    {
+      "id": "clv-20",
+      "number": "20",
+      "name": "Computer Search",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-20/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-20/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-20/large"
+      }
+    },
+    {
+      "id": "clv-21",
+      "number": "21",
+      "name": "Poké Ball",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-21/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-21/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-21/large"
+      }
+    },
+    {
+      "id": "clv-22",
+      "number": "22",
+      "name": "Pokémon Fan Club",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-22/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-22/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-22/large"
+      }
+    },
+    {
+      "id": "clv-23",
+      "number": "23",
+      "name": "Pokémon Nurse",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-23/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-23/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-23/large"
+      }
+    },
+    {
+      "id": "clv-24",
+      "number": "24",
+      "name": "Professor Oak",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-24/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-24/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-24/large"
+      }
+    },
+    {
+      "id": "clv-25",
+      "number": "25",
+      "name": "Rare Candy",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-25/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-25/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-25/large"
+      }
+    },
+    {
+      "id": "clv-26",
+      "number": "26",
+      "name": "Rocket's Admin",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-26/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-26/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-26/large"
+      }
+    },
+    {
+      "id": "clv-27",
+      "number": "27",
+      "name": "Sun Seed",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-27/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-27/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-27/large"
+      }
+    },
+    {
+      "id": "clv-28",
+      "number": "28",
+      "name": "Super Rod",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-28/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-28/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-28/large"
+      }
+    },
+    {
+      "id": "clv-29",
+      "number": "29",
+      "name": "Switch ",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-29/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-29/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-29/large"
+      }
+    },
+    {
+      "id": "clv-30",
+      "number": "30",
+      "name": "Ultra Ball",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-30/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-30/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-30/large"
+      }
+    },
+    {
+      "id": "clv-31",
+      "number": "31",
+      "name": "VS Seeker",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-31/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-31/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-31/large"
+      }
+    },
+    {
+      "id": "clv-32",
+      "number": "32",
+      "name": "Double Colorless Energy",
+      "rarity": "Energy",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-32/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-32/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-32/large"
+      }
+    },
+    {
+      "id": "clv-33",
+      "number": "33",
+      "name": "Basic Grass Energy",
+      "rarity": "Energy",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-33/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-33/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-33/large"
+      }
+    },
+    {
+      "id": "clv-34",
+      "number": "34",
+      "name": "Basic Fighting Energy",
+      "rarity": "Energy",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/clv-34/small",
+        "medium": "https://images.scrydex.com/pokemon/clv-34/medium",
+        "large": "https://images.scrydex.com/pokemon/clv-34/large"
+      }
+    }
+  ]
+}

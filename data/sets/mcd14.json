@@ -1,0 +1,159 @@
+{
+  "id": "mcd14",
+  "name": "McDonald's Collection 2014",
+  "series": "Other",
+  "total": 12,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2014/05/23",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mcd14-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd14-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mcd14-1",
+      "number": "1",
+      "name": "Weedle",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-1/large"
+      }
+    },
+    {
+      "id": "mcd14-2",
+      "number": "2",
+      "name": "Chespin",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-2/large"
+      }
+    },
+    {
+      "id": "mcd14-3",
+      "number": "3",
+      "name": "Fennekin",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-3/large"
+      }
+    },
+    {
+      "id": "mcd14-4",
+      "number": "4",
+      "name": "Froakie",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-4/large"
+      }
+    },
+    {
+      "id": "mcd14-5",
+      "number": "5",
+      "name": "Pikachu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-5/large"
+      }
+    },
+    {
+      "id": "mcd14-6",
+      "number": "6",
+      "name": "Inkay",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-6/large"
+      }
+    },
+    {
+      "id": "mcd14-7",
+      "number": "7",
+      "name": "Honedge",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-7/large"
+      }
+    },
+    {
+      "id": "mcd14-8",
+      "number": "8",
+      "name": "Snubbull",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-8/large"
+      }
+    },
+    {
+      "id": "mcd14-9",
+      "number": "9",
+      "name": "Swirlix",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-9/large"
+      }
+    },
+    {
+      "id": "mcd14-10",
+      "number": "10",
+      "name": "Bunnelby",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-10/large"
+      }
+    },
+    {
+      "id": "mcd14-11",
+      "number": "11",
+      "name": "Fletchling",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-11/large"
+      }
+    },
+    {
+      "id": "mcd14-12",
+      "number": "12",
+      "name": "Furfrou",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd14-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd14-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd14-12/large"
+      }
+    }
+  ]
+}

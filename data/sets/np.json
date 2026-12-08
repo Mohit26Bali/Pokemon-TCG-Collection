@@ -1,0 +1,495 @@
+{
+  "id": "np",
+  "name": "Nintendo Black Star Promos",
+  "series": "NP",
+  "total": 40,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2003/10/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/np-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/np-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "np-1",
+      "number": "1",
+      "name": "Kyogre ex",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-1/small",
+        "medium": "https://images.scrydex.com/pokemon/np-1/medium",
+        "large": "https://images.scrydex.com/pokemon/np-1/large"
+      }
+    },
+    {
+      "id": "np-2",
+      "number": "2",
+      "name": "Groudon ex",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-2/small",
+        "medium": "https://images.scrydex.com/pokemon/np-2/medium",
+        "large": "https://images.scrydex.com/pokemon/np-2/large"
+      }
+    },
+    {
+      "id": "np-3",
+      "number": "3",
+      "name": "Treecko",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-3/small",
+        "medium": "https://images.scrydex.com/pokemon/np-3/medium",
+        "large": "https://images.scrydex.com/pokemon/np-3/large"
+      }
+    },
+    {
+      "id": "np-4",
+      "number": "4",
+      "name": "Grovyle",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-4/small",
+        "medium": "https://images.scrydex.com/pokemon/np-4/medium",
+        "large": "https://images.scrydex.com/pokemon/np-4/large"
+      }
+    },
+    {
+      "id": "np-5",
+      "number": "5",
+      "name": "Mudkip",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-5/small",
+        "medium": "https://images.scrydex.com/pokemon/np-5/medium",
+        "large": "https://images.scrydex.com/pokemon/np-5/large"
+      }
+    },
+    {
+      "id": "np-6",
+      "number": "6",
+      "name": "Torchic",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-6/small",
+        "medium": "https://images.scrydex.com/pokemon/np-6/medium",
+        "large": "https://images.scrydex.com/pokemon/np-6/large"
+      }
+    },
+    {
+      "id": "np-7",
+      "number": "7",
+      "name": "Treecko",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-7/small",
+        "medium": "https://images.scrydex.com/pokemon/np-7/medium",
+        "large": "https://images.scrydex.com/pokemon/np-7/large"
+      }
+    },
+    {
+      "id": "np-8",
+      "number": "8",
+      "name": "Torchic",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-8/small",
+        "medium": "https://images.scrydex.com/pokemon/np-8/medium",
+        "large": "https://images.scrydex.com/pokemon/np-8/large"
+      }
+    },
+    {
+      "id": "np-9",
+      "number": "9",
+      "name": "Combusken",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-9/small",
+        "medium": "https://images.scrydex.com/pokemon/np-9/medium",
+        "large": "https://images.scrydex.com/pokemon/np-9/large"
+      }
+    },
+    {
+      "id": "np-10",
+      "number": "10",
+      "name": "Mudkip",
+      "rarity": "Promo",
+      "variant": "reverseHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-10/small",
+        "medium": "https://images.scrydex.com/pokemon/np-10/medium",
+        "large": "https://images.scrydex.com/pokemon/np-10/large"
+      }
+    },
+    {
+      "id": "np-11",
+      "number": "11",
+      "name": "Marshtomp",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-11/small",
+        "medium": "https://images.scrydex.com/pokemon/np-11/medium",
+        "large": "https://images.scrydex.com/pokemon/np-11/large"
+      }
+    },
+    {
+      "id": "np-12",
+      "number": "12",
+      "name": "Pikachu",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-12/small",
+        "medium": "https://images.scrydex.com/pokemon/np-12/medium",
+        "large": "https://images.scrydex.com/pokemon/np-12/large"
+      }
+    },
+    {
+      "id": "np-13",
+      "number": "13",
+      "name": "Meowth",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-13/small",
+        "medium": "https://images.scrydex.com/pokemon/np-13/medium",
+        "large": "https://images.scrydex.com/pokemon/np-13/large"
+      }
+    },
+    {
+      "id": "np-14",
+      "number": "14",
+      "name": "Latias",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-14/small",
+        "medium": "https://images.scrydex.com/pokemon/np-14/medium",
+        "large": "https://images.scrydex.com/pokemon/np-14/large"
+      }
+    },
+    {
+      "id": "np-15",
+      "number": "15",
+      "name": "Latios",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-15/small",
+        "medium": "https://images.scrydex.com/pokemon/np-15/medium",
+        "large": "https://images.scrydex.com/pokemon/np-15/large"
+      }
+    },
+    {
+      "id": "np-16",
+      "number": "16",
+      "name": "Treecko",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-16/small",
+        "medium": "https://images.scrydex.com/pokemon/np-16/medium",
+        "large": "https://images.scrydex.com/pokemon/np-16/large"
+      }
+    },
+    {
+      "id": "np-17",
+      "number": "17",
+      "name": "Torchic",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-17/small",
+        "medium": "https://images.scrydex.com/pokemon/np-17/medium",
+        "large": "https://images.scrydex.com/pokemon/np-17/large"
+      }
+    },
+    {
+      "id": "np-18",
+      "number": "18",
+      "name": "Mudkip",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-18/small",
+        "medium": "https://images.scrydex.com/pokemon/np-18/medium",
+        "large": "https://images.scrydex.com/pokemon/np-18/large"
+      }
+    },
+    {
+      "id": "np-19",
+      "number": "19",
+      "name": "Whismur",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-19/small",
+        "medium": "https://images.scrydex.com/pokemon/np-19/medium",
+        "large": "https://images.scrydex.com/pokemon/np-19/large"
+      }
+    },
+    {
+      "id": "np-20",
+      "number": "20",
+      "name": "Ludicolo",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-20/small",
+        "medium": "https://images.scrydex.com/pokemon/np-20/medium",
+        "large": "https://images.scrydex.com/pokemon/np-20/large"
+      }
+    },
+    {
+      "id": "np-21",
+      "number": "21",
+      "name": "Jirachi",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-21/small",
+        "medium": "https://images.scrydex.com/pokemon/np-21/medium",
+        "large": "https://images.scrydex.com/pokemon/np-21/large"
+      }
+    },
+    {
+      "id": "np-22",
+      "number": "22",
+      "name": "Beldum",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-22/small",
+        "medium": "https://images.scrydex.com/pokemon/np-22/medium",
+        "large": "https://images.scrydex.com/pokemon/np-22/large"
+      }
+    },
+    {
+      "id": "np-23",
+      "number": "23",
+      "name": "Metang",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-23/small",
+        "medium": "https://images.scrydex.com/pokemon/np-23/medium",
+        "large": "https://images.scrydex.com/pokemon/np-23/large"
+      }
+    },
+    {
+      "id": "np-24",
+      "number": "24",
+      "name": "Chimecho",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-24/small",
+        "medium": "https://images.scrydex.com/pokemon/np-24/medium",
+        "large": "https://images.scrydex.com/pokemon/np-24/large"
+      }
+    },
+    {
+      "id": "np-25",
+      "number": "25",
+      "name": "Flygon",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-25/small",
+        "medium": "https://images.scrydex.com/pokemon/np-25/medium",
+        "large": "https://images.scrydex.com/pokemon/np-25/large"
+      }
+    },
+    {
+      "id": "np-26",
+      "number": "26",
+      "name": "Tropical Wind",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-26/small",
+        "medium": "https://images.scrydex.com/pokemon/np-26/medium",
+        "large": "https://images.scrydex.com/pokemon/np-26/large"
+      }
+    },
+    {
+      "id": "np-27",
+      "number": "27",
+      "name": "Tropical Tidal Wave",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-27/small",
+        "medium": "https://images.scrydex.com/pokemon/np-27/medium",
+        "large": "https://images.scrydex.com/pokemon/np-27/large"
+      }
+    },
+    {
+      "id": "np-28",
+      "number": "28",
+      "name": "Championship Arena",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-28/small",
+        "medium": "https://images.scrydex.com/pokemon/np-28/medium",
+        "large": "https://images.scrydex.com/pokemon/np-28/large"
+      }
+    },
+    {
+      "id": "np-29",
+      "number": "29",
+      "name": "Celebi",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-29/small",
+        "medium": "https://images.scrydex.com/pokemon/np-29/medium",
+        "large": "https://images.scrydex.com/pokemon/np-29/large"
+      }
+    },
+    {
+      "id": "np-30",
+      "number": "30",
+      "name": "Suicune",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-30/small",
+        "medium": "https://images.scrydex.com/pokemon/np-30/medium",
+        "large": "https://images.scrydex.com/pokemon/np-30/large"
+      }
+    },
+    {
+      "id": "np-31",
+      "number": "31",
+      "name": "Moltres ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-31/small",
+        "medium": "https://images.scrydex.com/pokemon/np-31/medium",
+        "large": "https://images.scrydex.com/pokemon/np-31/large"
+      }
+    },
+    {
+      "id": "np-32",
+      "number": "32",
+      "name": "Articuno ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-32/small",
+        "medium": "https://images.scrydex.com/pokemon/np-32/medium",
+        "large": "https://images.scrydex.com/pokemon/np-32/large"
+      }
+    },
+    {
+      "id": "np-33",
+      "number": "33",
+      "name": "Zapdos ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-33/small",
+        "medium": "https://images.scrydex.com/pokemon/np-33/medium",
+        "large": "https://images.scrydex.com/pokemon/np-33/large"
+      }
+    },
+    {
+      "id": "np-34",
+      "number": "34",
+      "name": "Typhlosion",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-34/small",
+        "medium": "https://images.scrydex.com/pokemon/np-34/medium",
+        "large": "https://images.scrydex.com/pokemon/np-34/large"
+      }
+    },
+    {
+      "id": "np-35",
+      "number": "35",
+      "name": "Pikachu δ",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-35/small",
+        "medium": "https://images.scrydex.com/pokemon/np-35/medium",
+        "large": "https://images.scrydex.com/pokemon/np-35/large"
+      }
+    },
+    {
+      "id": "np-36",
+      "number": "36",
+      "name": "Tropical Tidal Wave",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-36/small",
+        "medium": "https://images.scrydex.com/pokemon/np-36/medium",
+        "large": "https://images.scrydex.com/pokemon/np-36/large"
+      }
+    },
+    {
+      "id": "np-37",
+      "number": "37",
+      "name": "Kyogre ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-37/small",
+        "medium": "https://images.scrydex.com/pokemon/np-37/medium",
+        "large": "https://images.scrydex.com/pokemon/np-37/large"
+      }
+    },
+    {
+      "id": "np-38",
+      "number": "38",
+      "name": "Groudon ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-38/small",
+        "medium": "https://images.scrydex.com/pokemon/np-38/medium",
+        "large": "https://images.scrydex.com/pokemon/np-38/large"
+      }
+    },
+    {
+      "id": "np-39",
+      "number": "39",
+      "name": "Rayquaza ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-39/small",
+        "medium": "https://images.scrydex.com/pokemon/np-39/medium",
+        "large": "https://images.scrydex.com/pokemon/np-39/large"
+      }
+    },
+    {
+      "id": "np-40",
+      "number": "40",
+      "name": "Mew",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/np-40/small",
+        "medium": "https://images.scrydex.com/pokemon/np-40/medium",
+        "large": "https://images.scrydex.com/pokemon/np-40/large"
+      }
+    }
+  ]
+}

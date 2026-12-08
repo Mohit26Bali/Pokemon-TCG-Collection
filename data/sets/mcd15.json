@@ -1,0 +1,159 @@
+{
+  "id": "mcd15",
+  "name": "McDonald's Collection 2015",
+  "series": "Other",
+  "total": 12,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2015/11/27",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mcd15-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd15-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mcd15-1",
+      "number": "1",
+      "name": "Treecko",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-1/large"
+      }
+    },
+    {
+      "id": "mcd15-2",
+      "number": "2",
+      "name": "Lotad",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-2/large"
+      }
+    },
+    {
+      "id": "mcd15-3",
+      "number": "3",
+      "name": "Torchic",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-3/large"
+      }
+    },
+    {
+      "id": "mcd15-4",
+      "number": "4",
+      "name": "Staryu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-4/large"
+      }
+    },
+    {
+      "id": "mcd15-5",
+      "number": "5",
+      "name": "Mudkip",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-5/large"
+      }
+    },
+    {
+      "id": "mcd15-6",
+      "number": "6",
+      "name": "Pikachu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-6/large"
+      }
+    },
+    {
+      "id": "mcd15-7",
+      "number": "7",
+      "name": "Electrike",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-7/large"
+      }
+    },
+    {
+      "id": "mcd15-8",
+      "number": "8",
+      "name": "Rhyhorn",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-8/large"
+      }
+    },
+    {
+      "id": "mcd15-9",
+      "number": "9",
+      "name": "Meditite",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-9/large"
+      }
+    },
+    {
+      "id": "mcd15-10",
+      "number": "10",
+      "name": "Marill",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-10/large"
+      }
+    },
+    {
+      "id": "mcd15-11",
+      "number": "11",
+      "name": "Zigzagoon",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-11/large"
+      }
+    },
+    {
+      "id": "mcd15-12",
+      "number": "12",
+      "name": "Skitty",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd15-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd15-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd15-12/large"
+      }
+    }
+  ]
+}

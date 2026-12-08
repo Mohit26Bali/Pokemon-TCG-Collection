@@ -1,0 +1,159 @@
+{
+  "id": "mcd17",
+  "name": "McDonald's Collection 2017",
+  "series": "Other",
+  "total": 12,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2017/11/07",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mcd17-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd17-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mcd17-1",
+      "number": "1",
+      "name": "Rowlet",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-1/large"
+      }
+    },
+    {
+      "id": "mcd17-2",
+      "number": "2",
+      "name": "Grubbin",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-2/large"
+      }
+    },
+    {
+      "id": "mcd17-3",
+      "number": "3",
+      "name": "Litten",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-3/large"
+      }
+    },
+    {
+      "id": "mcd17-4",
+      "number": "4",
+      "name": "Popplio",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-4/large"
+      }
+    },
+    {
+      "id": "mcd17-5",
+      "number": "5",
+      "name": "Pikachu",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-5/large"
+      }
+    },
+    {
+      "id": "mcd17-6",
+      "number": "6",
+      "name": "Cosmog",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-6/large"
+      }
+    },
+    {
+      "id": "mcd17-7",
+      "number": "7",
+      "name": "Crabrawler",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-7/large"
+      }
+    },
+    {
+      "id": "mcd17-8",
+      "number": "8",
+      "name": "Alolan Meowth",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-8/large"
+      }
+    },
+    {
+      "id": "mcd17-9",
+      "number": "9",
+      "name": "Alolan Diglett",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-9/large"
+      }
+    },
+    {
+      "id": "mcd17-10",
+      "number": "10",
+      "name": "Cutiefly",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-10/large"
+      }
+    },
+    {
+      "id": "mcd17-11",
+      "number": "11",
+      "name": "Pikipek",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-11/large"
+      }
+    },
+    {
+      "id": "mcd17-12",
+      "number": "12",
+      "name": "Yungoos",
+      "rarity": "Unrated",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd17-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd17-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd17-12/large"
+      }
+    }
+  ]
+}

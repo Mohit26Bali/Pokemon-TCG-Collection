@@ -1,0 +1,315 @@
+{
+  "id": "mcd21",
+  "name": "McDonald's Collection 2021",
+  "series": "Other",
+  "total": 25,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2021/02/09",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mcd21-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd21-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mcd21-1",
+      "number": "1",
+      "name": "Bulbasaur",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-1/large"
+      }
+    },
+    {
+      "id": "mcd21-2",
+      "number": "2",
+      "name": "Chikorita",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-2/large"
+      }
+    },
+    {
+      "id": "mcd21-3",
+      "number": "3",
+      "name": "Treecko",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-3/large"
+      }
+    },
+    {
+      "id": "mcd21-4",
+      "number": "4",
+      "name": "Turtwig",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-4/large"
+      }
+    },
+    {
+      "id": "mcd21-5",
+      "number": "5",
+      "name": "Snivy",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-5/large"
+      }
+    },
+    {
+      "id": "mcd21-6",
+      "number": "6",
+      "name": "Chespin",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-6/large"
+      }
+    },
+    {
+      "id": "mcd21-7",
+      "number": "7",
+      "name": "Rowlet",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-7/large"
+      }
+    },
+    {
+      "id": "mcd21-8",
+      "number": "8",
+      "name": "Grookey",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-8/large"
+      }
+    },
+    {
+      "id": "mcd21-9",
+      "number": "9",
+      "name": "Charmander",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-9/large"
+      }
+    },
+    {
+      "id": "mcd21-10",
+      "number": "10",
+      "name": "Cyndaquil",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-10/large"
+      }
+    },
+    {
+      "id": "mcd21-11",
+      "number": "11",
+      "name": "Torchic",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-11/large"
+      }
+    },
+    {
+      "id": "mcd21-12",
+      "number": "12",
+      "name": "Chimchar",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-12/large"
+      }
+    },
+    {
+      "id": "mcd21-13",
+      "number": "13",
+      "name": "Tepig",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-13/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-13/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-13/large"
+      }
+    },
+    {
+      "id": "mcd21-14",
+      "number": "14",
+      "name": "Fennekin",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-14/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-14/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-14/large"
+      }
+    },
+    {
+      "id": "mcd21-15",
+      "number": "15",
+      "name": "Litten",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-15/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-15/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-15/large"
+      }
+    },
+    {
+      "id": "mcd21-16",
+      "number": "16",
+      "name": "Scorbunny",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-16/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-16/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-16/large"
+      }
+    },
+    {
+      "id": "mcd21-17",
+      "number": "17",
+      "name": "Squirtle",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-17/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-17/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-17/large"
+      }
+    },
+    {
+      "id": "mcd21-18",
+      "number": "18",
+      "name": "Totodile",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-18/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-18/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-18/large"
+      }
+    },
+    {
+      "id": "mcd21-19",
+      "number": "19",
+      "name": "Mudkip",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-19/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-19/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-19/large"
+      }
+    },
+    {
+      "id": "mcd21-20",
+      "number": "20",
+      "name": "Piplup",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-20/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-20/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-20/large"
+      }
+    },
+    {
+      "id": "mcd21-21",
+      "number": "21",
+      "name": "Oshawott",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-21/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-21/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-21/large"
+      }
+    },
+    {
+      "id": "mcd21-22",
+      "number": "22",
+      "name": "Froakie",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-22/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-22/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-22/large"
+      }
+    },
+    {
+      "id": "mcd21-23",
+      "number": "23",
+      "name": "Popplio",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-23/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-23/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-23/large"
+      }
+    },
+    {
+      "id": "mcd21-24",
+      "number": "24",
+      "name": "Sobble",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-24/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-24/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-24/large"
+      }
+    },
+    {
+      "id": "mcd21-25",
+      "number": "25",
+      "name": "Pikachu",
+      "rarity": "Unrated",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mcd21-25/small",
+        "medium": "https://images.scrydex.com/pokemon/mcd21-25/medium",
+        "large": "https://images.scrydex.com/pokemon/mcd21-25/large"
+      }
+    }
+  ]
+}

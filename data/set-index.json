@@ -9,6 +9,16 @@
   "symbol": "https://images.scrydex.com/pokemon/me6-symbol/symbol"
  },
  {
+  "id": "mcd26",
+  "name": "McDonald's Collection 2026",
+  "series": "Other",
+  "total": 15,
+  "release_date": "2026/11/03",
+  "logo": "https://images.scrydex.com/pokemon/mcd26-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd26-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "me55",
   "name": "30th Celebration",
   "series": "Mega Evolution",
@@ -16,6 +26,16 @@
   "release_date": "2026/09/16",
   "logo": "https://images.scrydex.com/pokemon/me55-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/me55-symbol/symbol"
+ },
+ {
+  "id": "me55c",
+  "name": "30th Celebration: Classic Collection",
+  "series": "Mega Evolution",
+  "total": 30,
+  "release_date": "2026/09/16",
+  "logo": "https://images.scrydex.com/pokemon/me55c-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/me55c-symbol/symbol",
+  "packable": false
  },
  {
   "id": "me5",
@@ -54,6 +74,15 @@
   "symbol": "https://images.scrydex.com/pokemon/me2pt5-symbol/symbol"
  },
  {
+  "id": "me2",
+  "name": "Phantasmal Flames",
+  "series": "Mega Evolution",
+  "total": 130,
+  "release_date": "2025/11/14",
+  "logo": "https://images.scrydex.com/pokemon/me2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/me2-symbol/symbol"
+ },
+ {
   "id": "me1",
   "name": "Mega Evolution",
   "series": "Mega Evolution",
@@ -61,6 +90,16 @@
   "release_date": "2025/09/26",
   "logo": "https://images.scrydex.com/pokemon/me1-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/me1-symbol/symbol"
+ },
+ {
+  "id": "mee",
+  "name": "Mega Evolution Energies",
+  "series": "Mega Evolution",
+  "total": 16,
+  "release_date": "2025/09/26",
+  "logo": "https://images.scrydex.com/pokemon/mee-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mee-symbol/symbol",
+  "packable": false
  },
  {
   "id": "mep",
@@ -107,6 +146,16 @@
   "release_date": "2025/03/28",
   "logo": "https://images.scrydex.com/pokemon/sv9-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/sv9-symbol/symbol"
+ },
+ {
+  "id": "mcd24",
+  "name": "McDonald's Collection 2024",
+  "series": "Other",
+  "total": 15,
+  "release_date": "2025/01/21",
+  "logo": "https://images.scrydex.com/pokemon/mcd24-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd24-symbol/symbol",
+  "packable": false
  },
  {
   "id": "sv8pt5",
@@ -172,6 +221,36 @@
   "symbol": "https://images.scrydex.com/pokemon/sv4pt5-symbol/symbol"
  },
  {
+  "id": "clb",
+  "name": "Pokémon TCG Classic - Blastoise",
+  "series": "Other",
+  "total": 34,
+  "release_date": "2023/11/16",
+  "logo": "https://images.scrydex.com/pokemon/clb-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/clb-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "clc",
+  "name": "Pokémon TCG Classic - Charizard",
+  "series": "Other",
+  "total": 34,
+  "release_date": "2023/11/16",
+  "logo": "https://images.scrydex.com/pokemon/clc-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/clc-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "clv",
+  "name": "Pokémon TCG Classic - Venusaur",
+  "series": "Other",
+  "total": 34,
+  "release_date": "2023/11/16",
+  "logo": "https://images.scrydex.com/pokemon/clv-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/clv-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "sv4",
   "name": "Paradox Rift",
   "series": "Scarlet & Violet",
@@ -188,6 +267,16 @@
   "release_date": "2023/09/22",
   "logo": "https://images.scrydex.com/pokemon/sv3pt5-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/sv3pt5-symbol/symbol"
+ },
+ {
+  "id": "mcd23",
+  "name": "McDonald's Collection 2023",
+  "series": "Other",
+  "total": 15,
+  "release_date": "2023/09/11",
+  "logo": "https://images.scrydex.com/pokemon/mcd23-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd23-symbol/symbol",
+  "packable": false
  },
  {
   "id": "sv3",
@@ -291,6 +380,16 @@
   "release_date": "2022/09/09",
   "logo": "https://images.scrydex.com/pokemon/swsh11tg-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/swsh11tg-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "mcd22",
+  "name": "McDonald's Collection 2022",
+  "series": "Other",
+  "total": 15,
+  "release_date": "2022/08/03",
+  "logo": "https://images.scrydex.com/pokemon/mcd22-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd22-symbol/symbol",
   "packable": false
  },
  {
@@ -415,6 +514,16 @@
   "packable": false
  },
  {
+  "id": "mcd21",
+  "name": "McDonald's Collection 2021",
+  "series": "Other",
+  "total": 25,
+  "release_date": "2021/02/09",
+  "logo": "https://images.scrydex.com/pokemon/mcd21-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd21-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "swsh4",
   "name": "Vivid Voltage",
   "series": "Sword & Shield",
@@ -431,6 +540,16 @@
   "release_date": "2020/09/25",
   "logo": "https://images.scrydex.com/pokemon/swsh35-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/swsh35-symbol/symbol"
+ },
+ {
+  "id": "fut20",
+  "name": "Pokémon Futsal Collection",
+  "series": "Other",
+  "total": 5,
+  "release_date": "2020/09/11",
+  "logo": "https://images.scrydex.com/pokemon/fut20-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/fut20-symbol/symbol",
+  "packable": false
  },
  {
   "id": "swsh3",
@@ -477,6 +596,16 @@
   "release_date": "2019/11/01",
   "logo": "https://images.scrydex.com/pokemon/sm12-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/sm12-symbol/symbol"
+ },
+ {
+  "id": "mcd19",
+  "name": "McDonald's Collection 2019",
+  "series": "Other",
+  "total": 12,
+  "release_date": "2019/10/15",
+  "logo": "https://images.scrydex.com/pokemon/mcd19-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd19-symbol/symbol",
+  "packable": false
  },
  {
   "id": "sm115",
@@ -543,6 +672,16 @@
   "symbol": "https://images.scrydex.com/pokemon/sm8-symbol/symbol"
  },
  {
+  "id": "mcd18",
+  "name": "McDonald's Collection 2018",
+  "series": "Other",
+  "total": 12,
+  "release_date": "2018/10/16",
+  "logo": "https://images.scrydex.com/pokemon/mcd18-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd18-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "sm75",
   "name": "Dragon Majesty",
   "series": "Sun & Moon",
@@ -577,6 +716,16 @@
   "release_date": "2018/02/02",
   "logo": "https://images.scrydex.com/pokemon/sm5-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/sm5-symbol/symbol"
+ },
+ {
+  "id": "mcd17",
+  "name": "McDonald's Collection 2017",
+  "series": "Other",
+  "total": 12,
+  "release_date": "2017/11/07",
+  "logo": "https://images.scrydex.com/pokemon/mcd17-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd17-symbol/symbol",
+  "packable": false
  },
  {
   "id": "sm4",
@@ -663,6 +812,16 @@
   "symbol": "https://images.scrydex.com/pokemon/xy12-symbol/symbol"
  },
  {
+  "id": "mcd16",
+  "name": "McDonald's Collection 2016",
+  "series": "Other",
+  "total": 12,
+  "release_date": "2016/08/19",
+  "logo": "https://images.scrydex.com/pokemon/mcd16-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd16-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "xy11",
   "name": "Steam Siege",
   "series": "XY",
@@ -717,6 +876,16 @@
   "release_date": "2016/02/03",
   "logo": "https://images.scrydex.com/pokemon/xy9-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/xy9-symbol/symbol"
+ },
+ {
+  "id": "mcd15",
+  "name": "McDonald's Collection 2015",
+  "series": "Other",
+  "total": 12,
+  "release_date": "2015/11/27",
+  "logo": "https://images.scrydex.com/pokemon/mcd15-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd15-symbol/symbol",
+  "packable": false
  },
  {
   "id": "xy8",
@@ -820,6 +989,16 @@
   "release_date": "2014/08/13",
   "logo": "https://images.scrydex.com/pokemon/xy3-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/xy3-symbol/symbol"
+ },
+ {
+  "id": "mcd14",
+  "name": "McDonald's Collection 2014",
+  "series": "Other",
+  "total": 12,
+  "release_date": "2014/05/23",
+  "logo": "https://images.scrydex.com/pokemon/mcd14-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd14-symbol/symbol",
+  "packable": false
  },
  {
   "id": "xy2",
@@ -944,6 +1123,16 @@
   "symbol": "https://images.scrydex.com/pokemon/bw6-symbol/symbol"
  },
  {
+  "id": "mcd12",
+  "name": "McDonald's Collection 2012",
+  "series": "Other",
+  "total": 12,
+  "release_date": "2012/06/15",
+  "logo": "https://images.scrydex.com/pokemon/mcd12-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd12-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "bw5",
   "name": "Dark Explorers",
   "series": "Black & White",
@@ -998,6 +1187,16 @@
   "release_date": "2011/08/31",
   "logo": "https://images.scrydex.com/pokemon/bw2-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/bw2-symbol/symbol"
+ },
+ {
+  "id": "mcd11",
+  "name": "McDonald's Collection 2011",
+  "series": "Other",
+  "total": 12,
+  "release_date": "2011/06/17",
+  "logo": "https://images.scrydex.com/pokemon/mcd11-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mcd11-symbol/symbol",
+  "packable": false
  },
  {
   "id": "bw1",
@@ -1091,6 +1290,16 @@
   "release_date": "2010/02/10",
   "logo": "https://images.scrydex.com/pokemon/hsp-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/hsp-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "ru1",
+  "name": "Pokémon Rumble",
+  "series": "Other",
+  "total": 16,
+  "release_date": "2009/12/02",
+  "logo": "https://images.scrydex.com/pokemon/ru1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ru1-symbol/symbol",
   "packable": false
  },
  {
@@ -1432,6 +1641,16 @@
   "packable": false
  },
  {
+  "id": "wb1",
+  "name": "Poké Card Creator Pack",
+  "series": "Other",
+  "total": 5,
+  "release_date": "2004/07/01",
+  "logo": "https://images.scrydex.com/pokemon/wb1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/wb1-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "ex5",
   "name": "Hidden Legends",
   "series": "EX",
@@ -1479,6 +1698,16 @@
   "symbol": "https://images.scrydex.com/pokemon/ex3-symbol/symbol"
  },
  {
+  "id": "np",
+  "name": "Nintendo Black Star Promos",
+  "series": "NP",
+  "total": 40,
+  "release_date": "2003/10/01",
+  "logo": "https://images.scrydex.com/pokemon/np-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/np-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "ex2",
   "name": "Sandstorm",
   "series": "EX",
@@ -1515,6 +1744,16 @@
   "symbol": "https://images.scrydex.com/pokemon/ecard2-symbol/symbol"
  },
  {
+  "id": "bp",
+  "name": "Best of Game",
+  "series": "Other",
+  "total": 9,
+  "release_date": "2002/12/01",
+  "logo": "https://images.scrydex.com/pokemon/bp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/bp-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "ecard1",
   "name": "Expedition Base Set",
   "series": "E-Card",
@@ -1522,6 +1761,15 @@
   "release_date": "2002/09/15",
   "logo": "https://images.scrydex.com/pokemon/ecard1-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/ecard1-symbol/symbol"
+ },
+ {
+  "id": "base6",
+  "name": "Legendary Collection",
+  "series": "Other",
+  "total": 110,
+  "release_date": "2002/05/24",
+  "logo": "https://images.scrydex.com/pokemon/base6-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/base6-symbol/symbol"
  },
  {
   "id": "neo4",
@@ -1540,6 +1788,16 @@
   "release_date": "2001/09/21",
   "logo": "https://images.scrydex.com/pokemon/neo3-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/neo3-symbol/symbol"
+ },
+ {
+  "id": "si1",
+  "name": "Southern Islands",
+  "series": "Other",
+  "total": 18,
+  "release_date": "2001/07/31",
+  "logo": "https://images.scrydex.com/pokemon/si1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/si1-symbol/symbol",
+  "packable": false
  },
  {
   "id": "neo2",
@@ -1605,6 +1863,16 @@
   "symbol": "https://images.scrydex.com/pokemon/base3-symbol/symbol"
  },
  {
+  "id": "basep",
+  "name": "Wizards Black Star Promos",
+  "series": "Base",
+  "total": 53,
+  "release_date": "1999/07/01",
+  "logo": "https://images.scrydex.com/pokemon/basep-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/basep-symbol/symbol",
+  "packable": false
+ },
+ {
   "id": "base2",
   "name": "Jungle",
   "series": "Base",
@@ -1621,5 +1889,15 @@
   "release_date": "1999/01/09",
   "logo": "https://images.scrydex.com/pokemon/base1-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/base1-symbol/symbol"
+ },
+ {
+  "id": "miscp",
+  "name": "Miscellaneous",
+  "series": "Other",
+  "total": 1,
+  "release_date": "1999/01/09",
+  "logo": "https://images.scrydex.com/pokemon/miscp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/miscp-symbol/symbol",
+  "packable": false
  }
 ]

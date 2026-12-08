@@ -1,0 +1,1469 @@
+{
+  "id": "mep",
+  "name": "Mega Evolution Black Star Promos",
+  "series": "Mega Evolution",
+  "code": "MEP",
+  "total": 121,
+  "printed_total": null,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2025/09/26",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/mep-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mep-symbol/symbol",
+  "packable": false,
+  "cards": [
+    {
+      "id": "mep-1",
+      "number": "1",
+      "name": "Meganium",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-1/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-1/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-1/large"
+      }
+    },
+    {
+      "id": "mep-2",
+      "number": "2",
+      "name": "Inteleon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-2/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-2/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-2/large"
+      }
+    },
+    {
+      "id": "mep-3",
+      "number": "3",
+      "name": "Alakazam",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-3/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-3/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-3/large"
+      }
+    },
+    {
+      "id": "mep-4",
+      "number": "4",
+      "name": "Lunatone",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-4/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-4/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-4/large"
+      }
+    },
+    {
+      "id": "mep-5",
+      "number": "5",
+      "name": "Drifloon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-5/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-5/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-5/large"
+      }
+    },
+    {
+      "id": "mep-6",
+      "number": "6",
+      "name": "Drifblim",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-6/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-6/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-6/large"
+      }
+    },
+    {
+      "id": "mep-7",
+      "number": "7",
+      "name": "Psyduck",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-7/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-7/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-7/large"
+      }
+    },
+    {
+      "id": "mep-8",
+      "number": "8",
+      "name": "Golduck",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-8/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-8/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-8/large"
+      }
+    },
+    {
+      "id": "mep-9",
+      "number": "9",
+      "name": "Alakazam",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-9/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-9/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-9/large"
+      }
+    },
+    {
+      "id": "mep-10",
+      "number": "10",
+      "name": "Riolu",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-10/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-10/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-10/large"
+      }
+    },
+    {
+      "id": "mep-11",
+      "number": "11",
+      "name": "Mega Latias ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-11/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-11/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-11/large"
+      }
+    },
+    {
+      "id": "mep-12",
+      "number": "12",
+      "name": "Mega Lucario ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-12/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-12/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-12/large"
+      }
+    },
+    {
+      "id": "mep-13",
+      "number": "13",
+      "name": "Mega Venusaur ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-13/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-13/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-13/large"
+      }
+    },
+    {
+      "id": "mep-14",
+      "number": "14",
+      "name": "Ceruledge",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-14/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-14/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-14/large"
+      }
+    },
+    {
+      "id": "mep-15",
+      "number": "15",
+      "name": "Zacian",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-15/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-15/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-15/large"
+      }
+    },
+    {
+      "id": "mep-16",
+      "number": "16",
+      "name": "Flygon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-16/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-16/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-16/large"
+      }
+    },
+    {
+      "id": "mep-17",
+      "number": "17",
+      "name": "Toxtricity",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-17/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-17/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-17/large"
+      }
+    },
+    {
+      "id": "mep-18",
+      "number": "18",
+      "name": "Cottonee",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-18/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-18/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-18/large"
+      }
+    },
+    {
+      "id": "mep-19",
+      "number": "19",
+      "name": "Whimsicott",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-19/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-19/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-19/large"
+      }
+    },
+    {
+      "id": "mep-20",
+      "number": "20",
+      "name": "Sneasel",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-20/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-20/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-20/large"
+      }
+    },
+    {
+      "id": "mep-21",
+      "number": "21",
+      "name": "Weavile",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-21/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-21/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-21/large"
+      }
+    },
+    {
+      "id": "mep-22",
+      "number": "22",
+      "name": "Charcadet",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-22/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-22/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-22/large"
+      }
+    },
+    {
+      "id": "mep-23",
+      "number": "23",
+      "name": "Mega Charizard X ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-23/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-23/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-23/large"
+      }
+    },
+    {
+      "id": "mep-24",
+      "number": "24",
+      "name": "Oricorio ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-24/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-24/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-24/large"
+      }
+    },
+    {
+      "id": "mep-25",
+      "number": "25",
+      "name": "Mega Kangaskhan ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-25/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-25/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-25/large"
+      }
+    },
+    {
+      "id": "mep-26",
+      "number": "26",
+      "name": "Meloetta",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-26/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-26/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-26/large"
+      }
+    },
+    {
+      "id": "mep-27",
+      "number": "27",
+      "name": "Haunter",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-27/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-27/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-27/large"
+      }
+    },
+    {
+      "id": "mep-28",
+      "number": "28",
+      "name": "Celebratory Fanfare",
+      "rarity": "Promo",
+      "variant": "aceTrainerStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-28/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-28/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-28/large"
+      }
+    },
+    {
+      "id": "mep-29",
+      "number": "29",
+      "name": "Mega Charizard X ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-29/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-29/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-29/large"
+      }
+    },
+    {
+      "id": "mep-30",
+      "number": "30",
+      "name": "Mega Charizard Y ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-30/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-30/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-30/large"
+      }
+    },
+    {
+      "id": "mep-31",
+      "number": "31",
+      "name": "N's Zekrom",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-31/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-31/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-31/large"
+      }
+    },
+    {
+      "id": "mep-32",
+      "number": "32",
+      "name": "Mega Gardevoir ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-32/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-32/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-32/large"
+      }
+    },
+    {
+      "id": "mep-33",
+      "number": "33",
+      "name": "Mega Lucario ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-33/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-33/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-33/large"
+      }
+    },
+    {
+      "id": "mep-34",
+      "number": "34",
+      "name": "Mega Meganium ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-34/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-34/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-34/large"
+      }
+    },
+    {
+      "id": "mep-35",
+      "number": "35",
+      "name": "Mega Emboar ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-35/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-35/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-35/large"
+      }
+    },
+    {
+      "id": "mep-36",
+      "number": "36",
+      "name": "Mega Feraligatr ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-36/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-36/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-36/large"
+      }
+    },
+    {
+      "id": "mep-37",
+      "number": "37",
+      "name": "Bulbasaur",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-37/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-37/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-37/large"
+      }
+    },
+    {
+      "id": "mep-38",
+      "number": "38",
+      "name": "Charmander",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-38/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-38/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-38/large"
+      }
+    },
+    {
+      "id": "mep-39",
+      "number": "39",
+      "name": "Squirtle",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-39/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-39/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-39/large"
+      }
+    },
+    {
+      "id": "mep-40",
+      "number": "40",
+      "name": "Turtwig",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-40/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-40/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-40/large"
+      }
+    },
+    {
+      "id": "mep-41",
+      "number": "41",
+      "name": "Chimchar",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-41/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-41/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-41/large"
+      }
+    },
+    {
+      "id": "mep-42",
+      "number": "42",
+      "name": "Piplup",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-42/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-42/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-42/large"
+      }
+    },
+    {
+      "id": "mep-43",
+      "number": "43",
+      "name": "Rowlet",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-43/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-43/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-43/large"
+      }
+    },
+    {
+      "id": "mep-44",
+      "number": "44",
+      "name": "Litten",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-44/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-44/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-44/large"
+      }
+    },
+    {
+      "id": "mep-45",
+      "number": "45",
+      "name": "Popplio",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-45/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-45/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-45/large"
+      }
+    },
+    {
+      "id": "mep-46",
+      "number": "46",
+      "name": "Chikorita",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-46/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-46/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-46/large"
+      }
+    },
+    {
+      "id": "mep-47",
+      "number": "47",
+      "name": "Cyndaquil",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-47/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-47/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-47/large"
+      }
+    },
+    {
+      "id": "mep-48",
+      "number": "48",
+      "name": "Totodile",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-48/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-48/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-48/large"
+      }
+    },
+    {
+      "id": "mep-49",
+      "number": "49",
+      "name": "Snivy",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-49/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-49/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-49/large"
+      }
+    },
+    {
+      "id": "mep-50",
+      "number": "50",
+      "name": "Tepig",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-50/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-50/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-50/large"
+      }
+    },
+    {
+      "id": "mep-51",
+      "number": "51",
+      "name": "Oshawott",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-51/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-51/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-51/large"
+      }
+    },
+    {
+      "id": "mep-52",
+      "number": "52",
+      "name": "Grookey",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-52/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-52/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-52/large"
+      }
+    },
+    {
+      "id": "mep-53",
+      "number": "53",
+      "name": "Scorbunny",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-53/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-53/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-53/large"
+      }
+    },
+    {
+      "id": "mep-54",
+      "number": "54",
+      "name": "Sobble",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-54/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-54/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-54/large"
+      }
+    },
+    {
+      "id": "mep-55",
+      "number": "55",
+      "name": "Treecko",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-55/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-55/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-55/large"
+      }
+    },
+    {
+      "id": "mep-56",
+      "number": "56",
+      "name": "Torchic",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-56/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-56/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-56/large"
+      }
+    },
+    {
+      "id": "mep-57",
+      "number": "57",
+      "name": "Mudkip",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-57/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-57/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-57/large"
+      }
+    },
+    {
+      "id": "mep-58",
+      "number": "58",
+      "name": "Chespin",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-58/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-58/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-58/large"
+      }
+    },
+    {
+      "id": "mep-59",
+      "number": "59",
+      "name": "Fennekin",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-59/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-59/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-59/large"
+      }
+    },
+    {
+      "id": "mep-60",
+      "number": "60",
+      "name": "Froakie",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-60/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-60/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-60/large"
+      }
+    },
+    {
+      "id": "mep-61",
+      "number": "61",
+      "name": "Sprigatito",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-61/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-61/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-61/large"
+      }
+    },
+    {
+      "id": "mep-62",
+      "number": "62",
+      "name": "Fuecoco",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-62/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-62/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-62/large"
+      }
+    },
+    {
+      "id": "mep-63",
+      "number": "63",
+      "name": "Quaxly",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-63/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-63/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-63/large"
+      }
+    },
+    {
+      "id": "mep-64",
+      "number": "64",
+      "name": "Serperior",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-64/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-64/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-64/large"
+      }
+    },
+    {
+      "id": "mep-65",
+      "number": "65",
+      "name": "Barbaracle",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-65/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-65/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-65/large"
+      }
+    },
+    {
+      "id": "mep-66",
+      "number": "66",
+      "name": "Tyrantrum",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-66/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-66/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-66/large"
+      }
+    },
+    {
+      "id": "mep-67",
+      "number": "67",
+      "name": "Doublade",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-67/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-67/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-67/large"
+      }
+    },
+    {
+      "id": "mep-68",
+      "number": "68",
+      "name": "Makuhita",
+      "rarity": "Promo",
+      "variant": "cosmosHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-68/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-68/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-68/large"
+      }
+    },
+    {
+      "id": "mep-69",
+      "number": "69",
+      "name": "Chikorita",
+      "rarity": "Promo",
+      "variant": "cosmosHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-69/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-69/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-69/large"
+      }
+    },
+    {
+      "id": "mep-70",
+      "number": "70",
+      "name": "Tyrunt",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-70/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-70/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-70/large"
+      }
+    },
+    {
+      "id": "mep-71",
+      "number": "71",
+      "name": "Mega Zygarde ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-71/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-71/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-71/large"
+      }
+    },
+    {
+      "id": "mep-72",
+      "number": "72",
+      "name": "Mega Clefable ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-72/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-72/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-72/large"
+      }
+    },
+    {
+      "id": "mep-73",
+      "number": "73",
+      "name": "Mega Gengar ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-73/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-73/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-73/large"
+      }
+    },
+    {
+      "id": "mep-74",
+      "number": "74",
+      "name": "Delphox",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-74/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-74/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-74/large"
+      }
+    },
+    {
+      "id": "mep-75",
+      "number": "75",
+      "name": "Ampharos",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-75/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-75/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-75/large"
+      }
+    },
+    {
+      "id": "mep-76",
+      "number": "76",
+      "name": "Crobat",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-76/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-76/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-76/large"
+      }
+    },
+    {
+      "id": "mep-77",
+      "number": "77",
+      "name": "Goodra",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-77/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-77/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-77/large"
+      }
+    },
+    {
+      "id": "mep-78",
+      "number": "78",
+      "name": "Toxel",
+      "rarity": "Promo",
+      "variant": "cosmosHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-78/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-78/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-78/large"
+      }
+    },
+    {
+      "id": "mep-79",
+      "number": "79",
+      "name": "Charmeleon",
+      "rarity": "Promo",
+      "variant": "cosmosHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-79/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-79/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-79/large"
+      }
+    },
+    {
+      "id": "mep-80",
+      "number": "80",
+      "name": "Fennekin",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-80/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-80/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-80/large"
+      }
+    },
+    {
+      "id": "mep-81",
+      "number": "81",
+      "name": "Mega Greninja ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-81/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-81/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-81/large"
+      }
+    },
+    {
+      "id": "mep-82",
+      "number": "82",
+      "name": "Miraidon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-82/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-82/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-82/large"
+      }
+    },
+    {
+      "id": "mep-83",
+      "number": "83",
+      "name": "Slowbro",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-83/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-83/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-83/large"
+      }
+    },
+    {
+      "id": "mep-84",
+      "number": "84",
+      "name": "Dhelmise",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-84/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-84/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-84/large"
+      }
+    },
+    {
+      "id": "mep-85",
+      "number": "85",
+      "name": "Bastiodon",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-85/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-85/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-85/large"
+      }
+    },
+    {
+      "id": "mep-86",
+      "number": "86",
+      "name": "Slowpoke",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-86/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-86/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-86/large"
+      }
+    },
+    {
+      "id": "mep-87",
+      "number": "87",
+      "name": "Binacle",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-87/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-87/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-87/large"
+      }
+    },
+    {
+      "id": "mep-88",
+      "number": "88",
+      "name": "Zarude",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-88/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-88/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-88/large"
+      }
+    },
+    {
+      "id": "mep-89",
+      "number": "89",
+      "name": "Mega Zeraora ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-89/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-89/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-89/large"
+      }
+    },
+    {
+      "id": "mep-90",
+      "number": "90",
+      "name": "Mega Darkrai ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-90/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-90/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-90/large"
+      }
+    },
+    {
+      "id": "mep-91",
+      "number": "91",
+      "name": "Mega Dragonite ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-91/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-91/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-91/large"
+      }
+    },
+    {
+      "id": "mep-92",
+      "number": "92",
+      "name": "Paradise Resort",
+      "rarity": "Promo",
+      "variant": "worldChampionshipsStaffStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-92/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-92/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-92/large"
+      }
+    },
+    {
+      "id": "mep-93",
+      "number": "93",
+      "name": "Pikachu",
+      "rarity": "Promo",
+      "variant": "winnerStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-93/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-93/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-93/large"
+      }
+    },
+    {
+      "id": "mep-94",
+      "number": "94",
+      "name": "Alolan Exeggutor",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-94/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-94/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-94/large"
+      }
+    },
+    {
+      "id": "mep-95",
+      "number": "95",
+      "name": "Lucario",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-95/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-95/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-95/large"
+      }
+    },
+    {
+      "id": "mep-96",
+      "number": "96",
+      "name": "Moltres",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-96/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-96/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-96/large"
+      }
+    },
+    {
+      "id": "mep-97",
+      "number": "97",
+      "name": "Articuno",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-97/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-97/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-97/large"
+      }
+    },
+    {
+      "id": "mep-98",
+      "number": "98",
+      "name": "Zapdos",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-98/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-98/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-98/large"
+      }
+    },
+    {
+      "id": "mep-99",
+      "number": "99",
+      "name": "Greninja ex",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-99/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-99/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-99/large"
+      }
+    },
+    {
+      "id": "mep-100",
+      "number": "100",
+      "name": "Sylveon ex",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-100/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-100/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-100/large"
+      }
+    },
+    {
+      "id": "mep-101",
+      "number": "101",
+      "name": "Nidorina",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-101/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-101/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-101/large"
+      }
+    },
+    {
+      "id": "mep-102",
+      "number": "102",
+      "name": "Victini",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-102/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-102/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-102/large"
+      }
+    },
+    {
+      "id": "mep-103",
+      "number": "103",
+      "name": "Zeraora",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-103/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-103/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-103/large"
+      }
+    },
+    {
+      "id": "mep-104",
+      "number": "104",
+      "name": "Mewtwo",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-104/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-104/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-104/large"
+      }
+    },
+    {
+      "id": "mep-105",
+      "number": "105",
+      "name": "Mew",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-105/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-105/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-105/large"
+      }
+    },
+    {
+      "id": "mep-106",
+      "number": "106",
+      "name": "Ditto",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-106/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-106/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-106/large"
+      }
+    },
+    {
+      "id": "mep-107",
+      "number": "107",
+      "name": "Pikachu ex",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-107/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-107/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-107/large"
+      }
+    },
+    {
+      "id": "mep-108",
+      "number": "108",
+      "name": "Espeon ex",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-108/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-108/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-108/large"
+      }
+    },
+    {
+      "id": "mep-109",
+      "number": "109",
+      "name": "Pikachu ex",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-109/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-109/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-109/large"
+      }
+    },
+    {
+      "id": "mep-110",
+      "number": "110",
+      "name": "Umbreon ex",
+      "rarity": "Promo",
+      "variant": "anniversaryStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-110/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-110/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-110/large"
+      }
+    },
+    {
+      "id": "mep-120",
+      "number": "120",
+      "name": "Celebratory Fanfare",
+      "rarity": "Promo",
+      "variant": "aceTrainerStamp",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-120/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-120/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-120/large"
+      }
+    },
+    {
+      "id": "mep-111",
+      "number": "111",
+      "name": "Masquerain",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-111/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-111/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-111/large"
+      }
+    },
+    {
+      "id": "mep-112",
+      "number": "112",
+      "name": "Magmortar",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-112/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-112/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-112/large"
+      }
+    },
+    {
+      "id": "mep-113",
+      "number": "113",
+      "name": "Enamorus",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-113/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-113/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-113/large"
+      }
+    },
+    {
+      "id": "mep-114",
+      "number": "114",
+      "name": "Kommo-o",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-114/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-114/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-114/large"
+      }
+    },
+    {
+      "id": "mep-115",
+      "number": "115",
+      "name": "Spritzee",
+      "rarity": "Promo",
+      "variant": "cosmosHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-115/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-115/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-115/large"
+      }
+    },
+    {
+      "id": "mep-116",
+      "number": "116",
+      "name": "Seel",
+      "rarity": "Promo",
+      "variant": "cosmosHolofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-116/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-116/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-116/large"
+      }
+    },
+    {
+      "id": "mep-117",
+      "number": "117",
+      "name": "Kyogre",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-117/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-117/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-117/large"
+      }
+    },
+    {
+      "id": "mep-118",
+      "number": "118",
+      "name": "Mega Rayquaza ex",
+      "rarity": "Promo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-118/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-118/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-118/large"
+      }
+    },
+    {
+      "id": "mep-131",
+      "number": "131",
+      "name": "Pokémon RUN Pikachu",
+      "rarity": "Promo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-131/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-131/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-131/large"
+      }
+    },
+    {
+      "id": "mep-1000",
+      "number": "1000",
+      "name": "Pikachu at the Museum",
+      "rarity": "Promo",
+      "variant": "jumbo",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/mep-1000/small",
+        "medium": "https://images.scrydex.com/pokemon/mep-1000/medium",
+        "large": "https://images.scrydex.com/pokemon/mep-1000/large"
+      }
+    }
+  ]
+}

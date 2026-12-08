@@ -20,11 +20,12 @@ const decode = (s) =>
 function parseRows(html) {
   const rows = html.match(/<a [^>]*class="group\/list-item[\s\S]*?<\/a>/g) ?? []
   return rows.map((row) => {
-    const href = row.match(/href="\/pokemon\/cards\/([^/]+)\/([^"?]+)\?variant=([a-z]+)"/)
+    const href = row.match(/href="\/pokemon\/cards\/([^/]+)\/([^"?]+)\?variant=([A-Za-z0-9_-]+)"/)
     const text = decode(row.replace(/<[^>]+>/g, '|')).replace(/\s+/g, ' ').replace(/\|[ |]*/g, '|')
     const parts = text.split('|').filter(Boolean)
-    const number = parts[1]?.replace('#', '')
     const rarity = parts[parts.indexOf('Rarity') + 1]
+    // A few promos show a blank number on the page; their id still carries one (e.g. mep-1000).
+    const number = parts[1]?.replace('#', '') || href?.[2].split('-').pop()
     if (!href || !number || !rarity) throw new Error(`Could not parse row: ${text.slice(0, 120)}`)
     const id = href[2]
     return {
@@ -59,8 +60,13 @@ const problems = []
 if (cards.length !== meta.total) problems.push(`expected ${meta.total} cards, parsed ${cards.length}`)
 if (ids.size !== cards.length) problems.push('duplicate ids')
 const numbered = cards.map((c) => c.id.slice(setId.length + 1)).filter((n) => /^\d+$/.test(n)).map(Number)
-const max = Math.max(0, ...numbered)
-for (let n = 1; n <= max; n++) if (!ids.has(`${setId}-${n}`)) problems.push(`missing ${setId}-${n}`)
+// Promo sets include oversized numbers (e.g. mep-1000); gaps are only checked up to the set's total.
+const max = Math.max(0, ...numbered.filter((n) => n <= meta.total))
+// Numbering gaps are only an error when the count is also off; promo sets legitimately skip numbers.
+const gaps = []
+for (let n = 1; n <= max; n++) if (!ids.has(`${setId}-${n}`)) gaps.push(`${setId}-${n}`)
+if (gaps.length && cards.length !== meta.total) problems.push(`missing ${gaps.join(', ')}`)
+if (gaps.length && !problems.length) console.warn(`Note: numbering skips ${gaps.join(', ')} (count still matches the set total)`)
 if (problems.length) {
   console.error('Problems:\n- ' + problems.join('\n- '))
   process.exit(1)

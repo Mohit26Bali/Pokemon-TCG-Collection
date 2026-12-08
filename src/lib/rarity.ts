@@ -7,6 +7,7 @@ export interface RarityStyle {
 const STYLES: Record<string, RarityStyle> = {
   Common: { tier: 0, label: 'Common', color: 'var(--color-r-common)' },
   Uncommon: { tier: 0, label: 'Uncommon', color: 'var(--color-r-common)' },
+  Promo: { tier: 1, label: 'Promo', color: 'var(--color-r-rare)' },
   Rare: { tier: 1, label: 'Rare', color: 'var(--color-r-rare)' },
   'Double Rare': { tier: 2, label: 'Double Rare', color: 'var(--color-r-double)' },
   'Ultra Rare': { tier: 3, label: 'Ultra Rare', color: 'var(--color-r-ultra)' },

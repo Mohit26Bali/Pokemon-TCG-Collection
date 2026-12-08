@@ -23,6 +23,7 @@ are cached by the browser.
 ### Adding a set
 
 1. Save the set's facts as `data/meta/<setId>.json` (id, name, series, total, release_date, logo, symbol).
+   Add `"packable": false` for promo sets, which are stored but not offered as packs.
 2. Parse the set page: `npm run parse-set -- <setId> <slug>`, for example
    `npm run parse-set -- me6 delta-reign`. It stops with an error if the card count does not match
    `total`, an id is missing or duplicated, or a row cannot be parsed.

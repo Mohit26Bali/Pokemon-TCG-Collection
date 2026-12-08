@@ -1,20 +1,21 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/outfit';
-@import '@fontsource-variable/inter';
+@import '@fontsource-variable/ibm-plex-sans';
 
 /* Dark-only: pack reveals and card art look best on a deep, neutral stage. */
 @theme {
-  --font-display: 'Outfit Variable', system-ui, sans-serif;
-  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-display: 'IBM Plex Sans Variable', system-ui, sans-serif;
+  --font-sans: 'IBM Plex Sans Variable', system-ui, sans-serif;
 
-  --color-bg: #0b0d17;
-  --color-surface: #141828;
-  --color-raised: #1c2136;
-  --color-line: #2a3050;
-  --color-text: #eceff8;
-  --color-muted: #9aa3c2;
-  --color-accent: #f5b83d;
-  --color-accent-ink: #1a1304;
+  /* Black stage with a magenta accent, after Scrydex's look. */
+  --color-bg: #000000;
+  --color-surface: #0c0c11;
+  --color-raised: #16161e;
+  --color-line: #2b2b38;
+  --color-text: #ffffff;
+  --color-muted: #a8a8ba;
+  --color-accent: #e040e0;
+  --color-accent-ink: #000000;
+  --color-tile: #1d0a23;
   --color-focus: #8fb4ff;
 
   /* Rarity tiers, used by badges now and reveal effects later. */

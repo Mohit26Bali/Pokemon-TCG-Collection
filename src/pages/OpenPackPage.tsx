@@ -80,7 +80,7 @@ export function OpenPackPage() {
       </Link>
 
       <section aria-label="Pack stage" className="panel relative grid min-h-[34rem] place-items-center overflow-hidden px-4 py-8">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgb(245_184_61/0.10),transparent_65%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgb(224_64_224/0.12),transparent_65%)]" />
 
         {phase === 'idle' && (
           <div className="relative flex flex-col items-center gap-6 text-center">

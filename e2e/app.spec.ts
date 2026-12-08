@@ -8,10 +8,12 @@ test.beforeEach(async ({ page }) => {
   await page.evaluate(() => localStorage.clear())
 })
 
-test('lists every set with its card count', async ({ page }) => {
+test('lists sets grouped by series, newest series first', async ({ page }) => {
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: 'Delta Reign' })).toBeVisible()
-  await expect(page.getByText('Mega Evolution · 161 cards')).toBeVisible()
+  const series = await page.getByRole('heading', { level: 2 }).allInnerTexts()
+  expect(series.slice(0, 3).map((s) => s.toLowerCase())).toEqual(['mega evolution', 'neo', 'gym'])
+  await expect(page.getByRole('link', { name: /Delta Reign\s+2026\/11\/06/ })).toBeVisible()
+  await expect(page.getByRole('link', { name: /Neo Genesis\s+2000\/12\/16/ })).toBeVisible()
 })
 
 test('opening a pack saves it to the collection and statistics', async ({ page }) => {

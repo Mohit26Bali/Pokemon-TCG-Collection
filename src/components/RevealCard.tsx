@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { Card } from '../lib/sets'
 import { rarityStyle } from '../lib/rarity'
+import { Tilt } from './Tilt'
 
 interface Props {
   card: Card
@@ -25,6 +26,7 @@ export function RevealCard({ card, revealed, effects, onTap }: Props) {
       data-revealed={revealed}
       style={{ ['--c' as string]: style.color }}
     >
+      <Tilt className="rounded-2xl" max={9}>
       <button
         type="button"
         onClick={onTap}
@@ -61,6 +63,7 @@ export function RevealCard({ card, revealed, effects, onTap }: Props) {
           </span>
         </span>
       </button>
+      </Tilt>
 
       {failed && revealed && (
         <button

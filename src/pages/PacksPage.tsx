@@ -11,10 +11,10 @@ export function PacksPage() {
           <li key={s.id}>
             <Link
               to={`/open/${s.id}`}
-              className="panel group flex h-full flex-col gap-4 p-5 transition-colors hover:border-accent"
+              className="panel group relative flex h-full flex-col gap-4 overflow-hidden p-5 transition duration-200 hover:-translate-y-1.5 hover:border-accent hover:shadow-[0_22px_40px_-20px_var(--color-accent)] focus-visible:-translate-y-1.5 focus-visible:border-accent motion-reduce:transition-none motion-reduce:hover:translate-y-0"
             >
-              <div className="h-28 overflow-hidden rounded-xl bg-raised p-3">
-                <img src={s.logo} alt="" className="h-full w-full object-contain" loading="lazy" />
+              <div className="relative h-28 overflow-hidden rounded-xl bg-raised p-3 transition-colors duration-200 group-hover:bg-[#232a47]">
+                <img src={s.logo} alt="" className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-110 group-focus-visible:scale-110 motion-reduce:transform-none" loading="lazy" />
               </div>
               <div>
                 <h2 className="text-lg font-semibold">{s.name}</h2>
@@ -22,7 +22,7 @@ export function PacksPage() {
                   {s.series} · {s.total} cards
                 </p>
               </div>
-              <span className="btn-primary mt-auto">Open a pack</span>
+              <span className="btn-primary mt-auto transition group-hover:brightness-110">Open a pack</span>
             </Link>
           </li>
         ))}

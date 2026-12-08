@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import type { Card } from '../lib/sets'
+import { Tilt } from './Tilt'
 
 interface Props {
   card: Card
@@ -11,7 +12,7 @@ interface Props {
 export function CardTile({ card, size = 'small', owned = true }: Props) {
   const [failed, setFailed] = useState(false)
   return (
-    <div className="aspect-[63/88] overflow-hidden rounded-xl border border-line bg-raised shadow-card">
+    <Tilt className="aspect-[63/88] overflow-hidden rounded-xl border border-line bg-raised shadow-card">
       {failed ? (
         <div className="grid h-full place-items-center p-2 text-center text-xs text-muted">{card.name}</div>
       ) : (
@@ -23,6 +24,6 @@ export function CardTile({ card, size = 'small', owned = true }: Props) {
           className={`h-full w-full object-cover transition ${owned ? '' : 'opacity-35 grayscale'}`}
         />
       )}
-    </div>
+    </Tilt>
   )
 }

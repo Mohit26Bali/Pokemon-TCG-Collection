@@ -115,3 +115,22 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
   .fx .flip-front::after, .fx-particle, .fx-flash { display: none !important; }
   .fx .flip-frame { animation: none !important; }
 }
+
+/* ---------- 3D card tilt (mouse only, off for reduced motion) ---------- */
+.tilt-glare { position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity 0.25s; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .tilt {
+    transform: perspective(700px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) scale(var(--s, 1));
+    transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s;
+  }
+  .tilt:hover {
+    --s: 1.04;
+    transition: transform 0.08s linear, box-shadow 0.3s;
+    box-shadow: 0 22px 40px -16px rgb(0 0 0 / 0.85);
+    z-index: 2;
+  }
+  .tilt:hover .tilt-glare {
+    opacity: 1;
+    background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgb(255 255 255 / 0.32), transparent 58%);
+  }
+}

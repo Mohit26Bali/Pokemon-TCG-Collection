@@ -9,6 +9,7 @@ import { preloadImages } from '../lib/preload'
 import { rarityStyle } from '../lib/rarity'
 import { RarityBadge } from '../components/RarityBadge'
 import { RevealCard } from '../components/RevealCard'
+import { Tilt } from '../components/Tilt'
 import { useEffectsSetting } from '../hooks/useEffectsSetting'
 
 type Phase = 'idle' | 'loading' | 'revealing' | 'done'
@@ -143,10 +144,10 @@ export function OpenPackPage() {
             <ul className="grid w-full grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-5">
               {pack.map((c) => (
                 <li key={c.id} className="flex flex-col items-center gap-2">
-                  <div className="relative aspect-[63/88] w-full overflow-hidden rounded-xl border-2 bg-raised" style={{ borderColor: rarityStyle(c.rarity).tier ? rarityStyle(c.rarity).color : 'var(--color-line)' }}>
+                  <Tilt className="aspect-[63/88] w-full overflow-hidden rounded-xl border-2 bg-raised" style={{ borderColor: rarityStyle(c.rarity).tier ? rarityStyle(c.rarity).color : 'var(--color-line)' }}>
                     <img src={c.images.medium} alt={c.name} className="h-full w-full object-cover" />
                     {fresh.has(c.id) && <span className="absolute right-1.5 top-1.5 rounded-full bg-accent px-2 py-0.5 text-[10px] font-bold text-accent-ink">NEW</span>}
-                  </div>
+                  </Tilt>
                   <p className="max-w-full truncate text-xs">{c.name}</p>
                   <RarityBadge rarity={c.rarity} />
                 </li>

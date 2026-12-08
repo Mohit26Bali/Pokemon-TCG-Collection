@@ -13,6 +13,12 @@ if (!setId || !slug) {
 const IMG = 'https://images.scrydex.com/pokemon'
 const meta = JSON.parse(await readFile(`data/meta/${setId}.json`, 'utf8'))
 
+// Ids can hold symbols (the Unown cards are ex10-? and ex10-!), so they are encoded in URLs.
+const imageUrls = (id) => {
+  const k = encodeURIComponent(id)
+  return { small: `${IMG}/${k}/small`, medium: `${IMG}/${k}/medium`, large: `${IMG}/${k}/large` }
+}
+
 const decode = (s) =>
   s.replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"')
    .replace(/&lt;/g, '<').replace(/&gt;/g, '>')
@@ -20,7 +26,7 @@ const decode = (s) =>
 function parseRows(html) {
   const rows = html.match(/<a [^>]*class="group\/list-item[\s\S]*?<\/a>/g) ?? []
   return rows.map((row) => {
-    const href = row.match(/href="\/pokemon\/cards\/([^/]+)\/([^"?]+)\?variant=([A-Za-z0-9_-]+)"/)
+    const href = row.match(/href="\/pokemon\/cards\/([^/]+)\/([^"]+?)\?variant=([A-Za-z0-9_-]+)"/)
     const text = decode(row.replace(/<[^>]+>/g, '|')).replace(/\s+/g, ' ').replace(/\|[ |]*/g, '|')
     const parts = text.split('|').filter(Boolean)
     const rawRarity = parts[parts.indexOf('Rarity') + 1]
@@ -36,7 +42,7 @@ function parseRows(html) {
       name: parts[0],
       rarity,
       variant: href[3],
-      images: { small: `${IMG}/${id}/small`, medium: `${IMG}/${id}/medium`, large: `${IMG}/${id}/large` },
+      images: imageUrls(id),
     }
   })
 }
@@ -45,14 +51,41 @@ function parseRows(html) {
 // Keep reading until a page adds nothing new (or the set's total is reached).
 const cards = []
 const seen = new Set()
+let setPageMissing = false
 for (let page = 1; page <= 20; page++) {
   const url = `https://scrydex.com/pokemon/expansions/${slug}/${setId}${page > 1 ? `?page=${page}` : ''}`
   const res = await fetch(url, { headers: { 'User-Agent': 'pokemon-tcg-personal-project' } })
+  if (res.status === 404 && page === 1) { setPageMissing = true; break }
   if (!res.ok) throw new Error(`Set page ${page} returned ${res.status}`)
   const fresh = parseRows(await res.text()).filter((c) => !seen.has(c.id))
   if (fresh.length === 0) break
   for (const c of fresh) { seen.add(c.id); cards.push(c) }
-  if (cards.length >= meta.total) break
+  if (meta.total && cards.length >= meta.total) break
+}
+
+// Some set pages are broken on the site (Deoxys, ex8, returns 404) while the card pages still work.
+// Rebuild the set from card pages, numbered 1, 2, 3 ... until one is missing. Slower, so only a fallback.
+// The card page's title is "Name #number - Set"; its rarity follows a "Rarity" label.
+if (setPageMissing) {
+  console.warn(`Note: the set page for ${setId} is missing on the site; reading ${setId}-1, -2, ... from the card pages`)
+  for (let n = 1; n <= 1000; n++) {
+    const id = `${setId}-${n}`
+    const res = await fetch(`https://scrydex.com/pokemon/cards/card/${id}`, { headers: { 'User-Agent': 'pokemon-tcg-personal-project' } })
+    if (res.status === 404) break
+    if (!res.ok) throw new Error(`Card page ${id} returned ${res.status}`)
+    const html = await res.text()
+    const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? '')
+    const name = title.match(/^(.*?) #[^ ]+ - /)?.[1]
+    const text = decode(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, '|')).replace(/\s+/g, ' ').replace(/\|[ |]*/g, '|')
+    const rawRarity = text.match(/\|Rarity\|([^|]+)\|rarity\|/)?.[1]
+    if (!name || !rawRarity) throw new Error(`Could not read card page ${id}`)
+    const rarity = rawRarity === '—' ? (/ Energy$/.test(name) ? 'Energy' : 'Unrated') : rawRarity
+    const variant = html.match(/data-variant-name="([^"]*)"/)?.[1] ?? 'normal'
+    cards.push({ id, number: String(n), name, rarity, variant, images: imageUrls(id) })
+    await new Promise((r) => setTimeout(r, 120))
+  }
+  // The total is only known now; the facts file leaves it empty for such sets.
+  if (!meta.total) meta.total = cards.length
 }
 
 // Checks: the count matches the set's total, ids are unique, and the numbered cards run 1..N

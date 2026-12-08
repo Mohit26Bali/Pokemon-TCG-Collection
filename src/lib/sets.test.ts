@@ -16,7 +16,7 @@ describe.each(allSets.map((s) => [s.id, s] as const))('set data %s', (_id, set) 
   })
 
   it('points every card at images under its own id', () => {
-    for (const c of set.cards) expect(c.images.small).toBe(`https://images.scrydex.com/pokemon/${c.id}/small`)
+    for (const c of set.cards) expect(c.images.small).toBe(`https://images.scrydex.com/pokemon/${encodeURIComponent(c.id)}/small`)
   })
 
 })

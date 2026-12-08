@@ -1,0 +1,1754 @@
+{
+  "id": "ex10",
+  "name": "Unseen Forces",
+  "series": "EX",
+  "total": 145,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2005/08/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/ex10-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex10-symbol/symbol",
+  "cards": [
+    {
+      "id": "ex10-A",
+      "number": "A",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-A/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-A/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-A/large"
+      }
+    },
+    {
+      "id": "ex10-B",
+      "number": "B",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-B/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-B/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-B/large"
+      }
+    },
+    {
+      "id": "ex10-C",
+      "number": "C",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-C/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-C/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-C/large"
+      }
+    },
+    {
+      "id": "ex10-D",
+      "number": "D",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-D/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-D/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-D/large"
+      }
+    },
+    {
+      "id": "ex10-E",
+      "number": "E",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-E/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-E/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-E/large"
+      }
+    },
+    {
+      "id": "ex10-F",
+      "number": "F",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-F/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-F/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-F/large"
+      }
+    },
+    {
+      "id": "ex10-G",
+      "number": "G",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-G/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-G/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-G/large"
+      }
+    },
+    {
+      "id": "ex10-H",
+      "number": "H",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-H/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-H/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-H/large"
+      }
+    },
+    {
+      "id": "ex10-I",
+      "number": "I",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-I/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-I/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-I/large"
+      }
+    },
+    {
+      "id": "ex10-J",
+      "number": "J",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-J/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-J/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-J/large"
+      }
+    },
+    {
+      "id": "ex10-K",
+      "number": "K",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-K/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-K/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-K/large"
+      }
+    },
+    {
+      "id": "ex10-L",
+      "number": "L",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-L/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-L/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-L/large"
+      }
+    },
+    {
+      "id": "ex10-M",
+      "number": "M",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-M/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-M/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-M/large"
+      }
+    },
+    {
+      "id": "ex10-N",
+      "number": "N",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-N/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-N/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-N/large"
+      }
+    },
+    {
+      "id": "ex10-O",
+      "number": "O",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-O/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-O/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-O/large"
+      }
+    },
+    {
+      "id": "ex10-P",
+      "number": "P",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-P/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-P/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-P/large"
+      }
+    },
+    {
+      "id": "ex10-Q",
+      "number": "Q",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-Q/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-Q/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-Q/large"
+      }
+    },
+    {
+      "id": "ex10-R",
+      "number": "R",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-R/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-R/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-R/large"
+      }
+    },
+    {
+      "id": "ex10-S",
+      "number": "S",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-S/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-S/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-S/large"
+      }
+    },
+    {
+      "id": "ex10-T",
+      "number": "T",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-T/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-T/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-T/large"
+      }
+    },
+    {
+      "id": "ex10-U",
+      "number": "U",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-U/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-U/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-U/large"
+      }
+    },
+    {
+      "id": "ex10-V",
+      "number": "V",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-V/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-V/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-V/large"
+      }
+    },
+    {
+      "id": "ex10-W",
+      "number": "W",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-W/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-W/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-W/large"
+      }
+    },
+    {
+      "id": "ex10-X",
+      "number": "X",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-X/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-X/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-X/large"
+      }
+    },
+    {
+      "id": "ex10-Y",
+      "number": "Y",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-Y/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-Y/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-Y/large"
+      }
+    },
+    {
+      "id": "ex10-Z",
+      "number": "Z",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-Z/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-Z/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-Z/large"
+      }
+    },
+    {
+      "id": "ex10-!",
+      "number": "!",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-!/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-!/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-!/large"
+      }
+    },
+    {
+      "id": "ex10-?",
+      "number": "?",
+      "name": "Unown",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-%3F/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-%3F/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-%3F/large"
+      }
+    },
+    {
+      "id": "ex10-1",
+      "number": "1",
+      "name": "Ampharos",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-1/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-1/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-1/large"
+      }
+    },
+    {
+      "id": "ex10-2",
+      "number": "2",
+      "name": "Ariados",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-2/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-2/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-2/large"
+      }
+    },
+    {
+      "id": "ex10-3",
+      "number": "3",
+      "name": "Bellossom",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-3/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-3/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-3/large"
+      }
+    },
+    {
+      "id": "ex10-4",
+      "number": "4",
+      "name": "Feraligatr",
+      "rarity": "Rare Holo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-4/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-4/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-4/large"
+      }
+    },
+    {
+      "id": "ex10-5",
+      "number": "5",
+      "name": "Flareon",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-5/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-5/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-5/large"
+      }
+    },
+    {
+      "id": "ex10-6",
+      "number": "6",
+      "name": "Forretress",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-6/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-6/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-6/large"
+      }
+    },
+    {
+      "id": "ex10-7",
+      "number": "7",
+      "name": "Houndoom",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-7/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-7/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-7/large"
+      }
+    },
+    {
+      "id": "ex10-8",
+      "number": "8",
+      "name": "Jolteon",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-8/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-8/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-8/large"
+      }
+    },
+    {
+      "id": "ex10-9",
+      "number": "9",
+      "name": "Meganium",
+      "rarity": "Rare Holo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-9/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-9/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-9/large"
+      }
+    },
+    {
+      "id": "ex10-10",
+      "number": "10",
+      "name": "Octillery",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-10/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-10/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-10/large"
+      }
+    },
+    {
+      "id": "ex10-11",
+      "number": "11",
+      "name": "Poliwrath",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-11/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-11/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-11/large"
+      }
+    },
+    {
+      "id": "ex10-12",
+      "number": "12",
+      "name": "Porygon2",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-12/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-12/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-12/large"
+      }
+    },
+    {
+      "id": "ex10-13",
+      "number": "13",
+      "name": "Slowbro",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-13/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-13/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-13/large"
+      }
+    },
+    {
+      "id": "ex10-14",
+      "number": "14",
+      "name": "Slowking",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-14/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-14/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-14/large"
+      }
+    },
+    {
+      "id": "ex10-15",
+      "number": "15",
+      "name": "Sudowoodo",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-15/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-15/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-15/large"
+      }
+    },
+    {
+      "id": "ex10-16",
+      "number": "16",
+      "name": "Sunflora",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-16/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-16/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-16/large"
+      }
+    },
+    {
+      "id": "ex10-17",
+      "number": "17",
+      "name": "Typhlosion",
+      "rarity": "Rare Holo",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-17/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-17/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-17/large"
+      }
+    },
+    {
+      "id": "ex10-18",
+      "number": "18",
+      "name": "Ursaring",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-18/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-18/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-18/large"
+      }
+    },
+    {
+      "id": "ex10-19",
+      "number": "19",
+      "name": "Vaporeon",
+      "rarity": "Rare Holo",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-19/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-19/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-19/large"
+      }
+    },
+    {
+      "id": "ex10-20",
+      "number": "20",
+      "name": "Chansey",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-20/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-20/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-20/large"
+      }
+    },
+    {
+      "id": "ex10-21",
+      "number": "21",
+      "name": "Cleffa",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-21/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-21/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-21/large"
+      }
+    },
+    {
+      "id": "ex10-22",
+      "number": "22",
+      "name": "Electabuzz",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-22/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-22/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-22/large"
+      }
+    },
+    {
+      "id": "ex10-23",
+      "number": "23",
+      "name": "Elekid",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-23/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-23/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-23/large"
+      }
+    },
+    {
+      "id": "ex10-24",
+      "number": "24",
+      "name": "Hitmonchan",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-24/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-24/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-24/large"
+      }
+    },
+    {
+      "id": "ex10-25",
+      "number": "25",
+      "name": "Hitmonlee",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-25/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-25/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-25/large"
+      }
+    },
+    {
+      "id": "ex10-26",
+      "number": "26",
+      "name": "Hitmontop",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-26/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-26/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-26/large"
+      }
+    },
+    {
+      "id": "ex10-27",
+      "number": "27",
+      "name": "Ho-Oh",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-27/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-27/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-27/large"
+      }
+    },
+    {
+      "id": "ex10-28",
+      "number": "28",
+      "name": "Jynx",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-28/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-28/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-28/large"
+      }
+    },
+    {
+      "id": "ex10-29",
+      "number": "29",
+      "name": "Lugia",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-29/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-29/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-29/large"
+      }
+    },
+    {
+      "id": "ex10-30",
+      "number": "30",
+      "name": "Murkrow",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-30/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-30/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-30/large"
+      }
+    },
+    {
+      "id": "ex10-31",
+      "number": "31",
+      "name": "Smoochum",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-31/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-31/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-31/large"
+      }
+    },
+    {
+      "id": "ex10-32",
+      "number": "32",
+      "name": "Stantler",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-32/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-32/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-32/large"
+      }
+    },
+    {
+      "id": "ex10-33",
+      "number": "33",
+      "name": "Tyrogue",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-33/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-33/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-33/large"
+      }
+    },
+    {
+      "id": "ex10-34",
+      "number": "34",
+      "name": "Aipom",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-34/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-34/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-34/large"
+      }
+    },
+    {
+      "id": "ex10-35",
+      "number": "35",
+      "name": "Bayleef",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-35/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-35/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-35/large"
+      }
+    },
+    {
+      "id": "ex10-36",
+      "number": "36",
+      "name": "Clefable",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-36/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-36/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-36/large"
+      }
+    },
+    {
+      "id": "ex10-37",
+      "number": "37",
+      "name": "Corsola",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-37/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-37/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-37/large"
+      }
+    },
+    {
+      "id": "ex10-38",
+      "number": "38",
+      "name": "Croconaw",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-38/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-38/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-38/large"
+      }
+    },
+    {
+      "id": "ex10-39",
+      "number": "39",
+      "name": "Granbull",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-39/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-39/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-39/large"
+      }
+    },
+    {
+      "id": "ex10-40",
+      "number": "40",
+      "name": "Lanturn",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-40/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-40/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-40/large"
+      }
+    },
+    {
+      "id": "ex10-41",
+      "number": "41",
+      "name": "Magcargo",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-41/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-41/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-41/large"
+      }
+    },
+    {
+      "id": "ex10-42",
+      "number": "42",
+      "name": "Miltank",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-42/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-42/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-42/large"
+      }
+    },
+    {
+      "id": "ex10-43",
+      "number": "43",
+      "name": "Noctowl",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-43/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-43/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-43/large"
+      }
+    },
+    {
+      "id": "ex10-44",
+      "number": "44",
+      "name": "Quagsire",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-44/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-44/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-44/large"
+      }
+    },
+    {
+      "id": "ex10-45",
+      "number": "45",
+      "name": "Quilava",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-45/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-45/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-45/large"
+      }
+    },
+    {
+      "id": "ex10-46",
+      "number": "46",
+      "name": "Scyther",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-46/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-46/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-46/large"
+      }
+    },
+    {
+      "id": "ex10-47",
+      "number": "47",
+      "name": "Shuckle",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-47/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-47/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-47/large"
+      }
+    },
+    {
+      "id": "ex10-48",
+      "number": "48",
+      "name": "Smeargle",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-48/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-48/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-48/large"
+      }
+    },
+    {
+      "id": "ex10-49",
+      "number": "49",
+      "name": "Xatu",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-49/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-49/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-49/large"
+      }
+    },
+    {
+      "id": "ex10-50",
+      "number": "50",
+      "name": "Yanma",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-50/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-50/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-50/large"
+      }
+    },
+    {
+      "id": "ex10-51",
+      "number": "51",
+      "name": "Chikorita",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-51/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-51/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-51/large"
+      }
+    },
+    {
+      "id": "ex10-52",
+      "number": "52",
+      "name": "Chinchou",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-52/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-52/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-52/large"
+      }
+    },
+    {
+      "id": "ex10-53",
+      "number": "53",
+      "name": "Clefairy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-53/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-53/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-53/large"
+      }
+    },
+    {
+      "id": "ex10-54",
+      "number": "54",
+      "name": "Cyndaquil",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-54/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-54/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-54/large"
+      }
+    },
+    {
+      "id": "ex10-55",
+      "number": "55",
+      "name": "Eevee",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-55/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-55/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-55/large"
+      }
+    },
+    {
+      "id": "ex10-56",
+      "number": "56",
+      "name": "Flaaffy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-56/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-56/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-56/large"
+      }
+    },
+    {
+      "id": "ex10-57",
+      "number": "57",
+      "name": "Gligar",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-57/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-57/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-57/large"
+      }
+    },
+    {
+      "id": "ex10-58",
+      "number": "58",
+      "name": "Gloom",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-58/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-58/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-58/large"
+      }
+    },
+    {
+      "id": "ex10-59",
+      "number": "59",
+      "name": "Hoothoot",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-59/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-59/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-59/large"
+      }
+    },
+    {
+      "id": "ex10-60",
+      "number": "60",
+      "name": "Houndour",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-60/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-60/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-60/large"
+      }
+    },
+    {
+      "id": "ex10-61",
+      "number": "61",
+      "name": "Larvitar",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-61/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-61/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-61/large"
+      }
+    },
+    {
+      "id": "ex10-62",
+      "number": "62",
+      "name": "Mareep",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-62/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-62/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-62/large"
+      }
+    },
+    {
+      "id": "ex10-63",
+      "number": "63",
+      "name": "Natu",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-63/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-63/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-63/large"
+      }
+    },
+    {
+      "id": "ex10-64",
+      "number": "64",
+      "name": "Oddish",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-64/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-64/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-64/large"
+      }
+    },
+    {
+      "id": "ex10-65",
+      "number": "65",
+      "name": "Onix",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-65/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-65/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-65/large"
+      }
+    },
+    {
+      "id": "ex10-66",
+      "number": "66",
+      "name": "Pineco",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-66/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-66/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-66/large"
+      }
+    },
+    {
+      "id": "ex10-67",
+      "number": "67",
+      "name": "Poliwag",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-67/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-67/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-67/large"
+      }
+    },
+    {
+      "id": "ex10-68",
+      "number": "68",
+      "name": "Poliwhirl",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-68/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-68/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-68/large"
+      }
+    },
+    {
+      "id": "ex10-69",
+      "number": "69",
+      "name": "Porygon",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-69/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-69/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-69/large"
+      }
+    },
+    {
+      "id": "ex10-70",
+      "number": "70",
+      "name": "Pupitar",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-70/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-70/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-70/large"
+      }
+    },
+    {
+      "id": "ex10-71",
+      "number": "71",
+      "name": "Remoraid",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-71/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-71/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-71/large"
+      }
+    },
+    {
+      "id": "ex10-72",
+      "number": "72",
+      "name": "Slowpoke",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-72/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-72/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-72/large"
+      }
+    },
+    {
+      "id": "ex10-73",
+      "number": "73",
+      "name": "Slugma",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-73/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-73/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-73/large"
+      }
+    },
+    {
+      "id": "ex10-74",
+      "number": "74",
+      "name": "Snubbull",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-74/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-74/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-74/large"
+      }
+    },
+    {
+      "id": "ex10-75",
+      "number": "75",
+      "name": "Spinarak",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-75/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-75/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-75/large"
+      }
+    },
+    {
+      "id": "ex10-76",
+      "number": "76",
+      "name": "Sunkern",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-76/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-76/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-76/large"
+      }
+    },
+    {
+      "id": "ex10-77",
+      "number": "77",
+      "name": "Teddiursa",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-77/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-77/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-77/large"
+      }
+    },
+    {
+      "id": "ex10-78",
+      "number": "78",
+      "name": "Totodile",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-78/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-78/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-78/large"
+      }
+    },
+    {
+      "id": "ex10-79",
+      "number": "79",
+      "name": "Wooper",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-79/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-79/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-79/large"
+      }
+    },
+    {
+      "id": "ex10-80",
+      "number": "80",
+      "name": "Curse Powder",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-80/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-80/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-80/large"
+      }
+    },
+    {
+      "id": "ex10-81",
+      "number": "81",
+      "name": "Energy Recycle System",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-81/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-81/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-81/large"
+      }
+    },
+    {
+      "id": "ex10-82",
+      "number": "82",
+      "name": "Energy Removal 2",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-82/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-82/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-82/large"
+      }
+    },
+    {
+      "id": "ex10-83",
+      "number": "83",
+      "name": "Energy Root",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-83/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-83/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-83/large"
+      }
+    },
+    {
+      "id": "ex10-84",
+      "number": "84",
+      "name": "Energy Switch",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-84/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-84/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-84/large"
+      }
+    },
+    {
+      "id": "ex10-85",
+      "number": "85",
+      "name": "Fluffy Berry",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-85/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-85/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-85/large"
+      }
+    },
+    {
+      "id": "ex10-86",
+      "number": "86",
+      "name": "Mary's Request",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-86/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-86/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-86/large"
+      }
+    },
+    {
+      "id": "ex10-87",
+      "number": "87",
+      "name": "Poké Ball",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-87/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-87/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-87/large"
+      }
+    },
+    {
+      "id": "ex10-88",
+      "number": "88",
+      "name": "Pokémon Reversal",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-88/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-88/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-88/large"
+      }
+    },
+    {
+      "id": "ex10-89",
+      "number": "89",
+      "name": "Professor Elm's Training Method",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-89/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-89/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-89/large"
+      }
+    },
+    {
+      "id": "ex10-90",
+      "number": "90",
+      "name": "Protective Orb",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-90/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-90/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-90/large"
+      }
+    },
+    {
+      "id": "ex10-91",
+      "number": "91",
+      "name": "Sitrus Berry",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-91/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-91/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-91/large"
+      }
+    },
+    {
+      "id": "ex10-92",
+      "number": "92",
+      "name": "Solid Rage",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-92/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-92/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-92/large"
+      }
+    },
+    {
+      "id": "ex10-93",
+      "number": "93",
+      "name": "Warp Point",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-93/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-93/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-93/large"
+      }
+    },
+    {
+      "id": "ex10-94",
+      "number": "94",
+      "name": "Energy Search",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-94/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-94/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-94/large"
+      }
+    },
+    {
+      "id": "ex10-95",
+      "number": "95",
+      "name": "Potion",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-95/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-95/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-95/large"
+      }
+    },
+    {
+      "id": "ex10-96",
+      "number": "96",
+      "name": "Darkness Energy",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-96/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-96/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-96/large"
+      }
+    },
+    {
+      "id": "ex10-97",
+      "number": "97",
+      "name": "Metal Energy",
+      "rarity": "Rare",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-97/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-97/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-97/large"
+      }
+    },
+    {
+      "id": "ex10-98",
+      "number": "98",
+      "name": "Boost Energy",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-98/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-98/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-98/large"
+      }
+    },
+    {
+      "id": "ex10-99",
+      "number": "99",
+      "name": "Cyclone Energy",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-99/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-99/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-99/large"
+      }
+    },
+    {
+      "id": "ex10-100",
+      "number": "100",
+      "name": "Warp Energy",
+      "rarity": "Uncommon",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-100/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-100/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-100/large"
+      }
+    },
+    {
+      "id": "ex10-101",
+      "number": "101",
+      "name": "Blissey ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-101/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-101/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-101/large"
+      }
+    },
+    {
+      "id": "ex10-102",
+      "number": "102",
+      "name": "Espeon ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-102/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-102/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-102/large"
+      }
+    },
+    {
+      "id": "ex10-103",
+      "number": "103",
+      "name": "Feraligatr ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-103/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-103/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-103/large"
+      }
+    },
+    {
+      "id": "ex10-104",
+      "number": "104",
+      "name": "Ho-Oh ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-104/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-104/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-104/large"
+      }
+    },
+    {
+      "id": "ex10-105",
+      "number": "105",
+      "name": "Lugia ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-105/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-105/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-105/large"
+      }
+    },
+    {
+      "id": "ex10-106",
+      "number": "106",
+      "name": "Meganium ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-106/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-106/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-106/large"
+      }
+    },
+    {
+      "id": "ex10-107",
+      "number": "107",
+      "name": "Politoed ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-107/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-107/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-107/large"
+      }
+    },
+    {
+      "id": "ex10-108",
+      "number": "108",
+      "name": "Scizor ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-108/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-108/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-108/large"
+      }
+    },
+    {
+      "id": "ex10-109",
+      "number": "109",
+      "name": "Steelix ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-109/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-109/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-109/large"
+      }
+    },
+    {
+      "id": "ex10-110",
+      "number": "110",
+      "name": "Typhlosion ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-110/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-110/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-110/large"
+      }
+    },
+    {
+      "id": "ex10-111",
+      "number": "111",
+      "name": "Tyranitar ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-111/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-111/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-111/large"
+      }
+    },
+    {
+      "id": "ex10-112",
+      "number": "112",
+      "name": "Umbreon ex",
+      "rarity": "Rare Holo EX",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-112/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-112/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-112/large"
+      }
+    },
+    {
+      "id": "ex10-113",
+      "number": "113",
+      "name": "Entei ☆",
+      "rarity": "Rare Holo Star",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-113/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-113/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-113/large"
+      }
+    },
+    {
+      "id": "ex10-114",
+      "number": "114",
+      "name": "Raikou ☆",
+      "rarity": "Rare Holo Star",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-114/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-114/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-114/large"
+      }
+    },
+    {
+      "id": "ex10-115",
+      "number": "115",
+      "name": "Suicune ☆",
+      "rarity": "Rare Holo Star",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-115/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-115/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-115/large"
+      }
+    },
+    {
+      "id": "ex10-116",
+      "number": "116",
+      "name": "Rocket's Persian ex",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-116/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-116/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-116/large"
+      }
+    },
+    {
+      "id": "ex10-117",
+      "number": "117",
+      "name": "Celebi ex",
+      "rarity": "Rare Secret",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/ex10-117/small",
+        "medium": "https://images.scrydex.com/pokemon/ex10-117/medium",
+        "large": "https://images.scrydex.com/pokemon/ex10-117/large"
+      }
+    }
+  ]
+}

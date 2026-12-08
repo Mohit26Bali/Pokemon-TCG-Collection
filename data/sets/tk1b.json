@@ -1,0 +1,135 @@
+{
+  "id": "tk1b",
+  "name": "EX Trainer Kit Latios",
+  "series": "EX",
+  "total": 10,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2004/06/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/tk1b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk1b-symbol/symbol",
+  "cards": [
+    {
+      "id": "tk1b-1",
+      "number": "1",
+      "name": "Electrike",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1b-1/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1b-1/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1b-1/large"
+      }
+    },
+    {
+      "id": "tk1b-2",
+      "number": "2",
+      "name": "Latios",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1b-2/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1b-2/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1b-2/large"
+      }
+    },
+    {
+      "id": "tk1b-3",
+      "number": "3",
+      "name": "Linoone",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1b-3/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1b-3/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1b-3/large"
+      }
+    },
+    {
+      "id": "tk1b-4",
+      "number": "4",
+      "name": "Magnemite",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1b-4/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1b-4/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1b-4/large"
+      }
+    },
+    {
+      "id": "tk1b-5",
+      "number": "5",
+      "name": "Magneton",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1b-5/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1b-5/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1b-5/large"
+      }
+    },
+    {
+      "id": "tk1b-6",
+      "number": "6",
+      "name": "Pikachu",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1b-6/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1b-6/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1b-6/large"
+      }
+    },
+    {
+      "id": "tk1b-7",
+      "number": "7",
+      "name": "Zigzagoon",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1b-7/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1b-7/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1b-7/large"
+      }
+    },
+    {
+      "id": "tk1b-8",
+      "number": "8",
+      "name": "Potion",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1b-8/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1b-8/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1b-8/large"
+      }
+    },
+    {
+      "id": "tk1b-9",
+      "number": "9",
+      "name": "Energy Search",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1b-9/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1b-9/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1b-9/large"
+      }
+    },
+    {
+      "id": "tk1b-10",
+      "number": "10",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1b-10/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1b-10/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1b-10/large"
+      }
+    }
+  ],
+  "packable": false
+}

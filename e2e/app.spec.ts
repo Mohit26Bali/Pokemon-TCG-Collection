@@ -11,7 +11,10 @@ test.beforeEach(async ({ page }) => {
 test('lists sets grouped by series, newest series first', async ({ page }) => {
   await page.goto('/')
   const series = await page.getByRole('heading', { level: 2 }).allInnerTexts()
-  expect(series.slice(0, 3).map((s) => s.toLowerCase())).toEqual(['mega evolution', 'neo', 'gym'])
+  const names = series.map((s) => s.toLowerCase())
+  expect(names[0]).toBe('mega evolution')
+  expect(names.at(-1)).toBe('base')
+  expect(names.indexOf('neo')).toBeLessThan(names.indexOf('gym'))
   await expect(page.getByRole('link', { name: /Delta Reign\s+2026\/11\/06/ })).toBeVisible()
   await expect(page.getByRole('link', { name: /Neo Genesis\s+2000\/12\/16/ })).toBeVisible()
 })

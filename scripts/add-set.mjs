@@ -62,15 +62,25 @@ if (args[0] === '--series') {
 const failed = []
 for (const s of wanted) {
   try {
-    const page = await get(`https://scrydex.com/pokemon/expansions/${s.slug}/${s.id}`)
-    const text = decode(page.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, '|')).replace(/\s+/g, ' ').replace(/\|[ |]*/g, '|')
-    const head = text.match(new RegExp(String.raw`\|${s.id}\|[^|]*\|([^|]+)\|[^|]*\|([\d,]+) cards`))
-    if (!head) throw new Error('could not read the set header (series and card count)')
-    const total = Number(head[2].replace(/,/g, ''))
+    // A few set pages are broken on the site (404); then series comes from the index and the
+    // total is counted later from the card pages.
+    const pageRes = await fetch(`https://scrydex.com/pokemon/expansions/${s.slug}/${s.id}`, { headers: UA })
+    let series = s.series
+    let total = null
+    if (pageRes.ok) {
+      const page = await pageRes.text()
+      const text = decode(page.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, '|')).replace(/\s+/g, ' ').replace(/\|[ |]*/g, '|')
+      const head = text.match(new RegExp(String.raw`\|${s.id}\|[^|]*\|([^|]+)\|[^|]*\|([\d,]+) cards`))
+      if (!head) throw new Error('could not read the set header (series and card count)')
+      series = decode(head[1].trim())
+      total = Number(head[2].replace(/,/g, ''))
+    } else if (pageRes.status !== 404) {
+      throw new Error(`set page returned ${pageRes.status}`)
+    }
     const meta = {
       id: s.id,
       name: s.name,
-      series: decode(head[1].trim()),
+      series,
       total,
       language: 'English',
       language_code: 'EN',

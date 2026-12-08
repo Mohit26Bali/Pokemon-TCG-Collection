@@ -1,0 +1,135 @@
+{
+  "id": "tk1a",
+  "name": "EX Trainer Kit Latias",
+  "series": "EX",
+  "total": 10,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2004/06/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/tk1a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk1a-symbol/symbol",
+  "cards": [
+    {
+      "id": "tk1a-1",
+      "number": "1",
+      "name": "Bagon",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1a-1/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1a-1/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1a-1/large"
+      }
+    },
+    {
+      "id": "tk1a-2",
+      "number": "2",
+      "name": "Combusken",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1a-2/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1a-2/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1a-2/large"
+      }
+    },
+    {
+      "id": "tk1a-3",
+      "number": "3",
+      "name": "Delcatty",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1a-3/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1a-3/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1a-3/large"
+      }
+    },
+    {
+      "id": "tk1a-4",
+      "number": "4",
+      "name": "Latias",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1a-4/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1a-4/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1a-4/large"
+      }
+    },
+    {
+      "id": "tk1a-5",
+      "number": "5",
+      "name": "Numel",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1a-5/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1a-5/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1a-5/large"
+      }
+    },
+    {
+      "id": "tk1a-6",
+      "number": "6",
+      "name": "Skitty",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1a-6/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1a-6/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1a-6/large"
+      }
+    },
+    {
+      "id": "tk1a-7",
+      "number": "7",
+      "name": "Torchic",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1a-7/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1a-7/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1a-7/large"
+      }
+    },
+    {
+      "id": "tk1a-8",
+      "number": "8",
+      "name": "Potion",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1a-8/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1a-8/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1a-8/large"
+      }
+    },
+    {
+      "id": "tk1a-9",
+      "number": "9",
+      "name": "Energy Search",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1a-9/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1a-9/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1a-9/large"
+      }
+    },
+    {
+      "id": "tk1a-10",
+      "number": "10",
+      "name": "Fire Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk1a-10/small",
+        "medium": "https://images.scrydex.com/pokemon/tk1a-10/medium",
+        "large": "https://images.scrydex.com/pokemon/tk1a-10/large"
+      }
+    }
+  ],
+  "packable": false
+}

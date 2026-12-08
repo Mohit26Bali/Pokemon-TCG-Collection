@@ -1,0 +1,159 @@
+{
+  "id": "tk2a",
+  "name": "EX Trainer Kit 2 Plusle",
+  "series": "EX",
+  "total": 12,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2006/03/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/tk2a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk2a-symbol/symbol",
+  "cards": [
+    {
+      "id": "tk2a-1",
+      "number": "1",
+      "name": "Beldum",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-1/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-1/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-1/large"
+      }
+    },
+    {
+      "id": "tk2a-2",
+      "number": "2",
+      "name": "Electrike",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-2/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-2/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-2/large"
+      }
+    },
+    {
+      "id": "tk2a-3",
+      "number": "3",
+      "name": "Grumpig",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-3/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-3/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-3/large"
+      }
+    },
+    {
+      "id": "tk2a-4",
+      "number": "4",
+      "name": "Meowth",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-4/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-4/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-4/large"
+      }
+    },
+    {
+      "id": "tk2a-5",
+      "number": "5",
+      "name": "Metang",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-5/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-5/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-5/large"
+      }
+    },
+    {
+      "id": "tk2a-6",
+      "number": "6",
+      "name": "Plusle",
+      "rarity": "Rare",
+      "variant": "holofoil",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-6/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-6/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-6/large"
+      }
+    },
+    {
+      "id": "tk2a-7",
+      "number": "7",
+      "name": "Spoink",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-7/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-7/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-7/large"
+      }
+    },
+    {
+      "id": "tk2a-8",
+      "number": "8",
+      "name": "Energy Search",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-8/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-8/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-8/large"
+      }
+    },
+    {
+      "id": "tk2a-9",
+      "number": "9",
+      "name": "Potion",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-9/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-9/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-9/large"
+      }
+    },
+    {
+      "id": "tk2a-10",
+      "number": "10",
+      "name": "Professor Cozmo's Discovery",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-10/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-10/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-10/large"
+      }
+    },
+    {
+      "id": "tk2a-11",
+      "number": "11",
+      "name": "Lightning Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-11/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-11/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-11/large"
+      }
+    },
+    {
+      "id": "tk2a-12",
+      "number": "12",
+      "name": "Psychic Energy",
+      "rarity": "Common",
+      "variant": "normal",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/tk2a-12/small",
+        "medium": "https://images.scrydex.com/pokemon/tk2a-12/medium",
+        "large": "https://images.scrydex.com/pokemon/tk2a-12/large"
+      }
+    }
+  ],
+  "packable": false
+}

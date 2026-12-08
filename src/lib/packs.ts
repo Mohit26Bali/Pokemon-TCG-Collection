@@ -14,7 +14,7 @@ export const PACK_SLOTS: readonly Slot[] = [
   { Common: 1 },
   { Uncommon: 60, Common: 40 },
   // Slot 4: usually an Uncommon, sometimes a Rare, rarely better.
-  { Common: 20, Uncommon: 55, Rare: 20, 'Double Rare': 4, 'Ultra Rare': 1 },
+  { Common: 20, Uncommon: 55, Rare: 20, 'Double Rare': 4, 'Ultra Rare': 1, 'Pikachu Rare': 3 },
   // Slot 5: the best chance of a hit, but still often a plain card.
   {
     Common: 15,
@@ -25,6 +25,9 @@ export const PACK_SLOTS: readonly Slot[] = [
     'Illustration Rare': 6,
     'Special Illustration Rare': 3.5,
     'Mega Hyper Rare': 0.5,
+    'Pikachu Rare': 8,
+    'Futuristic Rare': 1.2,
+    'RGB Rare': 0.3,
   },
 ]
 

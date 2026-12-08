@@ -28,7 +28,7 @@ export function CollectionPage() {
       <div className="mb-6 flex flex-wrap gap-3">
         <label className="flex flex-col gap-1 text-xs text-muted">
           Set
-          <select className="field" value={setId} onChange={(e) => setSetId(e.target.value)}>
+          <select className="field" value={setId} onChange={(e) => { setSetId(e.target.value); setRarity('') }}>
             {sets.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
           </select>
         </label>
@@ -36,7 +36,7 @@ export function CollectionPage() {
           Rarity
           <select className="field" value={rarity} onChange={(e) => setRarity(e.target.value)}>
             <option value="">All rarities</option>
-            {RARITY_ORDER.map((r) => <option key={r}>{r}</option>)}
+            {RARITY_ORDER.filter((r) => set?.cards.some((c) => c.rarity === r)).map((r) => <option key={r}>{r}</option>)}
           </select>
         </label>
         <label className="flex min-w-48 flex-1 flex-col gap-1 text-xs text-muted">

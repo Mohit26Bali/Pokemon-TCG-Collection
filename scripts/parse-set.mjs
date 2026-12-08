@@ -43,12 +43,15 @@ for (const row of rows) {
   })
 }
 
-// Checks: the count matches the set's total and ids are unique and in order.
+// Checks: the count matches the set's total, ids are unique, and the numbered cards run 1..N
+// with no gaps. Some sets also have lettered cards (e.g. me55-R), so ids need not all be numbers.
 const ids = new Set(cards.map((c) => c.id))
 const problems = []
 if (cards.length !== meta.total) problems.push(`expected ${meta.total} cards, parsed ${cards.length}`)
 if (ids.size !== cards.length) problems.push('duplicate ids')
-for (let n = 1; n <= meta.total; n++) if (!ids.has(`${setId}-${n}`)) problems.push(`missing ${setId}-${n}`)
+const numbered = cards.map((c) => c.id.slice(setId.length + 1)).filter((n) => /^\d+$/.test(n)).map(Number)
+const max = Math.max(0, ...numbered)
+for (let n = 1; n <= max; n++) if (!ids.has(`${setId}-${n}`)) problems.push(`missing ${setId}-${n}`)
 if (problems.length) {
   console.error('Problems:\n- ' + problems.join('\n- '))
   process.exit(1)

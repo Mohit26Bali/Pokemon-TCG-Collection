@@ -12,11 +12,18 @@ const STYLES: Record<string, RarityStyle> = {
   'Ultra Rare': { tier: 3, label: 'Ultra Rare', color: 'var(--color-r-ultra)' },
   'Illustration Rare': { tier: 4, label: 'Illustration Rare', color: 'var(--color-r-illustration)' },
   'Special Illustration Rare': { tier: 5, label: 'Special Illustration', color: 'var(--color-r-special)' },
+  'Pikachu Rare': { tier: 3, label: 'Pikachu Rare', color: 'var(--color-r-pikachu)' },
+  'Futuristic Rare': { tier: 5, label: 'Futuristic Rare', color: 'var(--color-r-futuristic)' },
   'Mega Hyper Rare': { tier: 6, label: 'Mega Hyper Rare', color: 'var(--color-r-mega)' },
+  'RGB Rare': { tier: 6, label: 'RGB Rare', color: 'var(--color-r-rgb)' },
 }
 
 export function rarityStyle(rarity: string): RarityStyle {
   return STYLES[rarity] ?? { tier: 0, label: rarity, color: 'var(--color-r-common)' }
 }
 
-export const RARITY_ORDER = Object.keys(STYLES)
+export const RARITY_ORDER = Object.keys(STYLES).sort((a, b) => STYLES[a].tier - STYLES[b].tier)
+
+export function isKnownRarity(rarity: string): boolean {
+  return rarity in STYLES
+}

@@ -13,8 +13,8 @@ export function PacksPage() {
               to={`/open/${s.id}`}
               className="panel group flex h-full flex-col gap-4 p-5 transition-colors hover:border-accent"
             >
-              <div className="grid h-28 place-items-center rounded-xl bg-raised p-4">
-                <img src={s.logo} alt="" className="max-h-full max-w-full object-contain" loading="lazy" />
+              <div className="h-28 overflow-hidden rounded-xl bg-raised p-3">
+                <img src={s.logo} alt="" className="h-full w-full object-contain" loading="lazy" />
               </div>
               <div>
                 <h2 className="text-lg font-semibold">{s.name}</h2>

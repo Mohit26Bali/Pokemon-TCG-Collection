@@ -11,6 +11,7 @@ const STYLES: Record<string, RarityStyle> = {
   'Double Rare': { tier: 2, label: 'Double Rare', color: 'var(--color-r-double)' },
   'Ultra Rare': { tier: 3, label: 'Ultra Rare', color: 'var(--color-r-ultra)' },
   'Illustration Rare': { tier: 4, label: 'Illustration Rare', color: 'var(--color-r-illustration)' },
+  'Mega Attack Rare': { tier: 4, label: 'Mega Attack Rare', color: 'var(--color-r-mega-attack)' },
   'Special Illustration Rare': { tier: 5, label: 'Special Illustration', color: 'var(--color-r-special)' },
   'Pikachu Rare': { tier: 3, label: 'Pikachu Rare', color: 'var(--color-r-pikachu)' },
   'Futuristic Rare': { tier: 5, label: 'Futuristic Rare', color: 'var(--color-r-futuristic)' },

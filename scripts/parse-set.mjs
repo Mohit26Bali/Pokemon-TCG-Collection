@@ -13,34 +13,43 @@ if (!setId || !slug) {
 const IMG = 'https://images.scrydex.com/pokemon'
 const meta = JSON.parse(await readFile(`data/meta/${setId}.json`, 'utf8'))
 
-const res = await fetch(`https://scrydex.com/pokemon/expansions/${slug}/${setId}`, {
-  headers: { 'User-Agent': 'pokemon-tcg-personal-project' },
-})
-if (!res.ok) throw new Error(`Set page returned ${res.status}`)
-const html = await res.text()
-
 const decode = (s) =>
   s.replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"')
    .replace(/&lt;/g, '<').replace(/&gt;/g, '>')
 
-const rows = html.match(/<a [^>]*class="group\/list-item[\s\S]*?<\/a>/g) ?? []
-const cards = []
-for (const row of rows) {
-  const href = row.match(/href="\/pokemon\/cards\/([^/]+)\/([^"?]+)\?variant=([a-z]+)"/)
-  const text = decode(row.replace(/<[^>]+>/g, '|')).replace(/\s+/g, ' ').replace(/\|[ |]*/g, '|')
-  const parts = text.split('|').filter(Boolean)
-  const number = parts[1]?.replace('#', '')
-  const rarity = parts[parts.indexOf('Rarity') + 1]
-  if (!href || !number || !rarity) throw new Error(`Could not parse row: ${text.slice(0, 120)}`)
-  const id = href[2]
-  cards.push({
-    id,
-    number,
-    name: parts[0],
-    rarity,
-    variant: href[3],
-    images: { small: `${IMG}/${id}/small`, medium: `${IMG}/${id}/medium`, large: `${IMG}/${id}/large` },
+function parseRows(html) {
+  const rows = html.match(/<a [^>]*class="group\/list-item[\s\S]*?<\/a>/g) ?? []
+  return rows.map((row) => {
+    const href = row.match(/href="\/pokemon\/cards\/([^/]+)\/([^"?]+)\?variant=([a-z]+)"/)
+    const text = decode(row.replace(/<[^>]+>/g, '|')).replace(/\s+/g, ' ').replace(/\|[ |]*/g, '|')
+    const parts = text.split('|').filter(Boolean)
+    const number = parts[1]?.replace('#', '')
+    const rarity = parts[parts.indexOf('Rarity') + 1]
+    if (!href || !number || !rarity) throw new Error(`Could not parse row: ${text.slice(0, 120)}`)
+    const id = href[2]
+    return {
+      id,
+      number,
+      name: parts[0],
+      rarity,
+      variant: href[3],
+      images: { small: `${IMG}/${id}/small`, medium: `${IMG}/${id}/medium`, large: `${IMG}/${id}/large` },
+    }
   })
+}
+
+// The set page lists up to 250 cards at a time; larger sets continue on ?page=2, 3 ...
+// Keep reading until a page adds nothing new (or the set's total is reached).
+const cards = []
+const seen = new Set()
+for (let page = 1; page <= 20; page++) {
+  const url = `https://scrydex.com/pokemon/expansions/${slug}/${setId}${page > 1 ? `?page=${page}` : ''}`
+  const res = await fetch(url, { headers: { 'User-Agent': 'pokemon-tcg-personal-project' } })
+  if (!res.ok) throw new Error(`Set page ${page} returned ${res.status}`)
+  const fresh = parseRows(await res.text()).filter((c) => !seen.has(c.id))
+  if (fresh.length === 0) break
+  for (const c of fresh) { seen.add(c.id); cards.push(c) }
+  if (cards.length >= meta.total) break
 }
 
 // Checks: the count matches the set's total, ids are unique, and the numbered cards run 1..N

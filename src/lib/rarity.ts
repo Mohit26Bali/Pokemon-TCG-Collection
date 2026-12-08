@@ -10,6 +10,8 @@ const STYLES: Record<string, RarityStyle> = {
   Energy: { tier: 0, label: 'Energy', color: 'var(--color-r-common)' },
   Unrated: { tier: 0, label: 'Unrated', color: 'var(--color-r-common)' },
   'Rare Holo': { tier: 3, label: 'Rare Holo', color: 'var(--color-r-holo)' },
+  'Rare Holo EX': { tier: 4, label: 'Rare Holo EX', color: 'var(--color-r-holo-ex)' },
+  'Rare Holo Star': { tier: 5, label: 'Rare Holo Star', color: 'var(--color-r-star)' },
   'Rare Shining': { tier: 5, label: 'Rare Shining', color: 'var(--color-r-shining)' },
   'Rare Secret': { tier: 5, label: 'Rare Secret', color: 'var(--color-r-special)' },
   Promo: { tier: 1, label: 'Promo', color: 'var(--color-r-rare)' },

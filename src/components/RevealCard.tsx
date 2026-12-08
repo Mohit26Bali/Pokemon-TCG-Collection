@@ -35,11 +35,8 @@ export function RevealCard({ card, revealed, effects, onTap }: Props) {
         aria-label={revealed ? `${card.name}, ${style.label}. Tap for next` : 'Reveal card'}
       >
         <span className="flip-inner block">
-          <span className="flip-face flip-back grid place-items-center border border-line bg-gradient-to-br from-raised to-surface">
-            <span className="grid size-20 place-items-center rounded-full border-2 border-accent/60 text-accent" aria-hidden>
-              <span className="size-8 rounded-full border-2 border-accent/60" />
-            </span>
-            <span className="absolute bottom-5 text-sm font-medium text-muted">Tap to reveal</span>
+          <span className="flip-face flip-back bg-transparent">
+            <img src="/images/card-back.webp" alt="" className="h-full w-full object-fill" draggable={false} />
           </span>
           <span className="flip-face flip-front flip-frame bg-raised">
             {failed ? (

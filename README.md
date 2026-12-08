@@ -57,3 +57,8 @@ In development only, `/open/<setId>?seed=<number>` reproduces the same pack, whi
   publishing this app publicly.
 - The scraper reads public set pages. If the site's markup changes, `scripts/parse-set.mjs` will fail
   loudly rather than write bad data.
+
+## Credits
+
+- The card back (`public/images/card-back.webp`) is artwork by AtomicmonkeyTCG (deviantart.com), used here
+  as a personal-project placeholder. Get the artist's permission, or replace it, before publishing.

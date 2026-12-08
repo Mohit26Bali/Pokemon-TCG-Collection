@@ -28,7 +28,7 @@ export function RevealCard({ card, revealed, effects, onTap }: Props) {
       <button
         type="button"
         onClick={onTap}
-        className="flip block aspect-[5/7] w-[min(72vw,17rem)] cursor-pointer rounded-2xl"
+        className="flip block aspect-[63/88] w-[min(72vw,17rem)] cursor-pointer rounded-2xl"
         data-revealed={revealed}
         aria-label={revealed ? `${card.name}, ${style.label}. Tap for next` : 'Reveal card'}
       >

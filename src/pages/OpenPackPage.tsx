@@ -143,7 +143,7 @@ export function OpenPackPage() {
             <ul className="grid w-full grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-5">
               {pack.map((c) => (
                 <li key={c.id} className="flex flex-col items-center gap-2">
-                  <div className="relative aspect-[5/7] w-full overflow-hidden rounded-xl border-2 bg-raised" style={{ borderColor: rarityStyle(c.rarity).tier ? rarityStyle(c.rarity).color : 'var(--color-line)' }}>
+                  <div className="relative aspect-[63/88] w-full overflow-hidden rounded-xl border-2 bg-raised" style={{ borderColor: rarityStyle(c.rarity).tier ? rarityStyle(c.rarity).color : 'var(--color-line)' }}>
                     <img src={c.images.medium} alt={c.name} className="h-full w-full object-cover" />
                     {fresh.has(c.id) && <span className="absolute right-1.5 top-1.5 rounded-full bg-accent px-2 py-0.5 text-[10px] font-bold text-accent-ink">NEW</span>}
                   </div>

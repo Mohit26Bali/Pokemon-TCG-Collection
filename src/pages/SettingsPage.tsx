@@ -21,7 +21,7 @@ export function SettingsPage() {
         </section>
         <section className="panel p-5">
           <h2 className="mb-1 font-semibold">Reset collection</h2>
-          <p className="mb-3 text-sm text-muted">Removes your pulled cards and pack history from this browser. This can’t be undone.</p>
+          <p className="mb-3 text-sm text-muted">Removes your pulled cards, binders and pack history from this browser. This can’t be undone.</p>
           {!confirming ? (
             <button className="btn-quiet" onClick={() => { setConfirming(true); setDone(false) }}>Reset collection</button>
           ) : (

@@ -1,0 +1,121 @@
+import AxeBuilder from '@axe-core/playwright'
+import { expect, test } from '@playwright/test'
+import { noSidewaysScroll, openPack } from './helpers'
+
+test.beforeEach(async ({ page }) => {
+  await page.goto('/')
+  await page.evaluate(() => indexedDB.deleteDatabase('pack-vault'))
+  await page.evaluate(() => localStorage.clear())
+})
+
+test('lists every set with its card count', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByRole('heading', { name: 'Delta Reign' })).toBeVisible()
+  await expect(page.getByText('Mega Evolution · 161 cards')).toBeVisible()
+})
+
+test('opening a pack saves it to the collection and statistics', async ({ page }) => {
+  await openPack(page, 'me6', 6)
+  await expect(page.getByText('Special Illustration', { exact: true }).first()).toBeVisible()
+  await page.getByRole('link', { name: 'View collection' }).click()
+  await expect(page.getByText('5 of 141 collected')).toBeVisible()
+  await page.getByRole('link', { name: 'Stats' }).first().click()
+  await expect(page.getByText('Packs opened').locator('..')).toContainText('1')
+  await expect(page.getByText('Cards owned').locator('..')).toContainText('5')
+})
+
+test('a plain pack can have no rare cards at all', async ({ page }) => {
+  await openPack(page, 'me6', 3)
+  await expect(page.getByText(/Rare/)).toHaveCount(0)
+})
+
+test('duplicates are counted', async ({ page }) => {
+  await openPack(page, 'me6', 6)
+  await openPack(page, 'me6', 6)
+  await page.goto('/collection')
+  await expect(page.getByText('×2').first()).toBeVisible()
+})
+
+test('settings: effects toggle persists and reset clears everything', async ({ page }) => {
+  await openPack(page, 'me6', 6)
+  await page.goto('/settings')
+  const toggle = page.getByLabel('Play rarity effects')
+  await toggle.uncheck()
+  await page.reload()
+  await expect(page.getByLabel('Play rarity effects')).not.toBeChecked()
+  await page.getByRole('button', { name: 'Reset collection' }).click()
+  await page.getByRole('button', { name: 'Yes, delete everything' }).click()
+  await expect(page.getByText('Collection cleared.')).toBeVisible()
+  await page.goto('/collection')
+  await expect(page.getByText('0 of 141 collected')).toBeVisible()
+})
+
+test('binders: create, add an owned card, remove it, delete', async ({ page }) => {
+  await openPack(page, 'me6', 6)
+  await page.goto('/binders')
+  await page.getByRole('button', { name: 'New binder' }).click()
+  await page.getByLabel('Name').fill('Best pulls')
+  await page.getByLabel(/Pages/).fill('2')
+  await page.getByRole('button', { name: 'Create binder' }).click()
+  await expect(page.getByRole('heading', { name: 'Best pulls' })).toBeVisible()
+  await expect(page.getByText('0 of 18 slots filled')).toBeVisible()
+
+  await page.getByRole('button', { name: 'Add a card to slot 1' }).click()
+  await page.getByRole('button', { name: /^Add .*Special Illustration Rare/ }).click()
+  await expect(page.getByText('1 of 18 slots filled')).toBeVisible()
+  await expect(page.getByRole('button', { name: /Remove .* from slot 1/ })).toBeVisible()
+
+  await page.getByRole('button', { name: 'Next page' }).click()
+  await expect(page.getByText('Page 2 of 2')).toBeVisible()
+  await page.getByRole('button', { name: 'Previous page' }).click()
+
+  await page.getByRole('button', { name: /Remove .* from slot 1/ }).click()
+  await expect(page.getByText('0 of 18 slots filled')).toBeVisible()
+
+  await page.getByRole('button', { name: 'Delete', exact: true }).click()
+  await page.getByRole('button', { name: 'Delete binder' }).click()
+  await expect(page.getByText('No binders yet')).toBeVisible()
+})
+
+test('binder picker only offers owned cards and says so when you have none', async ({ page }) => {
+  await page.goto('/binders')
+  await page.getByRole('button', { name: 'New binder' }).click()
+  await page.getByLabel('Name').fill('Empty')
+  await page.getByRole('button', { name: 'Create binder' }).click()
+  await page.getByRole('button', { name: 'Add a card to slot 1' }).click()
+  await expect(page.getByText('You have no cards yet. Open a pack first.')).toBeVisible()
+})
+
+for (const [name, size] of [['phone', { width: 390, height: 844 }], ['desktop', { width: 1440, height: 900 }]] as const) {
+  test.describe(name, () => {
+    test.use({ viewport: size })
+
+    test('pages fit the screen and pass the accessibility scan', async ({ page }) => {
+      await openPack(page, 'me6', 6)
+      await page.goto('/binders')
+      await page.getByRole('button', { name: 'New binder' }).click()
+      await page.getByLabel('Name').fill('A11y')
+      await page.getByRole('button', { name: 'Create binder' }).click()
+      const binderUrl = page.url()
+      for (const path of ['/', '/open/me6', '/collection', '/binders', binderUrl, '/stats', '/settings']) {
+        await page.goto(path)
+        await page.waitForTimeout(500)
+        await noSidewaysScroll(page)
+        const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
+        expect(result.violations.map((v) => `${v.id} @ ${path}`)).toEqual([])
+      }
+    })
+
+    test('every button and link is at least 44px tall', async ({ page }) => {
+      for (const path of ['/', '/collection', '/binders', '/settings']) {
+        await page.goto(path)
+        const small = await page.evaluate(() =>
+          [...document.querySelectorAll('button, a, select, input:not([type=checkbox])')]
+            .filter((e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && r.height < 44 && !e.closest('.sr-only') && !e.classList.contains('sr-only') })
+            .map((e) => (e.textContent || e.getAttribute('aria-label') || e.tagName).trim().slice(0, 30)),
+        )
+        expect(small, path).toEqual([])
+      }
+    })
+  })
+}

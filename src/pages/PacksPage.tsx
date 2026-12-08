@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom'
 import { PageHeader } from '../components/PageHeader'
-import { sets, type CardSet } from '../lib/sets'
+import { sets, type SetInfo } from '../lib/sets'
 
 /** Groups sets by series, newest series first, and newest set first inside each. */
-function bySeries(list: CardSet[]): [string, CardSet[]][] {
-  const groups = new Map<string, CardSet[]>()
+function bySeries(list: SetInfo[]): [string, SetInfo[]][] {
+  const groups = new Map<string, SetInfo[]>()
   for (const s of list) groups.set(s.series, [...(groups.get(s.series) ?? []), s])
   return [...groups.entries()]
 }

@@ -91,6 +91,44 @@ test('binder picker only offers owned cards and says so when you have none', asy
   await expect(page.getByText('You have no cards yet. Open a pack first.')).toBeVisible()
 })
 
+test('loads the cards of a set only when that set is needed', async ({ page }) => {
+  const fetched: string[] = []
+  page.on('request', (r) => {
+    const m = r.url().match(/\/data\/sets\/([^/?.]+)\.json/)
+    if (m) fetched.push(m[1])
+  })
+  await page.goto('/')
+  await expect(page.getByRole('link', { name: /Delta Reign/ })).toBeVisible()
+  expect(fetched).toEqual([])
+
+  await openPack(page, 'me6', 6)
+  expect([...new Set(fetched)]).toEqual(['me6'])
+
+  await page.goto('/stats')
+  await expect(page.getByText('Best pull').locator('..')).toContainText('Raikou ex')
+  expect([...new Set(fetched)]).toEqual(['me6'])
+})
+
+test('a binder can hold cards from different sets', async ({ page }) => {
+  await openPack(page, 'me6', 6)
+  await openPack(page, 'base1', 2)
+  await page.goto('/binders')
+  await page.getByRole('button', { name: 'New binder' }).click()
+  await page.getByLabel('Name').fill('Mixed')
+  await page.getByRole('button', { name: 'Create binder' }).click()
+
+  await page.getByRole('button', { name: 'Add a card to slot 1' }).click()
+  await page.getByRole('button', { name: /^Add Raikou ex, / }).click()
+  await page.getByRole('button', { name: 'Add a card to slot 2' }).click()
+  await page.getByRole('button', { name: /^Add Blastoise, Rare Holo/ }).click()
+  await expect(page.getByText('2 of 36 slots filled')).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Remove Raikou ex from slot 1' })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Remove Blastoise from slot 2' })).toBeVisible()
+
+  await page.reload()
+  await expect(page.getByRole('button', { name: 'Remove Blastoise from slot 2' })).toBeVisible()
+})
+
 for (const [name, size] of [['phone', { width: 390, height: 844 }], ['desktop', { width: 1440, height: 900 }]] as const) {
   test.describe(name, () => {
     test.use({ viewport: size })

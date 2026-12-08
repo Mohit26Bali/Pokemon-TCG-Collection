@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Dialog } from './Dialog'
 import { CardTile } from './CardTile'
 import { RarityBadge } from './RarityBadge'
-import { sets } from '../lib/sets'
+import { useCards } from '../lib/sets'
 import { rarityStyle } from '../lib/rarity'
 import { useOwned } from '../hooks/useOwned'
 
@@ -13,18 +13,17 @@ interface Props {
   onClose: () => void
 }
 
-const ALL = sets.flatMap((s) => s.cards)
-
 export function CardPicker({ open, placed, onPick, onClose }: Props) {
   const owned = useOwned()
+  const { data: ownedCards, loading } = useCards(open && owned ? [...owned.keys()] : [])
   const [query, setQuery] = useState('')
 
   const cards = useMemo(
     () =>
-      ALL.filter((c) => owned?.has(c.id) && !placed.has(c.id) && c.name.toLowerCase().includes(query.trim().toLowerCase())).sort(
+      [...(ownedCards?.values() ?? [])].filter((c) => !placed.has(c.id) && c.name.toLowerCase().includes(query.trim().toLowerCase())).sort(
         (a, b) => rarityStyle(b.rarity).tier - rarityStyle(a.rarity).tier,
       ),
-    [owned, placed, query],
+    [ownedCards, placed, query],
   )
 
   return (
@@ -33,7 +32,9 @@ export function CardPicker({ open, placed, onPick, onClose }: Props) {
         Search your cards
         <input className="field" type="search" value={query} onChange={(e) => setQuery(e.target.value)} autoFocus />
       </label>
-      {cards.length === 0 ? (
+      {loading && owned?.size ? (
+        <p className="py-8 text-center text-sm text-muted">Loading your cards…</p>
+      ) : cards.length === 0 ? (
         <p className="py-8 text-center text-sm text-muted">
           {owned?.size ? 'No matching cards left to add.' : 'You have no cards yet. Open a pack first.'}
         </p>

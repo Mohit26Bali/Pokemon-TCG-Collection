@@ -2,21 +2,20 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { PageHeader } from '../components/PageHeader'
 import { db } from '../db'
 import { rarityStyle } from '../lib/rarity'
-import { sets } from '../lib/sets'
+import { loadCards, sets } from '../lib/sets'
 
 export function StatsPage() {
   const data = useLiveQuery(async () => {
     const [owned, packs] = await Promise.all([db.collection.toArray(), db.packs.count()])
-    const rarityOf = new Map(sets.flatMap((s) => s.cards.map((c) => [c.id, c.rarity] as const)))
-    const best = owned.reduce<string | undefined>(
-      (b, o) => (!b || rarityStyle(rarityOf.get(o.cardId) ?? '').tier > rarityStyle(rarityOf.get(b) ?? '').tier ? o.cardId : b),
-      undefined,
-    )
+    // Only the sets you actually own cards from are loaded.
+    const cards = await loadCards(owned.map((o) => o.cardId))
+    const tier = (id: string) => rarityStyle(cards.get(id)?.rarity ?? '').tier
+    const best = owned.reduce<string | undefined>((b, o) => (!b || tier(o.cardId) > tier(b) ? o.cardId : b), undefined)
     return {
       packs,
       total: owned.reduce((n, o) => n + o.count, 0),
       unique: owned.length,
-      best: best ? (sets.flatMap((s) => s.cards).find((c) => c.id === best)?.name ?? '—') : '—',
+      best: best ? (cards.get(best)?.name ?? '—') : '—',
       perSet: new Map(sets.map((s) => [s.id, owned.filter((o) => o.setId === s.id).length])),
     }
   }, [])

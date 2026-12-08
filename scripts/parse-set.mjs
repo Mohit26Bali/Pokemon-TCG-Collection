@@ -3,6 +3,7 @@
 // Reads data/meta/<setId>.json (set facts), fetches the public set page once,
 // and writes data/sets/<setId>.json. The app only ever reads that JSON.
 import { readFile, writeFile } from 'node:fs/promises'
+import { buildIndex } from './build-index.mjs'
 
 const [setId, slug] = process.argv.slice(2)
 if (!setId || !slug) {
@@ -112,6 +113,7 @@ if (problems.length) {
 }
 
 await writeFile(`data/sets/${setId}.json`, JSON.stringify({ ...meta, cards }, null, 2) + '\n')
+await buildIndex()
 const byRarity = {}
 for (const c of cards) byRarity[c.rarity] = (byRarity[c.rarity] ?? 0) + 1
 console.log(`${setId}: ${cards.length} cards OK`, byRarity)

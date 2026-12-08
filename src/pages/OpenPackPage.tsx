@@ -2,7 +2,7 @@ import { useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { PiArrowLeft, PiPackageFill } from 'react-icons/pi'
 import { savePack } from '../db'
-import { getSet, type Card } from '../lib/sets'
+import { getSetInfo, useSet, type Card } from '../lib/sets'
 import { generatePack } from '../lib/packs'
 import { createRng, randomSeed } from '../lib/rng'
 import { preloadImages } from '../lib/preload'
@@ -16,7 +16,8 @@ type Phase = 'idle' | 'loading' | 'revealing' | 'done'
 
 export function OpenPackPage() {
   const { setId } = useParams()
-  const set = getSet(setId)
+  const info = getSetInfo(setId)
+  const { data: set, error: loadFailed } = useSet(info?.id)
   const effects = useEffectsSetting()
   const [params] = useSearchParams()
 
@@ -29,7 +30,7 @@ export function OpenPackPage() {
   const [error, setError] = useState('')
   const busy = useRef(false)
 
-  if (!set) {
+  if (!info) {
     return (
       <div className="panel p-8 text-center">
         <p className="mb-4">That set isn't available.</p>
@@ -88,11 +89,15 @@ export function OpenPackPage() {
               <PiPackageFill className="text-6xl text-accent" aria-hidden />
             </div>
             <div>
-              <h1 className="text-2xl font-bold">{set.name}</h1>
-              <p className="text-sm text-muted">{set.series} · 5 cards</p>
+              <h1 className="text-2xl font-bold">{info.name}</h1>
+              <p className="text-sm text-muted">{info.series} · 5 cards</p>
             </div>
-            {error && <p role="alert" className="text-sm text-r-mega">{error}</p>}
-            <button type="button" className="btn-primary" onClick={open}>Open pack</button>
+            {(error || loadFailed) && (
+              <p role="alert" className="text-sm text-r-mega">{error || 'Could not load this set. Check your connection and reload.'}</p>
+            )}
+            <button type="button" className="btn-primary" onClick={open} disabled={!set}>
+              {set ? 'Open pack' : loadFailed ? 'Unavailable' : 'Loading set…'}
+            </button>
           </div>
         )}
 

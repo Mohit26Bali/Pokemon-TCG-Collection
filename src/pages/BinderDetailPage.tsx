@@ -7,9 +7,7 @@ import { CardTile } from '../components/CardTile'
 import { CardPicker } from '../components/CardPicker'
 import { Dialog } from '../components/Dialog'
 import { PageHeader } from '../components/PageHeader'
-import { sets } from '../lib/sets'
-
-const BY_ID = new Map(sets.flatMap((s) => s.cards.map((c) => [c.id, c] as const)))
+import { useCards } from '../lib/sets'
 
 export function BinderDetailPage() {
   const id = Number(useParams().id)
@@ -21,6 +19,9 @@ export function BinderDetailPage() {
   const [newName, setNewName] = useState('')
   const [confirmDelete, setConfirmDelete] = useState(false)
   const [error, setError] = useState('')
+  // Hooks must run before any early return, so load the placed cards from whatever the binder holds.
+  const placedIds = (binder?.slots ?? []).filter((x): x is string => !!x)
+  const { data: cardsById } = useCards(placedIds)
 
   if (binder === undefined) return <p className="text-muted">Loading…</p>
   if (binder === null || !binder.id) {
@@ -68,7 +69,7 @@ export function BinderDetailPage() {
       <ul className="mx-auto grid max-w-2xl grid-cols-3 gap-3 sm:gap-4" aria-label={`Page ${page + 1}`}>
         {slots.map((cardId, i) => {
           const slot = start + i
-          const card = cardId ? BY_ID.get(cardId) : undefined
+          const card = cardId ? cardsById?.get(cardId) : undefined
           return (
             <li key={slot}>
               {card ? (

@@ -2,14 +2,15 @@ import { useMemo, useState } from 'react'
 import { PageHeader } from '../components/PageHeader'
 import { CardTile } from '../components/CardTile'
 import { RARITY_ORDER } from '../lib/rarity'
-import { sets } from '../lib/sets'
+import { sets, useSet } from '../lib/sets'
 import { useOwned } from '../hooks/useOwned'
 
 export function CollectionPage() {
   const [setId, setSetId] = useState(sets[0]?.id ?? '')
   const [query, setQuery] = useState('')
   const [rarity, setRarity] = useState('')
-  const set = sets.find((s) => s.id === setId)
+  const info = sets.find((s) => s.id === setId)
+  const { data: set, loading, error } = useSet(setId)
   const owned = useOwned()
   const [onlyOwned, setOnlyOwned] = useState(false)
 
@@ -29,7 +30,11 @@ export function CollectionPage() {
         <label className="flex flex-col gap-1 text-xs text-muted">
           Set
           <select className="field" value={setId} onChange={(e) => { setSetId(e.target.value); setRarity('') }}>
-            {sets.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
+            {[...new Set(sets.map((s) => s.series))].map((series) => (
+              <optgroup key={series} label={series}>
+                {sets.filter((s) => s.series === series).map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
+              </optgroup>
+            ))}
           </select>
         </label>
         <label className="flex flex-col gap-1 text-xs text-muted">
@@ -47,12 +52,14 @@ export function CollectionPage() {
 
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <p className="text-sm text-muted" aria-live="polite">
-          {set ? [...(owned?.keys() ?? [])].filter((id) => id.startsWith(`${set.id}-`)).length : 0} of {set?.total ?? 0} collected · showing {cards.length}
+          {info ? [...(owned?.keys() ?? [])].filter((id) => id.startsWith(`${info.id}-`)).length : 0} of {info?.total ?? 0} collected{set ? ` · showing ${cards.length}` : ''}
         </p>
         <label className="flex min-h-11 items-center gap-2 text-sm">
           <input type="checkbox" className="size-5 accent-[var(--color-accent)]" checked={onlyOwned} onChange={(e) => setOnlyOwned(e.target.checked)} /> Owned only
         </label>
       </div>
+      {loading && <p className="py-8 text-center text-sm text-muted">Loading cards…</p>}
+      {error && <p role="alert" className="py-8 text-center text-sm text-r-mega">Could not load this set. Check your connection and reload.</p>}
       <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
         {cards.map((c) => (
           <li key={c.id}>

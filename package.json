@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "parse-set": "node scripts/parse-set.mjs",
     "test": "vitest run",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "build-index": "node scripts/build-index.mjs"
   },
   "dependencies": {
     "@fontsource-variable/ibm-plex-sans": "^5.3.1",

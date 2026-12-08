@@ -1,0 +1,549 @@
+[
+ {
+  "id": "me6",
+  "name": "Delta Reign",
+  "series": "Mega Evolution",
+  "total": 141,
+  "release_date": "2026/11/06",
+  "logo": "https://images.scrydex.com/pokemon/me6-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/me6-symbol/symbol"
+ },
+ {
+  "id": "me55",
+  "name": "30th Celebration",
+  "series": "Mega Evolution",
+  "total": 161,
+  "release_date": "2026/09/16",
+  "logo": "https://images.scrydex.com/pokemon/me55-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/me55-symbol/symbol"
+ },
+ {
+  "id": "me5",
+  "name": "Pitch Black",
+  "series": "Mega Evolution",
+  "total": 120,
+  "release_date": "2026/07/17",
+  "logo": "https://images.scrydex.com/pokemon/me5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/me5-symbol/symbol"
+ },
+ {
+  "id": "me4",
+  "name": "Chaos Rising",
+  "series": "Mega Evolution",
+  "total": 122,
+  "release_date": "2026/05/22",
+  "logo": "https://images.scrydex.com/pokemon/me4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/me4-symbol/symbol"
+ },
+ {
+  "id": "me3",
+  "name": "Perfect Order",
+  "series": "Mega Evolution",
+  "total": 124,
+  "release_date": "2026/03/27",
+  "logo": "https://images.scrydex.com/pokemon/me3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/me3-symbol/symbol"
+ },
+ {
+  "id": "me2pt5",
+  "name": "Ascended Heroes",
+  "series": "Mega Evolution",
+  "total": 295,
+  "release_date": "2026/01/30",
+  "logo": "https://images.scrydex.com/pokemon/me2pt5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/me2pt5-symbol/symbol"
+ },
+ {
+  "id": "me1",
+  "name": "Mega Evolution",
+  "series": "Mega Evolution",
+  "total": 188,
+  "release_date": "2025/09/26",
+  "logo": "https://images.scrydex.com/pokemon/me1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/me1-symbol/symbol"
+ },
+ {
+  "id": "mep",
+  "name": "Mega Evolution Black Star Promos",
+  "series": "Mega Evolution",
+  "total": 121,
+  "release_date": "2025/09/26",
+  "logo": "https://images.scrydex.com/pokemon/mep-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/mep-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "rsv10pt5",
+  "name": "White Flare",
+  "series": "Scarlet & Violet",
+  "total": 173,
+  "release_date": "2025/07/18",
+  "logo": "https://images.scrydex.com/pokemon/rsv10pt5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/rsv10pt5-symbol/symbol"
+ },
+ {
+  "id": "zsv10pt5",
+  "name": "Black Bolt",
+  "series": "Scarlet & Violet",
+  "total": 172,
+  "release_date": "2025/07/18",
+  "logo": "https://images.scrydex.com/pokemon/zsv10pt5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/zsv10pt5-symbol/symbol"
+ },
+ {
+  "id": "sv10",
+  "name": "Destined Rivals",
+  "series": "Scarlet & Violet",
+  "total": 244,
+  "release_date": "2025/05/30",
+  "logo": "https://images.scrydex.com/pokemon/sv10-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv10-symbol/symbol"
+ },
+ {
+  "id": "sv9",
+  "name": "Journey Together",
+  "series": "Scarlet & Violet",
+  "total": 190,
+  "release_date": "2025/03/28",
+  "logo": "https://images.scrydex.com/pokemon/sv9-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv9-symbol/symbol"
+ },
+ {
+  "id": "sv8pt5",
+  "name": "Prismatic Evolutions",
+  "series": "Scarlet & Violet",
+  "total": 180,
+  "release_date": "2025/01/17",
+  "logo": "https://images.scrydex.com/pokemon/sv8pt5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv8pt5-symbol/symbol"
+ },
+ {
+  "id": "sv8",
+  "name": "Surging Sparks",
+  "series": "Scarlet & Violet",
+  "total": 252,
+  "release_date": "2024/11/08",
+  "logo": "https://images.scrydex.com/pokemon/sv8-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv8-symbol/symbol"
+ },
+ {
+  "id": "sv7",
+  "name": "Stellar Crown",
+  "series": "Scarlet & Violet",
+  "total": 175,
+  "release_date": "2024/09/13",
+  "logo": "https://images.scrydex.com/pokemon/sv7-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv7-symbol/symbol"
+ },
+ {
+  "id": "sv6pt5",
+  "name": "Shrouded Fable",
+  "series": "Scarlet & Violet",
+  "total": 99,
+  "release_date": "2024/08/02",
+  "logo": "https://images.scrydex.com/pokemon/sv6pt5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv6pt5-symbol/symbol"
+ },
+ {
+  "id": "sv6",
+  "name": "Twilight Masquerade",
+  "series": "Scarlet & Violet",
+  "total": 226,
+  "release_date": "2024/05/24",
+  "logo": "https://images.scrydex.com/pokemon/sv6-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv6-symbol/symbol"
+ },
+ {
+  "id": "sv5",
+  "name": "Temporal Forces",
+  "series": "Scarlet & Violet",
+  "total": 218,
+  "release_date": "2024/03/22",
+  "logo": "https://images.scrydex.com/pokemon/sv5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv5-symbol/symbol"
+ },
+ {
+  "id": "sv4pt5",
+  "name": "Paldean Fates",
+  "series": "Scarlet & Violet",
+  "total": 245,
+  "release_date": "2024/01/26",
+  "logo": "https://images.scrydex.com/pokemon/sv4pt5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv4pt5-symbol/symbol"
+ },
+ {
+  "id": "sv4",
+  "name": "Paradox Rift",
+  "series": "Scarlet & Violet",
+  "total": 266,
+  "release_date": "2023/11/03",
+  "logo": "https://images.scrydex.com/pokemon/sv4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv4-symbol/symbol"
+ },
+ {
+  "id": "sv3pt5",
+  "name": "151",
+  "series": "Scarlet & Violet",
+  "total": 207,
+  "release_date": "2023/09/22",
+  "logo": "https://images.scrydex.com/pokemon/sv3pt5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv3pt5-symbol/symbol"
+ },
+ {
+  "id": "sv3",
+  "name": "Obsidian Flames",
+  "series": "Scarlet & Violet",
+  "total": 230,
+  "release_date": "2023/08/11",
+  "logo": "https://images.scrydex.com/pokemon/sv3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv3-symbol/symbol"
+ },
+ {
+  "id": "sv2",
+  "name": "Paldea Evolved",
+  "series": "Scarlet & Violet",
+  "total": 279,
+  "release_date": "2023/06/09",
+  "logo": "https://images.scrydex.com/pokemon/sv2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv2-symbol/symbol"
+ },
+ {
+  "id": "sv1",
+  "name": "Scarlet & Violet",
+  "series": "Scarlet & Violet",
+  "total": 258,
+  "release_date": "2023/03/31",
+  "logo": "https://images.scrydex.com/pokemon/sv1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv1-symbol/symbol"
+ },
+ {
+  "id": "sve",
+  "name": "Scarlet & Violet Energies",
+  "series": "Scarlet & Violet",
+  "total": 24,
+  "release_date": "2023/03/31",
+  "logo": "https://images.scrydex.com/pokemon/sve-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sve-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "svp",
+  "name": "Scarlet & Violet Black Star Promos",
+  "series": "Scarlet & Violet",
+  "total": 225,
+  "release_date": "2023/01/01",
+  "logo": "https://images.scrydex.com/pokemon/svp-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/svp-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "ex16",
+  "name": "Power Keepers",
+  "series": "EX",
+  "total": 108,
+  "release_date": "2007/02/02",
+  "logo": "https://images.scrydex.com/pokemon/ex16-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex16-symbol/symbol"
+ },
+ {
+  "id": "ex15",
+  "name": "Dragon Frontiers",
+  "series": "EX",
+  "total": 101,
+  "release_date": "2006/11/01",
+  "logo": "https://images.scrydex.com/pokemon/ex15-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex15-symbol/symbol"
+ },
+ {
+  "id": "ex14",
+  "name": "Crystal Guardians",
+  "series": "EX",
+  "total": 100,
+  "release_date": "2006/08/01",
+  "logo": "https://images.scrydex.com/pokemon/ex14-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex14-symbol/symbol"
+ },
+ {
+  "id": "ex13",
+  "name": "Holon Phantoms",
+  "series": "EX",
+  "total": 111,
+  "release_date": "2006/05/01",
+  "logo": "https://images.scrydex.com/pokemon/ex13-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex13-symbol/symbol"
+ },
+ {
+  "id": "tk2a",
+  "name": "EX Trainer Kit 2 Plusle",
+  "series": "EX",
+  "total": 12,
+  "release_date": "2006/03/01",
+  "logo": "https://images.scrydex.com/pokemon/tk2a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk2a-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "tk2b",
+  "name": "EX Trainer Kit 2 Minun",
+  "series": "EX",
+  "total": 12,
+  "release_date": "2006/03/01",
+  "logo": "https://images.scrydex.com/pokemon/tk2b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk2b-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "ex12",
+  "name": "Legend Maker",
+  "series": "EX",
+  "total": 93,
+  "release_date": "2006/02/01",
+  "logo": "https://images.scrydex.com/pokemon/ex12-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex12-symbol/symbol"
+ },
+ {
+  "id": "ex11",
+  "name": "Delta Species",
+  "series": "EX",
+  "total": 114,
+  "release_date": "2005/10/31",
+  "logo": "https://images.scrydex.com/pokemon/ex11-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex11-symbol/symbol"
+ },
+ {
+  "id": "ex10",
+  "name": "Unseen Forces",
+  "series": "EX",
+  "total": 145,
+  "release_date": "2005/08/01",
+  "logo": "https://images.scrydex.com/pokemon/ex10-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex10-symbol/symbol"
+ },
+ {
+  "id": "ex9",
+  "name": "Emerald",
+  "series": "EX",
+  "total": 107,
+  "release_date": "2005/05/01",
+  "logo": "https://images.scrydex.com/pokemon/ex9-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex9-symbol/symbol"
+ },
+ {
+  "id": "ex8",
+  "name": "Deoxys",
+  "series": "EX",
+  "total": 108,
+  "release_date": "2005/02/01",
+  "logo": "https://images.scrydex.com/pokemon/ex8-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex8-symbol/symbol"
+ },
+ {
+  "id": "ex7",
+  "name": "Team Rocket Returns",
+  "series": "EX",
+  "total": 111,
+  "release_date": "2004/11/01",
+  "logo": "https://images.scrydex.com/pokemon/ex7-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex7-symbol/symbol"
+ },
+ {
+  "id": "ex6",
+  "name": "FireRed & LeafGreen",
+  "series": "EX",
+  "total": 116,
+  "release_date": "2004/09/01",
+  "logo": "https://images.scrydex.com/pokemon/ex6-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex6-symbol/symbol"
+ },
+ {
+  "id": "ex5",
+  "name": "Hidden Legends",
+  "series": "EX",
+  "total": 102,
+  "release_date": "2004/06/01",
+  "logo": "https://images.scrydex.com/pokemon/ex5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex5-symbol/symbol"
+ },
+ {
+  "id": "tk1a",
+  "name": "EX Trainer Kit Latias",
+  "series": "EX",
+  "total": 10,
+  "release_date": "2004/06/01",
+  "logo": "https://images.scrydex.com/pokemon/tk1a-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk1a-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "tk1b",
+  "name": "EX Trainer Kit Latios",
+  "series": "EX",
+  "total": 10,
+  "release_date": "2004/06/01",
+  "logo": "https://images.scrydex.com/pokemon/tk1b-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/tk1b-symbol/symbol",
+  "packable": false
+ },
+ {
+  "id": "ex4",
+  "name": "Team Magma vs Team Aqua",
+  "series": "EX",
+  "total": 97,
+  "release_date": "2004/03/15",
+  "logo": "https://images.scrydex.com/pokemon/ex4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex4-symbol/symbol"
+ },
+ {
+  "id": "ex3",
+  "name": "Dragon",
+  "series": "EX",
+  "total": 100,
+  "release_date": "2003/11/24",
+  "logo": "https://images.scrydex.com/pokemon/ex3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex3-symbol/symbol"
+ },
+ {
+  "id": "ex2",
+  "name": "Sandstorm",
+  "series": "EX",
+  "total": 100,
+  "release_date": "2003/09/18",
+  "logo": "https://images.scrydex.com/pokemon/ex2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex2-symbol/symbol"
+ },
+ {
+  "id": "ex1",
+  "name": "Ruby & Sapphire",
+  "series": "EX",
+  "total": 109,
+  "release_date": "2003/07/01",
+  "logo": "https://images.scrydex.com/pokemon/ex1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex1-symbol/symbol"
+ },
+ {
+  "id": "ecard3",
+  "name": "Skyridge",
+  "series": "E-Card",
+  "total": 182,
+  "release_date": "2003/05/12",
+  "logo": "https://images.scrydex.com/pokemon/ecard3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ecard3-symbol/symbol"
+ },
+ {
+  "id": "ecard2",
+  "name": "Aquapolis",
+  "series": "E-Card",
+  "total": 182,
+  "release_date": "2003/01/15",
+  "logo": "https://images.scrydex.com/pokemon/ecard2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ecard2-symbol/symbol"
+ },
+ {
+  "id": "ecard1",
+  "name": "Expedition Base Set",
+  "series": "E-Card",
+  "total": 165,
+  "release_date": "2002/09/15",
+  "logo": "https://images.scrydex.com/pokemon/ecard1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ecard1-symbol/symbol"
+ },
+ {
+  "id": "neo4",
+  "name": "Neo Destiny",
+  "series": "Neo",
+  "total": 113,
+  "release_date": "2002/02/28",
+  "logo": "https://images.scrydex.com/pokemon/neo4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/neo4-symbol/symbol"
+ },
+ {
+  "id": "neo3",
+  "name": "Neo Revelation",
+  "series": "Neo",
+  "total": 66,
+  "release_date": "2001/09/21",
+  "logo": "https://images.scrydex.com/pokemon/neo3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/neo3-symbol/symbol"
+ },
+ {
+  "id": "neo2",
+  "name": "Neo Discovery",
+  "series": "Neo",
+  "total": 75,
+  "release_date": "2001/06/01",
+  "logo": "https://images.scrydex.com/pokemon/neo2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/neo2-symbol/symbol"
+ },
+ {
+  "id": "neo1",
+  "name": "Neo Genesis",
+  "series": "Neo",
+  "total": 111,
+  "release_date": "2000/12/16",
+  "logo": "https://images.scrydex.com/pokemon/neo1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/neo1-symbol/symbol"
+ },
+ {
+  "id": "gym2",
+  "name": "Gym Challenge",
+  "series": "Gym",
+  "total": 132,
+  "release_date": "2000/10/16",
+  "logo": "https://images.scrydex.com/pokemon/gym2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/gym2-symbol/symbol"
+ },
+ {
+  "id": "gym1",
+  "name": "Gym Heroes",
+  "series": "Gym",
+  "total": 132,
+  "release_date": "2000/08/14",
+  "logo": "https://images.scrydex.com/pokemon/gym1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/gym1-symbol/symbol"
+ },
+ {
+  "id": "base5",
+  "name": "Team Rocket",
+  "series": "Base",
+  "total": 83,
+  "release_date": "2000/04/24",
+  "logo": "https://images.scrydex.com/pokemon/base5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/base5-symbol/symbol"
+ },
+ {
+  "id": "base4",
+  "name": "Base Set 2",
+  "series": "Base",
+  "total": 130,
+  "release_date": "2000/02/24",
+  "logo": "https://images.scrydex.com/pokemon/base4-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/base4-symbol/symbol"
+ },
+ {
+  "id": "base3",
+  "name": "Fossil",
+  "series": "Base",
+  "total": 62,
+  "release_date": "1999/10/10",
+  "logo": "https://images.scrydex.com/pokemon/base3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/base3-symbol/symbol"
+ },
+ {
+  "id": "base2",
+  "name": "Jungle",
+  "series": "Base",
+  "total": 64,
+  "release_date": "1999/06/16",
+  "logo": "https://images.scrydex.com/pokemon/base2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/base2-symbol/symbol"
+ },
+ {
+  "id": "base1",
+  "name": "Base",
+  "series": "Base",
+  "total": 102,
+  "release_date": "1999/01/09",
+  "logo": "https://images.scrydex.com/pokemon/base1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/base1-symbol/symbol"
+ }
+]

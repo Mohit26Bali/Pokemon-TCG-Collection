@@ -16,24 +16,35 @@ npm run build      # type-check and production build
 
 ## How the data works
 
-Card data lives in `data/sets/<setId>.json`, one file per set. The app reads those files and
-nothing else at runtime. Card images load straight from `images.scrydex.com` (no key needed) and
-are cached by the browser.
+Card data lives in `data/sets/<setId>.json`, one file per set. `data/set-index.json` is a small generated
+list of those sets (no cards), and it is all the app loads at startup. A set's cards are fetched the first time
+that set is needed (opening a pack, the collection page, a binder holding its cards), so the first load stays
+small however many sets there are. Card images load straight from `images.scrydex.com` (no key needed) and are
+cached by the browser.
 
-### Adding a set
+### Adding sets
 
-1. Save the set's facts as `data/meta/<setId>.json` (id, name, series, total, release_date, logo, symbol).
-   Add `"packable": false` for promo sets, which are stored but not offered as packs.
-2. Parse the set page: `npm run parse-set -- <setId> <slug>`, for example
-   `npm run parse-set -- me6 delta-reign`. It stops with an error if the card count does not match
-   `total`, an id is missing or duplicated, or a row cannot be parsed.
-3. Check the images: `node scripts/check-images.mjs <setId>`. The image host answers 200 for any id
-   and serves a placeholder for cards that do not exist, so this compares each file with the
-   placeholder.
-4. Run `npm test`. A set with a rarity the app does not style yet fails until it is added in
-   `src/lib/rarity.ts`.
+The quick way, from set ids only:
 
-Some sets have lettered card ids (for example `me55-R`); the parser accepts them.
+```bash
+node scripts/add-set.mjs --list              # sets on the site that are not added yet, by series
+node scripts/add-set.mjs ex16 ex15           # add specific sets
+node scripts/add-set.mjs --series "EX"       # add every missing set in a series
+```
+
+For each set it reads the name, series, release date and card count from the public pages, writes
+`data/meta/<id>.json`, parses every card into `data/sets/<id>.json`, rebuilds `data/set-index.json` and checks that
+every image is real. It stops with a message if a count or image does not match. If a set page is broken on the site
+(Deoxys, `ex8`) it rebuilds the set from the card pages instead.
+
+By hand: save the set's facts as `data/meta/<setId>.json`, then
+`npm run parse-set -- <setId> <slug>` and `node scripts/check-images.mjs <setId>`.
+
+Afterwards run `npm test`. A set with a rarity the app does not style yet fails until it is added in
+`src/lib/rarity.ts`. If you edit a set file by hand, run `npm run build-index`; a test fails when the index is stale.
+
+Promo sets, starter decks and Energy sets are stored but not offered as packs: set `"packable": false` in the
+set's facts file (promos are marked automatically).
 
 ### Pack odds
 

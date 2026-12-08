@@ -1,3 +1,6 @@
+import { useEffect, useState } from 'react'
+import setIndex from '../../data/set-index.json'
+
 export interface Card {
   id: string
   number: string
@@ -7,30 +10,99 @@ export interface Card {
   images: { small: string; medium: string; large: string }
 }
 
-export interface CardSet {
+/** What the app knows about a set at startup: no cards, so the list stays small as sets are added. */
+export interface SetInfo {
   id: string
   name: string
   series: string
-  code: string
   total: number
-  printed_total: number
   release_date: string
   logo: string
   symbol: string
-  /** False for promo sets: their cards exist in the data but cannot be opened from a booster. */
+  /** False for promo sets and starter decks: their cards exist in the data but cannot be opened as a booster. */
   packable?: boolean
+}
+
+export interface CardSet extends SetInfo {
   cards: Card[]
 }
 
-// Every generated set file under data/sets is picked up automatically.
-const files = import.meta.glob<CardSet>('../../data/sets/*.json', { eager: true, import: 'default' })
-
-/** Every set in the data, including promo sets that are not sold as boosters. */
-export const allSets: CardSet[] = Object.values(files).sort((a, b) => b.release_date.localeCompare(a.release_date))
+/** Every set in the data, newest first, including promo sets that are not sold as boosters. */
+export const allSets: SetInfo[] = setIndex as SetInfo[]
 
 /** Sets that can be opened as packs. This is what the pack list, collection and stats use. */
-export const sets: CardSet[] = allSets.filter((s) => s.packable !== false)
+export const sets: SetInfo[] = allSets.filter((s) => s.packable !== false)
 
-export function getSet(id: string | undefined): CardSet | undefined {
+export function getSetInfo(id: string | undefined): SetInfo | undefined {
   return sets.find((s) => s.id === id)
+}
+
+// Each set's cards are their own file, fetched the first time that set is needed.
+const loaders = import.meta.glob<CardSet>('../../data/sets/*.json', { import: 'default' })
+const cache = new Map<string, Promise<CardSet>>()
+
+export function loadSet(id: string): Promise<CardSet> {
+  let p = cache.get(id)
+  if (!p) {
+    const load = loaders[`../../data/sets/${id}.json`]
+    p = load ? load() : Promise.reject(new Error(`Unknown set "${id}"`))
+    // A failed load (for example a dropped connection) must be retried next time, not cached.
+    p.catch(() => cache.delete(id))
+    cache.set(id, p)
+  }
+  return p
+}
+
+/** A card id is "<setId>-<number>", and set ids never contain a hyphen. */
+export function setIdOf(cardId: string): string {
+  return cardId.split('-')[0]
+}
+
+/** Looks up cards by id, loading only the sets those cards belong to. */
+export async function loadCards(ids: Iterable<string>): Promise<Map<string, Card>> {
+  const wanted = new Set(ids)
+  const setIds = [...new Set([...wanted].map(setIdOf))]
+  const loaded = await Promise.all(setIds.map((id) => loadSet(id).catch(() => undefined)))
+  const found = new Map<string, Card>()
+  for (const set of loaded) for (const c of set?.cards ?? []) if (wanted.has(c.id)) found.set(c.id, c)
+  return found
+}
+
+export interface Loaded<T> {
+  data: T | undefined
+  loading: boolean
+  error: boolean
+}
+
+/** Loads one set's cards; `data` is undefined while loading or if the set doesn't exist. */
+export function useSet(id: string | undefined): Loaded<CardSet> {
+  const [state, setState] = useState<{ id?: string; data?: CardSet; error: boolean }>({ error: false })
+  useEffect(() => {
+    if (!id) return
+    let cancelled = false
+    loadSet(id).then(
+      (data) => !cancelled && setState({ id, data, error: false }),
+      () => !cancelled && setState({ id, error: true }),
+    )
+    return () => {
+      cancelled = true
+    }
+  }, [id])
+  const current = state.id === id
+  return { data: current ? state.data : undefined, loading: !!id && !current, error: current && state.error }
+}
+
+/** Loads the given cards by id (from whichever sets they belong to). */
+export function useCards(ids: string[]): Loaded<Map<string, Card>> {
+  const key = [...ids].sort().join(',')
+  const [state, setState] = useState<{ key?: string; data?: Map<string, Card> }>({})
+  useEffect(() => {
+    let cancelled = false
+    loadCards(key ? key.split(',') : []).then((data) => !cancelled && setState({ key, data }))
+    return () => {
+      cancelled = true
+    }
+  }, [key])
+  const current = state.key === key
+  return { data: current ? state.data : undefined, loading: !current, error: false }
 }

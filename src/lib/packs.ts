@@ -41,7 +41,7 @@ export const VINTAGE_PACK_SLOTS: readonly Slot[] = [
   { Common: 1 },
   { Uncommon: 60, Common: 40 },
   { Common: 30, Uncommon: 30, Energy: 25, Rare: 15 },
-  { Common: 10, Uncommon: 15, Rare: 45, 'Rare Holo': 30 },
+  { Common: 10, Uncommon: 15, Rare: 44.2, 'Rare Holo': 30, 'Rare Secret': 0.8 },
 ]
 
 /** Picks the slot layout that fits a set's rarities. */

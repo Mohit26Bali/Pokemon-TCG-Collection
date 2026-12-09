@@ -125,7 +125,18 @@ export function slotsFor(set: Pick<CardSet, 'cards'>): readonly Slot[] {
   return isVintage ? VINTAGE_PACK_SLOTS : PACK_SLOTS
 }
 
-export function generatePack(set: Pick<CardSet, 'cards'>, rng: Rng, slots: readonly Slot[] = slotsFor(set)): Card[] {
+/**
+ * Chance that the fourth card of a pack comes from the set's gallery or vault instead of the normal odds,
+ * for sets that have one (Trainer Gallery, Galarian Gallery, Shiny Vault). Real packs work the same way:
+ * the gallery card takes the place of a regular slot.
+ */
+export const BONUS_RATE = 0.25
+const BONUS_SLOT = 3
+
+/** The cards a pack draws from. `bonus` holds the gallery or vault cards, kept apart from the main rarity pools. */
+export type PackSource = Pick<CardSet, 'cards'> & { bonus?: readonly Card[] }
+
+export function generatePack(set: PackSource, rng: Rng, slots: readonly Slot[] = slotsFor(set)): Card[] {
   const byRarity = new Map<string, Card[]>()
   for (const c of set.cards) byRarity.set(c.rarity, [...(byRarity.get(c.rarity) ?? []), c])
   if (byRarity.size === 0) throw new Error('Set has no cards')
@@ -133,7 +144,17 @@ export function generatePack(set: Pick<CardSet, 'cards'>, rng: Rng, slots: reado
   const pack: Card[] = []
   const taken = new Set<string>()
 
-  for (const slot of slots) {
+  for (const [index, slot] of slots.entries()) {
+    // Sets with a gallery or vault sometimes swap this slot for one of its cards.
+    if (index === BONUS_SLOT && set.bonus?.length && rng() < BONUS_RATE) {
+      const bonus = set.bonus.filter((c) => !taken.has(c.id))
+      if (bonus.length) {
+        const card = bonus[Math.floor(rng() * bonus.length)]
+        taken.add(card.id)
+        pack.push(card)
+        continue
+      }
+    }
     // Only rarities that still have an unused card can be drawn for this slot.
     const options = Object.entries(slot)
       .filter(([r]) => (byRarity.get(r) ?? []).some((c) => !taken.has(c.id)))

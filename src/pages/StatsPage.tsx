@@ -2,7 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { PageHeader } from '../components/PageHeader'
 import { db } from '../db'
 import { rarityStyle } from '../lib/rarity'
-import { loadCards, sets } from '../lib/sets'
+import { familyOf, familyTotal, loadCards, sets } from '../lib/sets'
 
 export function StatsPage() {
   const data = useLiveQuery(async () => {
@@ -16,7 +16,7 @@ export function StatsPage() {
       total: owned.reduce((n, o) => n + o.count, 0),
       unique: owned.length,
       best: best ? (cards.get(best)?.name ?? '—') : '—',
-      perSet: new Map(sets.map((s) => [s.id, owned.filter((o) => o.setId === s.id).length])),
+      perSet: new Map(sets.map((s) => [s.id, owned.filter((o) => familyOf(s.id).some((f) => f.id === o.setId)).length])),
     }
   }, [])
 
@@ -45,9 +45,9 @@ export function StatsPage() {
             const have = data?.perSet.get(s.id) ?? 0
             return (
               <li key={s.id}>
-                <div className="mb-1 flex justify-between text-sm"><span>{s.name}</span><span className="text-muted">{have} / {s.total}</span></div>
-                <div className="h-2 overflow-hidden rounded-full bg-raised" role="progressbar" aria-label={`${s.name} completion`} aria-valuemin={0} aria-valuemax={s.total} aria-valuenow={have}>
-                  <div className="h-full rounded-full bg-accent" style={{ width: `${(have / s.total) * 100}%` }} />
+                <div className="mb-1 flex justify-between text-sm"><span>{s.name}</span><span className="text-muted">{have} / {familyTotal(s.id)}</span></div>
+                <div className="h-2 overflow-hidden rounded-full bg-raised" role="progressbar" aria-label={`${s.name} completion`} aria-valuemin={0} aria-valuemax={familyTotal(s.id)} aria-valuenow={have}>
+                  <div className="h-full rounded-full bg-accent" style={{ width: `${(have / familyTotal(s.id)) * 100}%` }} />
                 </div>
               </li>
             )

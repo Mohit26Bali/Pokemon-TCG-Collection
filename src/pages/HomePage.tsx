@@ -2,7 +2,7 @@ import { Fragment, type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { PiBooksFill, PiPackageFill, PiSquaresFourFill } from 'react-icons/pi'
 import { RARITY_ORDER, rarityStyle } from '../lib/rarity'
-import { sets } from '../lib/sets'
+import { familyTotal, sets } from '../lib/sets'
 import { useCountUp } from '../hooks/useCountUp'
 import { useReveal } from '../hooks/useReveal'
 import { Tilt } from '../components/Tilt'
@@ -50,7 +50,7 @@ function Stat({ id, value, label }: { id: string; value: number; label: string }
 export function HomePage() {
   const revealRef = useReveal<HTMLDivElement>()
   const logos = LOGO_SETS.map((id) => sets.find((s) => s.id === id)).filter((s) => !!s)
-  const totalCards = sets.reduce((n, s) => n + s.total, 0)
+  const totalCards = sets.reduce((n, s) => n + familyTotal(s.id), 0)
 
   return (
     <div ref={revealRef} className="flex flex-col gap-24 sm:gap-32">

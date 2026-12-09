@@ -332,7 +332,8 @@
   "release_date": "2023/01/20",
   "logo": "https://images.scrydex.com/pokemon/swsh12pt5gg-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/swsh12pt5gg-symbol/symbol",
-  "packable": false
+  "packable": false,
+  "parent": "swsh12pt5"
  },
  {
   "id": "svp",
@@ -361,7 +362,8 @@
   "release_date": "2022/11/11",
   "logo": "https://images.scrydex.com/pokemon/swsh12tg-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/swsh12tg-symbol/symbol",
-  "packable": false
+  "packable": false,
+  "parent": "swsh12"
  },
  {
   "id": "swsh11",
@@ -380,7 +382,8 @@
   "release_date": "2022/09/09",
   "logo": "https://images.scrydex.com/pokemon/swsh11tg-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/swsh11tg-symbol/symbol",
-  "packable": false
+  "packable": false,
+  "parent": "swsh11"
  },
  {
   "id": "mcd22",
@@ -418,7 +421,8 @@
   "release_date": "2022/05/27",
   "logo": "https://images.scrydex.com/pokemon/swsh10tg-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/swsh10tg-symbol/symbol",
-  "packable": false
+  "packable": false,
+  "parent": "swsh10"
  },
  {
   "id": "swsh9",
@@ -437,7 +441,8 @@
   "release_date": "2022/02/25",
   "logo": "https://images.scrydex.com/pokemon/swsh9tg-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/swsh9tg-symbol/symbol",
-  "packable": false
+  "packable": false,
+  "parent": "swsh9"
  },
  {
   "id": "swsh8",
@@ -511,7 +516,8 @@
   "release_date": "2021/02/19",
   "logo": "https://images.scrydex.com/pokemon/swsh45sv-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/swsh45sv-symbol/symbol",
-  "packable": false
+  "packable": false,
+  "parent": "swsh45"
  },
  {
   "id": "mcd21",
@@ -624,7 +630,8 @@
   "release_date": "2019/08/23",
   "logo": "https://images.scrydex.com/pokemon/sma-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/sma-symbol/symbol",
-  "packable": false
+  "packable": false,
+  "parent": "sm115"
  },
  {
   "id": "sm11",

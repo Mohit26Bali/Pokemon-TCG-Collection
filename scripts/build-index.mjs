@@ -18,6 +18,8 @@ export async function buildIndex() {
       logo: info.logo,
       symbol: info.symbol,
       ...(info.packable === false ? { packable: false } : {}),
+      // Galleries and vaults name the main set whose packs they come from.
+      ...(info.parent ? { parent: info.parent } : {}),
     })
   }
   sets.sort((a, b) => b.release_date.localeCompare(a.release_date) || a.id.localeCompare(b.id))

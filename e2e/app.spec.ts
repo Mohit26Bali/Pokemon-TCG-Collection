@@ -3,6 +3,11 @@ import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 import { noSidewaysScroll, openPack, settle } from './helpers'
 
+// What the home page should show, worked out from the data rather than hard-coded.
+const INDEX: { id: string; total: number; packable?: boolean; parent?: string }[] = JSON.parse(readFileSync('data/set-index.json', 'utf8'))
+const PACK_SETS = INDEX.filter((s) => s.packable !== false)
+const COLLECTIBLE = PACK_SETS.reduce((n, s) => n + s.total + INDEX.filter((c) => c.parent === s.id).reduce((m, c) => m + c.total, 0), 0)
+
 test.beforeEach(async ({ page }) => {
   await page.goto('/')
   await page.evaluate(() => indexedDB.deleteDatabase('pack-vault'))
@@ -22,14 +27,14 @@ test('home page: headline, live numbers and the way into the packs', async ({ pa
 
   // The numbers count up to the real totals, which match the pack list.
   await page.locator('[data-stat=sets]').scrollIntoViewIfNeeded()
-  await expect(page.locator('[data-stat=sets] [data-shown]')).toHaveText('129')
-  await expect(page.locator('[data-stat=cards] [data-shown]')).toHaveText('18,647')
-  await expect(page.locator('[data-stat=sets]')).toContainText('129 booster sets')
+  await expect(page.locator('[data-stat=sets] [data-shown]')).toHaveText(String(PACK_SETS.length))
+  await expect(page.locator('[data-stat=cards] [data-shown]')).toHaveText(COLLECTIBLE.toLocaleString('en-US'))
+  await expect(page.locator('[data-stat=sets]')).toContainText(`${PACK_SETS.length} booster sets`)
 
   await page.getByRole('link', { name: 'Open a pack' }).first().click()
   await expect(page).toHaveURL(/\/packs$/)
   await expect(page.getByRole('link', { name: /Delta Reign/ })).toBeVisible()
-  expect(await page.locator('main section a').count()).toBe(129)
+  expect(await page.locator('main section a').count()).toBe(PACK_SETS.length)
   expect(fetched).toEqual([])
 })
 
@@ -40,7 +45,7 @@ test('home page: reduced motion shows everything without animating', async ({ br
   // Scroll-reveal content is visible at once, and the numbers show their final value immediately.
   await expect(page.getByRole('heading', { name: 'How it works' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'How it works' })).toHaveCSS('opacity', '1')
-  await expect(page.locator('[data-stat=sets] [data-shown]')).toHaveText('129')
+  await expect(page.locator('[data-stat=sets] [data-shown]')).toHaveText(String(PACK_SETS.length))
   expect(await page.locator('.hero-word').first().evaluate((e) => getComputedStyle(e).animationName)).toBe('none')
   await context.close()
 })
@@ -206,6 +211,25 @@ test('backup: a file that is not a backup is refused and changes nothing', async
   }
   await page.goto('/collection')
   await expect(page.getByText('5 of 141 collected')).toBeVisible()
+})
+
+test('a Trainer Gallery card comes out of a Silver Tempest pack and counts towards that set', async ({ page }) => {
+  await page.goto('/open/swsh12')
+  await expect(page.getByText('Can include cards from the Silver Tempest Trainer Gallery')).toBeVisible()
+
+  await openPack(page, 'swsh12', 10) // seed 10 puts Flaaffy (Trainer Gallery) in the fourth slot
+  await expect(page.getByText('Flaaffy', { exact: true })).toBeVisible()
+  await expect(page.getByText('Trainer Gallery', { exact: true })).toBeVisible()
+
+  await page.goto('/collection')
+  await page.getByLabel('Set').selectOption({ label: 'Silver Tempest' })
+  await expect(page.getByText('5 of 245 collected')).toBeVisible() // 215 in the set + 30 in the gallery
+  await expect(page.getByRole('heading', { name: 'Silver Tempest Trainer Gallery' })).toBeVisible()
+  await page.getByLabel('Owned only').check()
+  await expect(page.getByText('#TG03 Flaaffy')).toBeVisible()
+
+  await page.goto('/stats')
+  await expect(page.getByText('Silver Tempest', { exact: true }).locator('..')).toContainText('5 / 245')
 })
 
 test('the Home link is in the menu and the logo returns home', async ({ page }) => {

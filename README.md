@@ -43,6 +43,11 @@ By hand: save the set's facts as `data/meta/<setId>.json`, then
 Afterwards run `npm test`. A set with a rarity the app does not style yet fails until it is added in
 `src/lib/rarity.ts`. If you edit a set file by hand, run `npm run build-index`; a test fails when the index is stale.
 
+Galleries and vaults (Trainer Gallery, Galarian Gallery, Shiny Vault) are stored as their own sets but come out of a
+main set's packs: add `"parent": "<main set id>"` to the child's facts file (e.g. `swsh12tg` → `swsh12`). A pack from the
+main set then has a 25% chance (`BONUS_RATE` in `src/lib/packs.ts`) of putting one of the child's cards in its fourth
+slot, and the collection, set completion and card totals count the main set and its children together.
+
 Promo sets, starter decks and Energy sets are stored but not offered as packs: set `"packable": false` in the
 set's facts file (promos are marked automatically).
 

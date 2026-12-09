@@ -9,5 +9,6 @@
   "is_online_only": false,
   "logo": "https://images.scrydex.com/pokemon/swsh12pt5gg-logo/logo",
   "symbol": "https://images.scrydex.com/pokemon/swsh12pt5gg-symbol/symbol",
-  "packable": false
+  "packable": false,
+  "parent": "swsh12pt5"
 }

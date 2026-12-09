@@ -2,7 +2,7 @@ import { useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { PiArrowLeft, PiPackageFill } from 'react-icons/pi'
 import { savePack } from '../db'
-import { getSetInfo, useSet, type Card } from '../lib/sets'
+import { getChildren, getSetInfo, usePackPool, type Card } from '../lib/sets'
 import { generatePack } from '../lib/packs'
 import { createRng, randomSeed } from '../lib/rng'
 import { preloadImages } from '../lib/preload'
@@ -17,7 +17,7 @@ type Phase = 'idle' | 'loading' | 'revealing' | 'done'
 export function OpenPackPage() {
   const { setId } = useParams()
   const info = getSetInfo(setId)
-  const { data: set, error: loadFailed } = useSet(info?.id)
+  const { data: set, error: loadFailed } = usePackPool(info?.id)
   const effects = useEffectsSetting()
   const [params] = useSearchParams()
 
@@ -91,6 +91,9 @@ export function OpenPackPage() {
             <div>
               <h1 className="text-2xl font-bold">{info.name}</h1>
               <p className="text-sm text-muted">{info.series} · 5 cards</p>
+              {getChildren(info.id).length > 0 && (
+                <p className="mt-1 text-sm text-muted">Can include cards from the {getChildren(info.id).map((c) => c.name).join(' and the ')}</p>
+              )}
             </div>
             {(error || loadFailed) && (
               <p role="alert" className="text-sm text-r-mega">{error || 'Could not load this set. Check your connection and reload.'}</p>

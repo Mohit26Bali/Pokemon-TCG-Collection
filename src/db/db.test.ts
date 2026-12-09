@@ -26,6 +26,15 @@ describe('savePack', () => {
   })
 })
 
+describe('gallery and vault cards', () => {
+  it('belong to the set in their own id, not the set whose pack they came from', async () => {
+    await savePack('swsh12', ['swsh12-1', 'swsh12tg-TG01'])
+    expect((await db.collection.get('swsh12-1'))?.setId).toBe('swsh12')
+    expect((await db.collection.get('swsh12tg-TG01'))?.setId).toBe('swsh12tg')
+    expect((await db.packs.toArray())[0].setId).toBe('swsh12')
+  })
+})
+
 describe('binders', () => {
   it('creates a binder with empty slots and validates input', async () => {
     const id = await createBinder('  Favourites ', 2)

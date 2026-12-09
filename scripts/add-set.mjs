@@ -6,6 +6,7 @@
 //   node scripts/add-set.mjs ex16 ex15              add these sets
 //   node scripts/add-set.mjs --series "EX"          add every missing set listed under that series
 //   node scripts/add-set.mjs --no-pack mcd24 np     add these sets as data only (not offered as packs)
+// A gallery or vault that comes out of a main set's packs needs `"parent": "<main set id>"` in its facts file.
 //
 // Be polite: requests run one at a time with a short pause.
 import { spawnSync } from 'node:child_process'

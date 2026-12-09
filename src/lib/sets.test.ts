@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { allSets, getSetInfo, loadCards, loadSet, sets, setIdOf } from './sets'
+import { allSets, getSetInfo, loadCards, loadPackPool, loadSet, sets, setIdOf } from './sets'
 import { isKnownRarity } from './rarity'
 import { createRng } from './rng'
 import { generatePack, slotsFor } from './packs'
@@ -46,17 +46,18 @@ describe.each(allSets.map((s) => [s.id] as const))('set data %s', (id) => {
 
 describe.each(sets.map((s) => [s.id] as const))('packs from %s', (id) => {
   it('can pull every rarity the set contains', async () => {
-    const set = await loadSet(id)
-    const pullable = new Set(slotsFor(set).flatMap((slot) => Object.keys(slot)))
-    const stuck = [...new Set(set.cards.map((c) => c.rarity))].filter((r) => !pullable.has(r))
-    expect(stuck).toEqual([])
+    const pool = await loadPackPool(id)
+    const pullable = new Set(slotsFor(pool).flatMap((slot) => Object.keys(slot)))
+    // Gallery and vault cards come through the bonus slot, whatever their rarity.
+    const own = [...new Set(pool.cards.map((c) => c.rarity))].filter((r) => !pullable.has(r))
+    expect(own).toEqual([])
   })
 
   it('always generates a full, duplicate-free pack', async () => {
-    const set = await loadSet(id)
+    const pool = await loadPackPool(id)
     for (let seed = 1; seed <= 200; seed++) {
-      const pack = generatePack(set, createRng(seed))
-      expect(pack).toHaveLength(slotsFor(set).length)
+      const pack = generatePack(pool, createRng(seed))
+      expect(pack).toHaveLength(slotsFor(pool).length)
       expect(new Set(pack.map((c) => c.id)).size).toBe(pack.length)
     }
   })

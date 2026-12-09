@@ -52,7 +52,8 @@ export async function savePack(setId: string, cardIds: string[]): Promise<Set<st
       if (existing) await db.collection.update(cardId, { count: existing.count + 1 })
       else {
         fresh.add(cardId)
-        await db.collection.add({ cardId, setId, count: 1, firstPulledAt: now })
+        // A card belongs to the set in its own id (a Trainer Gallery card is not in the set whose pack it came from).
+        await db.collection.add({ cardId, setId: cardId.split('-')[0], count: 1, firstPulledAt: now })
       }
     }
   })

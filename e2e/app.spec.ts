@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 import { noSidewaysScroll, openPack, settle } from './helpers'
@@ -126,6 +127,85 @@ test('hovering a showcase card tilts it in 3D and brings it to the front', async
   await page.mouse.move(5, 5)
   await page.waitForTimeout(700)
   expect(await card.evaluate((e) => getComputedStyle(e).zIndex)).toBe('2')
+})
+
+test('backup: save a file, wipe everything, restore it, and nothing is lost', async ({ page }, testInfo) => {
+  await openPack(page, 'me6', 6)
+  await page.goto('/binders')
+  await page.getByRole('button', { name: 'New binder' }).click()
+  await page.getByLabel('Name').fill('Keep me')
+  await page.getByRole('button', { name: 'Create binder' }).click()
+  await page.getByRole('button', { name: 'Add a card to slot 1' }).click()
+  await page.getByRole('button', { name: /^Add Raikou ex, / }).click()
+  // Wait for the card to be saved into the binder before leaving the page.
+  await expect(page.getByRole('button', { name: 'Remove Raikou ex from slot 1' })).toBeVisible()
+  await page.goto('/settings')
+  await page.getByText('Poké Ball Red').click()
+
+  // Save
+  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Save a backup' }).click()])
+  expect(download.suggestedFilename()).toMatch(/^pack-vault-backup-\d{4}-\d{2}-\d{2}\.json$/)
+  const file = testInfo.outputPath('backup.json')
+  await download.saveAs(file)
+  await expect(page.getByRole('status')).toContainText('Saved 5 cards, 1 packs and 1 binders')
+  const saved = JSON.parse(readFileSync(file, 'utf8'))
+  expect(saved).toMatchObject({ app: 'pack-vault', version: 1, settings: { theme: 'red' } })
+  expect(saved.collection).toHaveLength(5)
+  expect(saved.binders).toHaveLength(1)
+  expect(saved.binders[0].slots[0]).toBe('me6-136')
+
+  // Wipe
+  await page.getByRole('button', { name: 'Reset collection' }).click()
+  await page.getByRole('button', { name: 'Yes, delete everything' }).click()
+  await page.getByText('Ocean Blue').click()
+  await page.goto('/collection')
+  await expect(page.getByText('0 of 141 collected')).toBeVisible()
+
+  // Restore: the confirmation shows what will be replaced, and cancelling changes nothing
+  await page.goto('/settings')
+  await page.getByLabel('Backup file').setInputFiles(file)
+  const dialog = page.getByRole('dialog', { name: 'Replace your collection?' })
+  await expect(dialog).toBeVisible()
+  await expect(dialog.getByRole('row', { name: /^Cards 0 5$/ })).toBeVisible()
+  await expect(dialog.getByRole('row', { name: /^Binders 0 1$/ })).toBeVisible()
+  const scan = await new AxeBuilder({ page }).include('dialog').withTags(['wcag2a', 'wcag2aa', 'wcag22aa']).analyze()
+  expect(scan.violations.map((v) => v.id)).toEqual([])
+  await dialog.getByRole('button', { name: 'Cancel' }).click()
+  await page.goto('/collection')
+  await expect(page.getByText('0 of 141 collected')).toBeVisible()
+
+  await page.goto('/settings')
+  await page.getByLabel('Backup file').setInputFiles(file)
+  await page.getByRole('button', { name: 'Replace my collection' }).click()
+  await expect(page.getByRole('status')).toContainText('Restored 5 cards, 1 packs and 1 binders')
+
+  await page.goto('/collection')
+  await expect(page.getByText('5 of 141 collected')).toBeVisible()
+  await page.goto('/binders')
+  await page.getByRole('link', { name: /Keep me/ }).click()
+  await expect(page.getByText('1 of 36 slots filled')).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Remove Raikou ex from slot 1' })).toBeVisible()
+  // the colour theme came back too
+  expect(await page.evaluate(() => document.documentElement.dataset.theme)).toBe('red')
+  await page.reload()
+  expect(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--color-accent').trim())).toBe('#ff4545')
+})
+
+test('backup: a file that is not a backup is refused and changes nothing', async ({ page }) => {
+  await openPack(page, 'me6', 6)
+  await page.goto('/settings')
+  const input = page.getByLabel('Backup file')
+  for (const [name, content, message] of [
+    ['notes.json', '{"hello": "world"}', /not a Pack Vault backup/],
+    ['broken.json', '{oops', /not valid JSON/],
+    ['bad.json', JSON.stringify({ app: 'pack-vault', version: 1, collection: [{ cardId: 'me6-1', setId: 'me6', count: -3, firstPulledAt: '2026-01-01' }], packs: [], binders: [] }), /invalid count/],
+  ] as const) {
+    await input.setInputFiles({ name, mimeType: 'application/json', buffer: Buffer.from(content) })
+    await expect(page.getByRole('alert')).toContainText(message)
+    await expect(page.getByRole('dialog')).toBeHidden()
+  }
+  await page.goto('/collection')
+  await expect(page.getByText('5 of 141 collected')).toBeVisible()
 })
 
 test('the Home link is in the menu and the logo returns home', async ({ page }) => {

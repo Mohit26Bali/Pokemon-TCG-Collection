@@ -18,6 +18,8 @@ function read(): ThemeId {
   return THEMES.some((t) => t.id === saved) ? (saved as ThemeId) : DEFAULT
 }
 
+export const getTheme = read
+
 export function setTheme(id: ThemeId) {
   localStorage.setItem(KEY, id)
   document.documentElement.dataset.theme = id

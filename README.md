@@ -80,3 +80,11 @@ The accent colour is one set of variables in `src/index.css`. Yellow is the defa
 `[data-theme]` blocks below it, and Settings has a picker (the choice is saved in the browser and applied before
 first paint). To add a theme, add a block with the same five variables, add it to `THEMES` in
 `src/hooks/useTheme.ts`, and run `npm test`: a test checks every theme is complete and readable.
+
+## Backup and restore
+
+Everything you collect (cards, pack history, binders) and your settings live only in the browser, in IndexedDB.
+Settings → "Save a backup" downloads one JSON file; "Restore from a backup…" reads it back. A restore replaces
+everything in the browser, so it shows what you have now against what the file contains and asks first. The file
+is checked strictly before anything is touched (format, version, card ids, counts, dates, binder sizes); cards from
+sets this version doesn't know are left out and reported. Code: `src/db/backup.ts`.

@@ -8,3 +8,5 @@ playwright-report
 
 # Original full-size card back (an optimised copy ships in public/images)
 pokemon_card_backside*
+tsconfig.tsbuildinfo
+*.tsbuildinfo

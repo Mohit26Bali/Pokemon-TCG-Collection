@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { allSets, getSetInfo, loadCards, loadPackPool, loadSet, sets, setIdOf } from './sets'
 import { isKnownRarity } from './rarity'
 import { createRng } from './rng'
-import { generatePack, slotsFor } from './packs'
+import { generatePack, rarityKeys, slotsFor } from './packs'
 
 describe('set index', () => {
   const files = readdirSync('data/sets').filter((f) => f.endsWith('.json'))
@@ -47,7 +47,7 @@ describe.each(allSets.map((s) => [s.id] as const))('set data %s', (id) => {
 describe.each(sets.map((s) => [s.id] as const))('packs from %s', (id) => {
   it('can pull every rarity the set contains', async () => {
     const pool = await loadPackPool(id)
-    const pullable = new Set(slotsFor(pool).flatMap((slot) => Object.keys(slot)))
+    const pullable = new Set(slotsFor(pool).flatMap(rarityKeys))
     // Gallery and vault cards come through the bonus slot, whatever their rarity.
     const own = [...new Set(pool.cards.map((c) => c.rarity))].filter((r) => !pullable.has(r))
     expect(own).toEqual([])

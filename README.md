@@ -53,9 +53,15 @@ set's facts file (promos are marked automatically).
 
 ### Pack odds
 
-`src/lib/packs.ts` defines five slots. The first two are always Commons. After that nothing is
-guaranteed: roughly one pack in four has no Rare or better, and big hits are rare. These are
-sensible approximations, not official pull rates. Tune them in that one file.
+`src/lib/packs.ts` defines five slots per pack. The first two are always Commons; after that nothing is guaranteed,
+and roughly one pack in four has nothing rare.
+
+Modern sets (Scarlet & Violet, Mega Evolution) use community-measured per-pack rates for their big hits, set exactly in
+the fifth slot's `hits` table: Double Rare 20%, Illustration Rare 10.5%, Ultra Rare 8.5%, Special Illustration Rare
+1.25%, Hyper Rare and Mega Hyper Rare 0.4% each. These are not official (The Pokémon Company does not publish rates)
+and vary by set. Unit tests simulate 20,000 packs and check every rate stays within a tolerance, so they cannot drift.
+Sets from other eras (V, VMAX, GX, EX and vintage) use my own approximate weights; a gallery or vault adds the
+bonus slot described above.
 
 ### Reveal effects
 

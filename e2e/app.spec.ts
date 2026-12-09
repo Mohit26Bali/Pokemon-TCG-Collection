@@ -135,7 +135,7 @@ test('hovering a showcase card tilts it in 3D and brings it to the front', async
 })
 
 test('backup: save a file, wipe everything, restore it, and nothing is lost', async ({ page }, testInfo) => {
-  await openPack(page, 'me6', 6)
+  await openPack(page, 'me6', 768)
   await page.goto('/binders')
   await page.getByRole('button', { name: 'New binder' }).click()
   await page.getByLabel('Name').fill('Keep me')
@@ -197,7 +197,7 @@ test('backup: save a file, wipe everything, restore it, and nothing is lost', as
 })
 
 test('backup: a file that is not a backup is refused and changes nothing', async ({ page }) => {
-  await openPack(page, 'me6', 6)
+  await openPack(page, 'me6', 768)
   await page.goto('/settings')
   const input = page.getByLabel('Backup file')
   for (const [name, content, message] of [
@@ -251,7 +251,7 @@ test('lists sets grouped by series, in the order the series started', async ({ p
 })
 
 test('opening a pack saves it to the collection and statistics', async ({ page }) => {
-  await openPack(page, 'me6', 6)
+  await openPack(page, 'me6', 768)
   await expect(page.getByText('Special Illustration', { exact: true }).first()).toBeVisible()
   await page.getByRole('link', { name: 'View collection' }).click()
   await expect(page.getByText('5 of 141 collected')).toBeVisible()
@@ -261,19 +261,19 @@ test('opening a pack saves it to the collection and statistics', async ({ page }
 })
 
 test('a plain pack can have no rare cards at all', async ({ page }) => {
-  await openPack(page, 'me6', 3)
+  await openPack(page, 'me6', 2)
   await expect(page.getByText(/Rare/)).toHaveCount(0)
 })
 
 test('duplicates are counted', async ({ page }) => {
-  await openPack(page, 'me6', 6)
-  await openPack(page, 'me6', 6)
+  await openPack(page, 'me6', 768)
+  await openPack(page, 'me6', 768)
   await page.goto('/collection')
   await expect(page.getByText('×2').first()).toBeVisible()
 })
 
 test('settings: effects toggle persists and reset clears everything', async ({ page }) => {
-  await openPack(page, 'me6', 6)
+  await openPack(page, 'me6', 768)
   await page.goto('/settings')
   const toggle = page.getByLabel('Play rarity effects')
   await toggle.uncheck()
@@ -287,7 +287,7 @@ test('settings: effects toggle persists and reset clears everything', async ({ p
 })
 
 test('binders: create, add an owned card, remove it, delete', async ({ page }) => {
-  await openPack(page, 'me6', 6)
+  await openPack(page, 'me6', 768)
   await page.goto('/binders')
   await page.getByRole('button', { name: 'New binder' }).click()
   await page.getByLabel('Name').fill('Best pulls')
@@ -332,7 +332,7 @@ test('loads the cards of a set only when that set is needed', async ({ page }) =
   await expect(page.getByRole('link', { name: /Delta Reign/ })).toBeVisible()
   expect(fetched).toEqual([])
 
-  await openPack(page, 'me6', 6)
+  await openPack(page, 'me6', 768)
   expect([...new Set(fetched)]).toEqual(['me6'])
 
   await page.goto('/stats')
@@ -341,7 +341,7 @@ test('loads the cards of a set only when that set is needed', async ({ page }) =
 })
 
 test('a binder can hold cards from different sets', async ({ page }) => {
-  await openPack(page, 'me6', 6)
+  await openPack(page, 'me6', 768)
   await openPack(page, 'base1', 2)
   await page.goto('/binders')
   await page.getByRole('button', { name: 'New binder' }).click()
@@ -412,7 +412,7 @@ for (const [name, size] of [['phone', { width: 390, height: 844 }], ['desktop', 
     test.use({ viewport: size })
 
     test('pages fit the screen and pass the accessibility scan', async ({ page }) => {
-      await openPack(page, 'me6', 6)
+      await openPack(page, 'me6', 768)
       await page.goto('/binders')
       await page.getByRole('button', { name: 'New binder' }).click()
       await page.getByLabel('Name').fill('A11y')
